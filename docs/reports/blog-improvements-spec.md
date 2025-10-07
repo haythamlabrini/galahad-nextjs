@@ -514,12 +514,12 @@ const breadcrumbSchema = {
 const authorSchema = {
   "@context": "https://schema.org",
   "@type": "Person",
-  name: "Haytham",
+  name: "Galahad Nextjs",
   url: baseUrl,
   sameAs: [
-    "https://github.com/haytham",
-    "https://linkedin.com/in/haytham",
-    "https://twitter.com/haytham",
+    "https://github.com/yourusername",
+    "https://linkedin.com/in/yourusername",
+    "https://twitter.com/yourusername",
   ],
 };
 ```
@@ -545,12 +545,12 @@ import { getSortedPostsData } from "@/lib/posts";
 
 export async function GET() {
   const posts = getSortedPostsData();
-  const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || "https://haytham.com";
+  const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || "https://galahad-template.vercel.app";
 
   const rss = `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Haytham | Blog</title>
+    <title>Galahad Nextjs | Blog</title>
     <link>${baseUrl}/blog</link>
     <description>Bold presence. Clear mind. Authentic impact.</description>
     <language>en</language>
@@ -654,7 +654,7 @@ export default async function Image({ params }: { params: { tag: string; slug: s
           color: 'white',
           fontWeight: 'bold',
         }}>
-          Haytham
+          Galahad Nextjs
         </div>
       </div>
     ),
@@ -723,7 +723,7 @@ export async function generateMetadata({
   params: { tag: string };
 }) {
   return {
-    title: `${params.tag} Articles | Haytham`,
+    title: `${params.tag} Articles | Galahad Nextjs`,
     description: `Expert insights and tutorials on ${params.tag}`,
     openGraph: {
       title: `${params.tag} Articles`,
@@ -777,7 +777,7 @@ Comprehensive guide to generating, maintaining, and optimizing all SEO-related f
 
 ```typescript
 export default function robots(): MetadataRoute.Robots {
-  const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || "https://haytham.com";
+  const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || "https://galahad-template.vercel.app";
 
   return {
     rules: {
@@ -824,7 +824,7 @@ rules: [
 ```typescript
 export default function sitemap(): MetadataRoute.Sitemap {
   const posts = getSortedPostsData();
-  const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || "https://haytham.com";
+  const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || "https://galahad-template.vercel.app";
 
   const staticPages = [
     {

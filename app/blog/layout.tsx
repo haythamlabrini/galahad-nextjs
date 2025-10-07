@@ -1,5 +1,5 @@
-import type { Metadata } from "next";
 import { getBaseUrl } from "@/lib/env";
+import type { Metadata } from "next";
 
 const baseUrl = getBaseUrl();
 

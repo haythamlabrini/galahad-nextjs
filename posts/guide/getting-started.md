@@ -1,14 +1,14 @@
 ---
-title: "Getting Started with Galahad"
+title: "Getting Started with Galahad Nextjs"
 date: "2025-01-15"
 excerpt: "Learn how to customize this Next.js template and make it your own"
 tag: "guide"
 slug: "getting-started"
 ---
 
-# Getting Started with Galahad
+# Getting Started with Galahad Nextjs
 
-Welcome to Galahad! This is an example blog post to demonstrate the Markdown-based content system included in this template.
+Welcome to Galahad Nextjs! This is an example blog post to demonstrate the Markdown-based content system included in this template.
 
 ## What's Included
 

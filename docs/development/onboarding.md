@@ -156,7 +156,7 @@ blog/
 
 2. **Configure variables** (all optional for local development):
    ```bash
-   # Base URL (defaults to https://haytham.com)
+   # Base URL (defaults to https://galahad-template.vercel.app)
    NEXT_PUBLIC_BASE_URL=http://localhost:3000
 
    # Google Analytics (optional)

@@ -1256,8 +1256,8 @@ const tagDescriptions = {
 
 ```tsx
 <aside className="mt-12 p-6 bg-brand-light-gray dark:bg-brand-charcoal rounded-lg">
-  <img src="/avatar.jpg" alt="Haytham" className="w-20 h-20 rounded-full" />
-  <h3>About Haytham</h3>
+  <img src="/avatar.jpg" alt="Galahad Nextjs" className="w-20 h-20 rounded-full" />
+  <h3>About Galahad Nextjs</h3>
   <p>Software engineer passionate about...</p>
   <div className="flex gap-4">{/* Social links */}</div>
 </aside>
@@ -1924,7 +1924,7 @@ This blog has been successfully transformed from a **solid B+ foundation** to a 
 - Designed by: UI/UX Design Analysis
 - Implemented by: Frontend Developer
 - Reviewed by: Claude Code (Anthropic)
-- Project Owner: Haytham
+- Project Owner: Galahad Nextjs
 
 ---
 

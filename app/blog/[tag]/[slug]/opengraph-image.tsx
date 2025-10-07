@@ -1,5 +1,5 @@
-import { ImageResponse } from "next/og";
 import { getPostByTagAndSlug } from "@/lib/posts";
+import { ImageResponse } from "next/og";
 
 export const alt = "Blog Post";
 export const size = { width: 1200, height: 630 };
@@ -81,7 +81,7 @@ export default async function Image({
             fontWeight: "bold",
           }}
         >
-          Galahad
+          Galahad Nextjs
         </div>
 
         {/* Reading Time */}

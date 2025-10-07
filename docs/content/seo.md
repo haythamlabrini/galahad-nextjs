@@ -66,17 +66,17 @@ The root layout defines default metadata for the entire site:
 
 ```typescript
 export const metadata: Metadata = {
-  title: "Haytham | Bold presence. Clear mind.",
+  title: "Galahad Nextjs | Bold presence. Clear mind.",
   description: "Bold presence. Clear mind. Authentic impact...",
   openGraph: {
-    title: "Haytham | Bold presence. Clear mind.",
+    title: "Galahad Nextjs | Bold presence. Clear mind.",
     description: "Bold presence. Clear mind. Authentic impact...",
     type: "website",
     locale: "en_US",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Haytham | Bold presence. Clear mind.",
+    title: "Galahad Nextjs | Bold presence. Clear mind.",
     description: "Bold presence. Clear mind. Authentic impact...",
   },
 };
@@ -88,16 +88,16 @@ Static metadata for the blog listing page:
 
 ```typescript
 export const metadata: Metadata = {
-  title: "Blog | Haytham",
+  title: "Blog | Galahad Nextjs",
   description: "Insights and articles on web development...",
   openGraph: {
-    title: "Blog | Haytham",
+    title: "Blog | Galahad Nextjs",
     description: "Insights and articles on web development...",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Blog | Haytham",
+    title: "Blog | Galahad Nextjs",
     description: "Insights and articles on web development...",
   },
 };
@@ -117,14 +117,14 @@ export async function generateMetadata({
   const postData = await getPostByTagAndSlug(tag, slug);
 
   return {
-    title: `${postData.title} | Haytham`,
+    title: `${postData.title} | Galahad Nextjs`,
     description: postData.excerpt,
     openGraph: {
       title: postData.title,
       description: postData.excerpt,
       type: "article",
       publishedTime: postData.date,
-      authors: ["Haytham"],
+      authors: ["Galahad Nextjs"],
       tags: [postData.tag],
     },
     twitter: {
@@ -160,7 +160,7 @@ import { getSortedPostsData } from "@/lib/posts";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const posts = getSortedPostsData();
-  const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || "https://haytham.com";
+  const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || "https://galahad-template.vercel.app";
 
   // Static pages
   const staticPages = [
@@ -216,7 +216,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 import { MetadataRoute } from "next";
 
 export default function robots(): MetadataRoute.Robots {
-  const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || "https://haytham.com";
+  const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || "https://galahad-template.vercel.app";
 
   return {
     rules: {
@@ -256,11 +256,11 @@ const jsonLd = {
   dateModified: postData.date,
   author: {
     "@type": "Person",
-    name: "Haytham",
+    name: "Galahad Nextjs",
   },
   publisher: {
     "@type": "Person",
-    name: "Haytham",
+    name: "Galahad Nextjs",
   },
   url: postUrl,
   keywords: postData.tag,
@@ -307,7 +307,7 @@ Test your structured data using:
 - Keep under 60 characters
 - Include primary keyword
 - Make it compelling and unique
-- Format: `Post Title | Haytham`
+- Format: `Post Title | Galahad Nextjs`
 
 **Meta Descriptions:**
 

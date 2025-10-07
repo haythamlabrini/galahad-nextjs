@@ -937,7 +937,7 @@ test.describe("Home Page", () => {
   });
 
   test("has correct title and meta description", async ({ page }) => {
-    await expect(page).toHaveTitle(/Haytham's Blog/i);
+    await expect(page).toHaveTitle(/Galahad Nextjs's Blog/i);
 
     const metaDescription = page.locator('meta[name="description"]');
     await expect(metaDescription).toHaveAttribute("content", /.+/);
@@ -946,7 +946,7 @@ test.describe("Home Page", () => {
   test("displays hero section with main heading", async ({ page }) => {
     const heading = page.getByRole("heading", { level: 1 });
     await expect(heading).toBeVisible();
-    await expect(heading).toContainText(/haytham/i);
+    await expect(heading).toContainText(/galahad nextjs|galahad/i);
   });
 
   test("displays skills section", async ({ page }) => {

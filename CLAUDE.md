@@ -1,4 +1,4 @@
-# Galahad - Next.js Starter Template
+# Galahad Nextjs - Next.js Starter Template
 
 ## Overview
 

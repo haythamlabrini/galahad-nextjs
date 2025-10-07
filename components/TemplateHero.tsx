@@ -3,7 +3,7 @@ import Link from "next/link";
 /**
  * TemplateHero Component
  *
- * Main hero section for the Galahad starter template homepage.
+ * Main hero section for the Galahad Nextjs starter template homepage.
  * Introduces the template's value proposition and provides CTAs for getting started.
  *
  * Features:
@@ -27,7 +27,7 @@ export default function TemplateHero() {
       >
         Build Faster with{" "}
         <span className="text-brand-purple dark:text-brand-purple-dark">
-          Galahad
+          Galahad Nextjs
         </span>
       </h1>
 

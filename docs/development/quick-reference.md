@@ -706,5 +706,5 @@ When creating new components:
 ---
 
 **Version:** 1.0
-**Maintained by:** Haytham
+**Maintained by:** Galahad Nextjs
 **Last Updated:** January 6, 2025

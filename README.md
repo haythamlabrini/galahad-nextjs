@@ -1,4 +1,4 @@
-# Galahad
+# Galahad Nextjs
 
 > Modern Next.js 15 starter template with TypeScript, Tailwind CSS, and production-ready features
 
@@ -235,7 +235,7 @@ export default function AboutPage() {
 
 ### Other Platforms
 
-Galahad works with any Node.js hosting platform:
+Galahad Nextjs works with any Node.js hosting platform:
 
 - **Netlify**: Connect GitHub repository
 - **Railway**: One-click deploy from GitHub
@@ -336,6 +336,6 @@ This project is licensed under the MIT License - see the [LICENSE](./LICENSE) fi
 
 **[⬆ back to top](#galahad)**
 
-Built with ❤️ using Galahad
+Built with ❤️ using Galahad Nextjs
 
 </div>

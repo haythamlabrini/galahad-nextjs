@@ -120,7 +120,7 @@ Task 5 has been completed successfully, implementing comprehensive developer env
    ```
 
 4. **Environment Variables Documented**
-   - `NEXT_PUBLIC_BASE_URL` - Site base URL (optional, defaults to https://haytham.com)
+   - `NEXT_PUBLIC_BASE_URL` - Site base URL (optional, defaults to https://galahad-template.vercel.app)
    - `NODE_ENV` - Node environment (auto-set by Next.js)
    - `NEXT_PUBLIC_GA_ID` - Google Analytics ID (optional)
    - `NEXT_PUBLIC_VERCEL_ENV` - Vercel environment (auto-set by Vercel)

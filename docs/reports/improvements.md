@@ -1,6 +1,6 @@
 # Design Improvements Implementation Report
 
-> **Project:** Next.js Blog - Haytham's Personal Site
+> **Project:** Next.js Blog - Galahad Nextjs's Personal Site
 > **Date:** January 6, 2025
 > **Implementation Status:** ✅ **COMPLETE**
 > **Rating Improvement:** B+ → **A**
