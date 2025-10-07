@@ -1,0 +1,275 @@
+name: Production Deployment
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+    inputs:
+      environment:
+        description: 'Deployment environment'
+        required: true
+        default: 'production'
+        type: choice
+        options:
+          - production
+          - staging
+
+# Prevent concurrent deployments to production
+concurrency:
+  group: production-deployment
+  cancel-in-progress: false
+
+jobs:
+  # Pre-deployment validation
+  validate:
+    name: Pre-deployment Validation
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          version: 9
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: 'pnpm'
+
+      - name: Get pnpm store directory
+        id: pnpm-cache
+        shell: bash
+        run: |
+          echo "STORE_PATH=$(pnpm store path)" >> $GITHUB_OUTPUT
+
+      - name: Cache pnpm store
+        uses: actions/cache@v4
+        with:
+          path: ${{ steps.pnpm-cache.outputs.STORE_PATH }}
+          key: ${{ runner.os }}-pnpm-store-${{ hashFiles('**/pnpm-lock.yaml') }}
+          restore-keys: |
+            ${{ runner.os }}-pnpm-store-
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Run linting
+        run: pnpm lint
+
+      - name: Run type check
+        run: pnpm exec tsc --noEmit
+
+      - name: Check if tests exist and run them
+        run: |
+          if [ -f "vitest.config.ts" ] || [ -f "vitest.config.js" ]; then
+            pnpm test:run
+          else
+            echo "No tests configured, skipping..."
+          fi
+
+      - name: Build application
+        run: pnpm build
+        env:
+          NODE_ENV: production
+          NEXT_TELEMETRY_DISABLED: 1
+
+      - name: Upload build artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: production-build
+          path: |
+            .next
+            !.next/cache
+          retention-days: 7
+
+  # Production deployment
+  deploy:
+    name: Deploy to Production
+    runs-on: ubuntu-latest
+    needs: validate
+    timeout-minutes: 15
+    environment:
+      name: production
+      url: ${{ steps.deploy.outputs.url }}
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Download build artifacts
+        uses: actions/download-artifact@v4
+        with:
+          name: production-build
+          path: .next
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          version: 9
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: 'pnpm'
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile --prod
+
+      - name: Deploy to Vercel Production
+        id: deploy
+        uses: amondnet/vercel-action@v25
+        with:
+          vercel-token: ${{ secrets.VERCEL_TOKEN }}
+          vercel-org-id: ${{ secrets.VERCEL_ORG_ID }}
+          vercel-project-id: ${{ secrets.VERCEL_PROJECT_ID }}
+          vercel-args: '--prod'
+          scope: ${{ secrets.VERCEL_ORG_ID }}
+          working-directory: ./
+
+      - name: Get deployment details
+        id: deployment-info
+        run: |
+          echo "url=${{ steps.deploy.outputs.preview-url }}" >> $GITHUB_OUTPUT
+          echo "timestamp=$(date -u +"%Y-%m-%d %H:%M:%S UTC")" >> $GITHUB_OUTPUT
+          echo "commit_sha=${{ github.sha }}" >> $GITHUB_OUTPUT
+          echo "commit_message=$(git log -1 --pretty=%B)" >> $GITHUB_OUTPUT
+
+      - name: Create deployment summary
+        run: |
+          cat >> $GITHUB_STEP_SUMMARY << EOF
+          # Production Deployment Successful
+
+          ## Deployment Details
+          - **URL**: [${{ steps.deployment-info.outputs.url }}](${{ steps.deployment-info.outputs.url }})
+          - **Environment**: Production
+          - **Timestamp**: ${{ steps.deployment-info.outputs.timestamp }}
+          - **Commit**: \`${{ steps.deployment-info.outputs.commit_sha }}\`
+          - **Message**: ${{ steps.deployment-info.outputs.commit_message }}
+
+          ## Verification Steps
+          1. Check homepage loads correctly
+          2. Verify blog posts are accessible
+          3. Test theme switching
+          4. Validate RSS feed
+          5. Check SEO meta tags
+
+          ---
+          [View Deployment](${{ steps.deployment-info.outputs.url }}) | [Vercel Dashboard](https://vercel.com/dashboard)
+          EOF
+
+  # Post-deployment verification
+  verify:
+    name: Post-deployment Verification
+    runs-on: ubuntu-latest
+    needs: deploy
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Wait for deployment to be live
+        run: sleep 30
+
+      - name: Health check
+        run: |
+          # Set the base URL - update this with your actual domain
+          BASE_URL="https://yourdomain.com"
+
+          echo "Running health checks on $BASE_URL"
+
+          # Check homepage
+          if curl -f -s -o /dev/null -w "%{http_code}" "$BASE_URL" | grep -q "200"; then
+            echo "✅ Homepage is accessible"
+          else
+            echo "❌ Homepage check failed"
+            exit 1
+          fi
+
+          # Check blog page
+          if curl -f -s -o /dev/null -w "%{http_code}" "$BASE_URL/blog" | grep -q "200"; then
+            echo "✅ Blog page is accessible"
+          else
+            echo "❌ Blog page check failed"
+            exit 1
+          fi
+
+          # Check RSS feed
+          if curl -f -s -o /dev/null -w "%{http_code}" "$BASE_URL/feed.xml" | grep -q "200"; then
+            echo "✅ RSS feed is accessible"
+          else
+            echo "❌ RSS feed check failed"
+            exit 1
+          fi
+
+          echo "All health checks passed!"
+
+      - name: Lighthouse CI (Production)
+        run: |
+          npm install -g @lhci/cli@0.13.x
+          # Run Lighthouse on production URL
+          # Configure with your actual domain
+          echo "Lighthouse CI would run here for production URL"
+
+  # Rollback capability
+  create-rollback-point:
+    name: Create Rollback Point
+    runs-on: ubuntu-latest
+    needs: verify
+    if: success()
+    timeout-minutes: 5
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Create rollback tag
+        run: |
+          git config user.name "GitHub Actions"
+          git config user.email "actions@github.com"
+
+          # Create a rollback tag
+          TAG_NAME="rollback-$(date +%Y%m%d-%H%M%S)"
+          git tag -a "$TAG_NAME" -m "Rollback point for commit ${{ github.sha }}"
+
+          echo "Created rollback tag: $TAG_NAME"
+          echo "To rollback, use: git checkout $TAG_NAME"
+
+          # Note: Push requires appropriate permissions
+          # git push origin $TAG_NAME
+
+  # Notification on success
+  notify-success:
+    name: Notify Deployment Success
+    runs-on: ubuntu-latest
+    needs: [verify, create-rollback-point]
+    if: success()
+
+    steps:
+      - name: Send success notification
+        run: |
+          echo "🚀 Production deployment completed successfully!"
+          echo "Deployment URL: ${{ needs.deploy.outputs.url }}"
+          # Add Slack/Discord/Email notification here if needed
+
+  # Notification on failure
+  notify-failure:
+    name: Notify Deployment Failure
+    runs-on: ubuntu-latest
+    needs: [validate, deploy, verify]
+    if: failure()
+
+    steps:
+      - name: Send failure notification
+        run: |
+          echo "❌ Production deployment failed!"
+          echo "Please check the workflow logs for details."
+          # Add Slack/Discord/Email notification here if needed
+          exit 1

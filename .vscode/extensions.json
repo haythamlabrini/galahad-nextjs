@@ -1,0 +1,43 @@
+{
+  // ============================================================================
+  // Recommended Extensions for Next.js Blog Project
+  // ============================================================================
+  "recommendations": [
+    // Essential
+    "esbenp.prettier-vscode",
+    "dbaeumer.vscode-eslint",
+    "bradlc.vscode-tailwindcss",
+    "unifiedjs.vscode-mdx",
+
+    // TypeScript & React
+    "styled-components.vscode-styled-components",
+    "dsznajder.es7-react-js-snippets",
+    "eamodio.gitlens",
+
+    // Testing
+    "vitest.explorer",
+    "ms-playwright.playwright",
+
+    // Productivity
+    "christian-kohler.path-intellisense",
+    "christian-kohler.npm-intellisense",
+    "usernamehw.errorlens",
+    "wayou.vscode-todo-highlight",
+    "gruntfuggly.todo-tree",
+
+    // Git & Version Control
+    "github.vscode-pull-request-github",
+
+    // Documentation
+    "yzhang.markdown-all-in-one",
+    "davidanson.vscode-markdownlint",
+
+    // Code Quality
+    "streetsidesoftware.code-spell-checker",
+    "lokalise.i18n-ally"
+  ],
+  "unwantedRecommendations": [
+    "hookyqr.beautify",
+    "ms-vscode.vscode-typescript-tslint-plugin"
+  ]
+}

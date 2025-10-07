@@ -1,0 +1,37 @@
+# CODEOWNERS - Automatic code review assignments
+#
+# Lines starting with '#' are comments.
+# Each line is a file pattern followed by one or more owners.
+# Order matters - the last matching pattern takes precedence.
+
+# Default owners for everything in the repo
+# Update with your GitHub username or team
+* @haytham
+
+# Workflows and CI/CD configuration
+/.github/workflows/ @haytham
+/.github/*.md @haytham
+
+# Application code
+/app/ @haytham
+/components/ @haytham
+/lib/ @haytham
+
+# Configuration files
+/package.json @haytham
+/pnpm-lock.yaml @haytham
+/tsconfig.json @haytham
+/next.config.js @haytham
+/tailwind.config.js @haytham
+
+# Content (blog posts)
+/posts/ @haytham
+
+# Documentation
+/*.md @haytham
+/docs/ @haytham
+
+# Security-sensitive files (require extra review)
+/.github/workflows/security.yml @haytham
+/.github/workflows/production.yml @haytham
+/.github/SECURITY.md @haytham

@@ -1,0 +1,410 @@
+{
+  "master": {
+    "tasks": [
+      {
+        "id": 1,
+        "title": "Enhance TypeScript Configuration",
+        "description": "Upgrade TypeScript setup to production-grade with strict compiler options and comprehensive type definitions.",
+        "details": "Update tsconfig.json to include 15+ strict compiler options (e.g., strict, noImplicitAny, strictNullChecks, etc.). Create a types/ directory for shared and global type definitions. Implement runtime type guards and validation utilities. Add advanced utility types and global type augmentations as needed. Ensure all files are type-safe and refactor any code that violates new strictness.",
+        "testStrategy": "Run `tsc --noEmit` to verify zero TypeScript errors. Use type coverage tools to ensure all code paths are typed. Write unit tests for runtime type guards. Validate type safety in CI builds.",
+        "priority": "high",
+        "dependencies": [],
+        "status": "done",
+        "subtasks": [
+          {
+            "id": 1,
+            "title": "Upgrade tsconfig.json with Strict Compiler Options",
+            "description": "Update the project's tsconfig.json to enable at least 15 strict and recommended compiler options for production-grade type safety.",
+            "dependencies": [],
+            "details": "Review and enable options such as strict, noImplicitAny, strictNullChecks, noUnusedLocals, noUnusedParameters, noImplicitReturns, noFallthroughCasesInSwitch, forceConsistentCasingInFileNames, esModuleInterop, skipLibCheck, resolveJsonModule, isolatedModules, exactOptionalPropertyTypes, useUnknownInCatchVariables, and others as appropriate for the codebase.",
+            "status": "done",
+            "testStrategy": "Run `tsc --noEmit` to ensure zero TypeScript errors. Confirm that all enabled options are enforced and documented in tsconfig.json."
+          },
+          {
+            "id": 2,
+            "title": "Establish Shared and Global Type Definitions",
+            "description": "Create a types/ directory to centralize shared interfaces, types, and global type augmentations.",
+            "dependencies": [
+              "1.1"
+            ],
+            "details": "Move or define common types, interfaces, and global type declarations (e.g., custom Window or NodeJS types) into the types/ directory. Reference these types throughout the codebase and configure tsconfig.json 'typeRoots' if necessary.",
+            "status": "done",
+            "testStrategy": "Verify that all modules can import shared types without duplication. Run type checks to ensure global augmentations are recognized project-wide."
+          },
+          {
+            "id": 3,
+            "title": "Implement Runtime Type Guards and Validation Utilities",
+            "description": "Develop and integrate runtime type guards and validation utilities to ensure type safety at runtime, especially for external data.",
+            "dependencies": [
+              "1.1",
+              "1.2"
+            ],
+            "details": "Write type guard functions (e.g., isUser, isConfig) and validation utilities for critical data structures. Use these guards when handling untyped or external data (e.g., API responses, environment variables).",
+            "status": "done",
+            "testStrategy": "Write unit tests for all type guards and validation utilities. Achieve full branch coverage for guard logic."
+          },
+          {
+            "id": 4,
+            "title": "Add Advanced Utility Types and Global Type Augmentations",
+            "description": "Introduce advanced utility types (e.g., DeepPartial, ValueOf) and extend global types as needed for the codebase.",
+            "dependencies": [
+              "1.2"
+            ],
+            "details": "Define or import advanced utility types in the types/ directory. Augment global types (e.g., extending Window or process.env) to support project-specific needs. Ensure these are documented and discoverable.",
+            "status": "done",
+            "testStrategy": "Validate that utility types and augmentations are used correctly in the codebase. Run type checks to confirm no conflicts or shadowing."
+          },
+          {
+            "id": 5,
+            "title": "Refactor Codebase for Full Type Safety Compliance",
+            "description": "Refactor all source files to resolve violations of new strict compiler options and ensure comprehensive type safety.",
+            "dependencies": [
+              "1.1",
+              "1.2",
+              "1.3",
+              "1.4"
+            ],
+            "details": "Identify and update any code that fails under the new strict settings. Replace implicit any types, fix nullability issues, and ensure all functions, variables, and modules are fully typed.",
+            "status": "done",
+            "testStrategy": "Run `tsc --noEmit` and type coverage tools to confirm zero errors and high type coverage. Validate in CI builds and review for regressions."
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "title": "Establish Testing Infrastructure",
+        "description": "Set up comprehensive testing using Vitest for unit/integration tests and Playwright for E2E, including accessibility checks.",
+        "details": "Install and configure Vitest for unit and integration tests. Create example tests for core libraries and components. Set up Playwright for E2E testing, including basic flows and accessibility checks with axe-core. Integrate coverage reporting. Ensure tests run in CI and locally.",
+        "testStrategy": "Run all Vitest and Playwright tests locally and in CI. Achieve 70%+ coverage. Validate accessibility using axe-core. Ensure failing tests block CI builds.",
+        "priority": "high",
+        "dependencies": [
+          1
+        ],
+        "status": "done",
+        "subtasks": [
+          {
+            "id": 1,
+            "title": "Install and Configure Vitest for Unit and Integration Testing",
+            "description": "Set up Vitest in the project for unit and integration tests, including configuration for TypeScript and browser environments as needed.",
+            "dependencies": [],
+            "details": "Install Vitest and related dependencies. Configure vitest.config.js for both jsdom (unit) and browser (integration) environments. Set up test file conventions and folder structure for clear separation of unit and integration tests.",
+            "status": "done",
+            "testStrategy": "Run sample unit and integration tests locally to verify configuration. Ensure tests execute in both jsdom and browser modes."
+          },
+          {
+            "id": 2,
+            "title": "Create Example Unit and Integration Tests for Core Libraries and Components",
+            "description": "Develop representative unit and integration test cases for key libraries and UI components to serve as templates and initial coverage.",
+            "dependencies": [
+              "2.1"
+            ],
+            "details": "Write example tests covering core logic, edge cases, and component rendering. Use Vitest's mocking and fixture capabilities to isolate units and simulate integration scenarios.",
+            "status": "done",
+            "testStrategy": "Execute all example tests and confirm they pass. Review coverage reports to ensure meaningful coverage of core modules."
+          },
+          {
+            "id": 3,
+            "title": "Install and Configure Playwright for End-to-End Testing",
+            "description": "Set up Playwright for E2E testing, including configuration for multiple browsers and integration with the local development server.",
+            "dependencies": [],
+            "details": "Install Playwright and configure playwright.config.js to specify test directory, browser projects (Chromium, Firefox, WebKit), and web server startup. Add npm scripts for running Playwright tests.",
+            "status": "done",
+            "testStrategy": "Run a basic Playwright test in each supported browser to verify setup and server integration."
+          },
+          {
+            "id": 4,
+            "title": "Implement E2E Flows and Accessibility Checks with Playwright and axe-core",
+            "description": "Develop E2E test flows for critical user journeys and integrate accessibility checks using axe-core within Playwright tests.",
+            "dependencies": [
+              "2.3"
+            ],
+            "details": "Write Playwright tests simulating key user interactions. Integrate axe-core to perform automated accessibility audits as part of E2E tests.",
+            "status": "done",
+            "testStrategy": "Run E2E tests locally and in CI. Validate that accessibility violations are reported and failing tests block builds."
+          },
+          {
+            "id": 5,
+            "title": "Integrate Coverage Reporting and Continuous Integration for All Tests",
+            "description": "Enable code coverage reporting for Vitest and Playwright, and ensure all tests run in both local and CI environments with failure blocking.",
+            "dependencies": [
+              "2.2",
+              "2.4"
+            ],
+            "details": "Configure coverage reporters for Vitest and Playwright. Set up CI workflows to execute all test suites, collect coverage, and enforce minimum thresholds. Ensure local scripts mirror CI behavior.",
+            "status": "done",
+            "testStrategy": "Trigger test runs locally and in CI. Confirm that coverage reports are generated and failing tests prevent CI pipeline progression."
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "title": "Configure Code Quality Tools",
+        "description": "Automate linting, formatting, and git hooks for consistent code quality and commit standards.",
+        "details": "Install ESLint 9 with flat config and TypeScript rules. Set up Prettier with Tailwind CSS plugin for formatting. Configure Husky for pre-commit and commit-msg hooks. Use lint-staged for fast checks on staged files. Add Commitlint for conventional commit enforcement.",
+        "testStrategy": "Run lint and format scripts locally and in CI. Test git hooks by making sample commits. Validate that non-conforming commits are blocked and code is auto-formatted.",
+        "priority": "high",
+        "dependencies": [
+          1
+        ],
+        "status": "done",
+        "subtasks": [
+          {
+            "id": 1,
+            "title": "Install and Configure ESLint 9 with Flat Config",
+            "description": "Set up ESLint 9 using the new flat configuration format with TypeScript support and recommended rules for modern JavaScript/TypeScript development.",
+            "dependencies": [],
+            "details": "Install ESLint 9, @eslint/js, typescript-eslint, and related packages. Create eslint.config.mjs with flat config format including TypeScript parser, recommended rules, and proper language options for browser and Node.js environments. Configure file patterns for .js, .ts, .jsx, .tsx files.",
+            "status": "done",
+            "testStrategy": "Run eslint command on codebase to verify configuration works. Test that TypeScript files are properly linted and common issues are caught. Validate that the flat config format is correctly applied."
+          },
+          {
+            "id": 2,
+            "title": "Set Up Prettier with Tailwind CSS Plugin",
+            "description": "Configure Prettier for consistent code formatting with Tailwind CSS class sorting and integration with ESLint to avoid conflicts.",
+            "dependencies": [
+              "3.1"
+            ],
+            "details": "Install Prettier, prettier-plugin-tailwindcss, and eslint-config-prettier. Create .prettierrc configuration with Tailwind CSS plugin for automatic class sorting. Set up .prettierignore file. Configure ESLint to disable conflicting formatting rules using eslint-config-prettier.",
+            "status": "done",
+            "testStrategy": "Run prettier on sample files to verify formatting works correctly. Test Tailwind CSS class sorting functionality. Ensure no conflicts between ESLint and Prettier by running both tools on the same files."
+          },
+          {
+            "id": 3,
+            "title": "Configure Husky for Git Hooks",
+            "description": "Set up Husky to manage Git hooks for pre-commit and commit-msg validation to enforce code quality standards before commits.",
+            "dependencies": [],
+            "details": "Install Husky and initialize it in the project. Create pre-commit hook to run linting and formatting checks. Set up commit-msg hook for commit message validation. Configure hooks to prevent commits that don't meet quality standards.",
+            "status": "done",
+            "testStrategy": "Test pre-commit hook by attempting to commit code with linting errors. Verify commit-msg hook blocks non-conforming commit messages. Ensure hooks can be bypassed when necessary using --no-verify flag."
+          },
+          {
+            "id": 4,
+            "title": "Implement lint-staged for Efficient Pre-commit Checks",
+            "description": "Configure lint-staged to run linting and formatting only on staged files for faster pre-commit validation and automatic code fixes.",
+            "dependencies": [
+              "3.1",
+              "3.2",
+              "3.3"
+            ],
+            "details": "Install lint-staged and configure it to run ESLint with --fix and Prettier on staged files based on file extensions. Set up different commands for different file types (TypeScript, JavaScript, CSS, etc.). Integrate with Husky pre-commit hook for automatic execution.",
+            "status": "done",
+            "testStrategy": "Stage files with various issues and run pre-commit hook to verify only staged files are processed. Test that auto-fixes are applied and files are re-staged. Measure performance improvement compared to running tools on entire codebase."
+          },
+          {
+            "id": 5,
+            "title": "Add Commitlint for Conventional Commit Enforcement",
+            "description": "Set up Commitlint with conventional commit standards to ensure consistent and meaningful commit messages across the project.",
+            "dependencies": [
+              "3.3"
+            ],
+            "details": "Install @commitlint/cli and @commitlint/config-conventional. Create commitlint.config.js with conventional commit rules. Configure custom rules if needed for project-specific requirements. Integrate with Husky commit-msg hook to validate commit messages before they are accepted.",
+            "status": "done",
+            "testStrategy": "Test various commit message formats to ensure conventional commits are accepted and non-conforming messages are rejected. Verify that commit types like feat, fix, docs, style, refactor, test, and chore are properly validated. Test scope and breaking change detection."
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "title": "Implement CI/CD Pipeline",
+        "description": "Set up GitHub Actions workflows for CI, preview, and production deployments with caching and security.",
+        "details": "Create GitHub Actions workflows for CI (parallel jobs for lint, test, build). Add preview deployment workflow for feature branches. Configure production deployment to Vercel. Implement caching strategies for dependencies and builds. Set branch protection rules and secrets management.",
+        "testStrategy": "Trigger workflows on PRs and pushes. Validate successful builds, deployments, and caching effectiveness. Test branch protection by attempting unauthorized merges. Ensure secrets are not exposed.",
+        "priority": "high",
+        "dependencies": [
+          2,
+          3
+        ],
+        "status": "done",
+        "subtasks": [
+          {
+            "id": 1,
+            "title": "Create Core CI Workflow",
+            "description": "Set up the main continuous integration workflow with parallel jobs for linting, testing, and building",
+            "dependencies": [],
+            "details": "Create .github/workflows/ci.yml with triggers for push and pull requests. Configure parallel jobs for ESLint, TypeScript checking, unit tests, and Next.js build. Set up Node.js environment with proper version matrix. Include job dependencies and failure handling.",
+            "status": "done",
+            "testStrategy": "Trigger workflow by creating a PR and pushing commits. Verify all jobs run in parallel, pass/fail correctly, and provide clear feedback on build status."
+          },
+          {
+            "id": 2,
+            "title": "Implement Caching Strategies",
+            "description": "Configure dependency and build caching to optimize workflow performance",
+            "dependencies": [
+              "4.1"
+            ],
+            "details": "Add GitHub Actions cache for node_modules, Next.js build cache, and TypeScript incremental compilation. Configure cache keys based on package-lock.json and source file hashes. Implement cache restoration fallbacks and cleanup strategies.",
+            "status": "done",
+            "testStrategy": "Monitor workflow execution times before and after caching implementation. Verify cache hit/miss rates and validate that cached builds produce identical results."
+          },
+          {
+            "id": 3,
+            "title": "Setup Preview Deployment Workflow",
+            "description": "Create automated preview deployments for feature branches and pull requests",
+            "dependencies": [
+              "4.1"
+            ],
+            "details": "Build workflow for deploying feature branches to Vercel preview environments. Configure automatic deployment on PR creation/updates. Set up PR comments with preview URLs and deployment status. Include environment-specific configurations and cleanup of old previews.",
+            "status": "done",
+            "testStrategy": "Create feature branch and PR to trigger preview deployment. Verify preview URL is accessible, reflects changes, and PR comments are updated with deployment status."
+          },
+          {
+            "id": 4,
+            "title": "Configure Production Deployment",
+            "description": "Set up automated production deployment workflow with proper safeguards",
+            "dependencies": [
+              "4.1",
+              "4.2"
+            ],
+            "details": "Create production deployment workflow triggered by main branch pushes. Configure Vercel production deployment with environment variables and build optimizations. Add deployment approval gates and rollback capabilities. Include post-deployment health checks and notifications.",
+            "status": "done",
+            "testStrategy": "Deploy to production by merging to main branch. Verify deployment succeeds, environment variables are properly set, and health checks pass. Test rollback procedure if deployment fails."
+          },
+          {
+            "id": 5,
+            "title": "Implement Security and Branch Protection",
+            "description": "Configure branch protection rules, secrets management, and security scanning",
+            "dependencies": [
+              "4.1",
+              "4.3",
+              "4.4"
+            ],
+            "details": "Set up branch protection rules requiring PR reviews and status checks. Configure GitHub secrets for API keys and deployment tokens. Add CodeQL security scanning and dependency vulnerability checks. Implement OIDC for secure cloud deployments without long-lived secrets.",
+            "status": "done",
+            "testStrategy": "Attempt to push directly to main branch and verify it's blocked. Test that secrets are not exposed in logs. Validate security scans detect vulnerabilities and that unauthorized merge attempts are prevented."
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "title": "Optimize Developer Environment",
+        "description": "Configure VS Code workspace, debugging, environment variables, and onboarding documentation for improved developer experience.",
+        "details": "Create .vscode/settings.json with recommended extensions and settings. Set up launch.json for debugging Next.js. Implement type-safe environment variable management. Write onboarding documentation covering setup, workflows, and troubleshooting.",
+        "testStrategy": "Open project in VS Code and verify recommended settings/extensions. Test debugging configurations. Validate environment variable types at runtime. Review onboarding docs with a new developer.",
+        "priority": "medium",
+        "dependencies": [
+          1,
+          3
+        ],
+        "status": "done",
+        "subtasks": [
+          {
+            "id": 1,
+            "title": "Configure VS Code Workspace Settings",
+            "description": "Set up .vscode/settings.json with recommended editor configurations and extensions tailored for the project.",
+            "dependencies": [],
+            "details": "Define workspace-specific settings such as indentation, line endings, and enable/disable extensions in .vscode/settings.json. Ensure these settings override global user settings and are version-controlled for team consistency.",
+            "status": "done",
+            "testStrategy": "Open the project in VS Code and verify that the recommended settings and extensions are applied automatically."
+          },
+          {
+            "id": 2,
+            "title": "Set Up Debugging Configuration for Next.js",
+            "description": "Create and configure .vscode/launch.json to enable debugging for Next.js applications within VS Code.",
+            "dependencies": [],
+            "details": "Add launch configurations for Next.js in launch.json, specifying runtime executable, environment variables, and breakpoints support. Ensure compatibility with both development and production modes.",
+            "status": "done",
+            "testStrategy": "Start a debug session in VS Code and confirm that breakpoints, step-through, and variable inspection work as expected."
+          },
+          {
+            "id": 3,
+            "title": "Implement Type-Safe Environment Variable Management",
+            "description": "Set up a system to manage environment variables with type safety and runtime validation.",
+            "dependencies": [],
+            "details": "Integrate a library or custom utility to validate and type-check environment variables at runtime. Document required variables and ensure errors are thrown for missing or invalid types.",
+            "status": "done",
+            "testStrategy": "Run the application with various environment variable scenarios and verify that type errors are caught and reported at runtime."
+          },
+          {
+            "id": 4,
+            "title": "Write Comprehensive Onboarding Documentation",
+            "description": "Create onboarding documentation covering project setup, workflows, and troubleshooting for new developers.",
+            "dependencies": [],
+            "details": "Document step-by-step setup instructions, common development workflows, debugging procedures, and troubleshooting tips. Include screenshots or code snippets where helpful.",
+            "status": "done",
+            "testStrategy": "Have a new developer follow the documentation to set up the environment and report any gaps or confusion."
+          },
+          {
+            "id": 5,
+            "title": "Validate and Review Developer Environment Setup",
+            "description": "Test and review the entire developer environment to ensure all configurations and documentation work as intended.",
+            "dependencies": [
+              "5.1",
+              "5.2",
+              "5.3",
+              "5.4"
+            ],
+            "details": "Open the project in VS Code, verify settings and extensions, test debugging, validate environment variable management, and review onboarding documentation with a new developer.",
+            "status": "done",
+            "testStrategy": "Perform a full environment setup and workflow walkthrough, confirming each component functions correctly and documentation is clear."
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "title": "Integrate Performance & Optimization Tools",
+        "description": "Set up bundle analysis, build optimizations, Web Vitals tracking, image optimization, and caching strategies.",
+        "details": "Install and configure bundle analyzer (e.g., @next/bundle-analyzer). Apply build optimizations: code splitting, tree shaking. Integrate Web Vitals tracking (e.g., next/web-vitals). Set up image optimization using Next.js built-in features. Configure cache headers for static assets and API responses.",
+        "testStrategy": "Run bundle analyzer and review output. Measure build size and performance before/after optimizations. Validate Web Vitals metrics in production. Test image optimization and cache headers using browser dev tools.",
+        "priority": "medium",
+        "dependencies": [
+          4
+        ],
+        "status": "done",
+        "subtasks": [
+          {
+            "id": 1,
+            "title": "Install and Configure Bundle Analyzer",
+            "description": "Set up @next/bundle-analyzer to visualize and analyze JavaScript bundle sizes and dependencies.",
+            "dependencies": [],
+            "details": "Install @next/bundle-analyzer, configure next.config.js to enable the analyzer when ANALYZE=true, and add a script to run the analyzer during builds. Review the generated visual report to identify large or unnecessary dependencies[1][2][5].",
+            "status": "done",
+            "testStrategy": "Run ANALYZE=true npm run build and verify that the bundle analysis report opens in the browser, displaying module sizes and dependencies[1][2][5]."
+          },
+          {
+            "id": 2,
+            "title": "Apply Build Optimizations",
+            "description": "Implement code splitting and tree shaking to reduce bundle size and improve load performance.",
+            "dependencies": [
+              "6.1"
+            ],
+            "details": "Leverage Next.js built-in code splitting. Ensure tree shaking is active by configuring ES modules and avoiding side effects in unused imports. Review bundle analyzer output to confirm reduction in unnecessary code[2].",
+            "status": "done",
+            "testStrategy": "Compare bundle sizes before and after optimizations using the bundle analyzer. Measure page load performance in development and production environments."
+          },
+          {
+            "id": 3,
+            "title": "Integrate Web Vitals Tracking",
+            "description": "Add next/web-vitals to track Core Web Vitals metrics in production.",
+            "dependencies": [],
+            "details": "Import and use next/web-vitals in your application to collect and report Core Web Vitals data. Ensure metrics are sent to your analytics platform for monitoring and alerting.",
+            "status": "done",
+            "testStrategy": "Deploy to a staging or production environment and validate that Web Vitals metrics are being collected and reported correctly."
+          },
+          {
+            "id": 4,
+            "title": "Set Up Image Optimization",
+            "description": "Configure Next.js built-in Image Optimization for automatic resizing, formatting, and lazy loading of images.",
+            "dependencies": [],
+            "details": "Replace standard <img> tags with Next.js <Image> component. Configure domains for external images if needed. Adjust quality and format settings as required for your use case.",
+            "status": "done",
+            "testStrategy": "Test image loading behavior in different viewports and network conditions. Use browser dev tools to verify correct image formats, sizes, and lazy loading."
+          },
+          {
+            "id": 5,
+            "title": "Configure Cache Headers",
+            "description": "Set optimal cache headers for static assets and API responses to improve repeat visit performance.",
+            "dependencies": [],
+            "details": "Define Cache-Control headers for static files served by Next.js. For API routes, implement appropriate caching strategies based on data volatility. Use middleware or server configuration as needed.",
+            "status": "done",
+            "testStrategy": "Use browser dev tools to inspect cache headers for static assets and API responses. Verify that assets are cached as expected and API responses respect caching rules."
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "created": "2025-10-07T15:18:05.908Z",
+      "updated": "2025-10-07T18:41:20.735Z",
+      "description": "Tasks for master context"
+    }
+  }
+}

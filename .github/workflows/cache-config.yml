@@ -1,0 +1,54 @@
+# Reusable cache configuration for GitHub Actions workflows
+# This file documents the caching strategy used across all workflows
+
+# Cache Strategy Overview:
+# 1. Dependencies Cache: Cache node_modules based on pnpm-lock.yaml
+# 2. Next.js Build Cache: Cache .next/cache for faster subsequent builds
+# 3. TypeScript Incremental Cache: Cache TypeScript compilation artifacts
+# 4. Playwright Browser Cache: Cache Playwright browser binaries
+
+# Restore Keys Strategy:
+# - Exact match: Full hash match for perfect restore
+# - Partial match: Prefix match for recent similar builds
+# - OS fallback: OS-level cache for basic restoration
+
+# Cache Key Format: ${runner.os}-${cache-type}-${primary-hash}-${secondary-hash}
+
+caching:
+  dependencies:
+    path: |
+      ~/.pnpm-store
+      node_modules
+    key: ${{ runner.os }}-pnpm-${{ hashFiles('**/pnpm-lock.yaml') }}
+    restore-keys: |
+      ${{ runner.os }}-pnpm-
+
+  nextjs-build:
+    path: |
+      ${{ github.workspace }}/.next/cache
+    key: ${{ runner.os }}-nextjs-${{ hashFiles('**/pnpm-lock.yaml') }}-${{ hashFiles('**/*.js', '**/*.jsx', '**/*.ts', '**/*.tsx', '**/*.md', 'posts/**/*') }}
+    restore-keys: |
+      ${{ runner.os }}-nextjs-${{ hashFiles('**/pnpm-lock.yaml') }}-
+      ${{ runner.os }}-nextjs-
+
+  typescript:
+    path: |
+      **/*.tsbuildinfo
+      .next/types
+    key: ${{ runner.os }}-typescript-${{ hashFiles('**/tsconfig.json', '**/*.ts', '**/*.tsx') }}
+    restore-keys: |
+      ${{ runner.os }}-typescript-
+
+  playwright:
+    path: |
+      ~/.cache/ms-playwright
+    key: ${{ runner.os }}-playwright-${{ hashFiles('**/pnpm-lock.yaml') }}
+    restore-keys: |
+      ${{ runner.os }}-playwright-
+
+  eslint:
+    path: |
+      .eslintcache
+    key: ${{ runner.os }}-eslint-${{ hashFiles('**/*.js', '**/*.jsx', '**/*.ts', '**/*.tsx', '.eslintrc*') }}
+    restore-keys: |
+      ${{ runner.os }}-eslint-

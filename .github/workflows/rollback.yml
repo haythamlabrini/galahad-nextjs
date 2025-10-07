@@ -1,0 +1,116 @@
+name: Rollback Deployment
+
+on:
+  workflow_dispatch:
+    inputs:
+      commit_sha:
+        description: 'Commit SHA to rollback to'
+        required: true
+        type: string
+      reason:
+        description: 'Reason for rollback'
+        required: true
+        type: string
+
+jobs:
+  rollback:
+    name: Rollback Production
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment:
+      name: production
+
+    steps:
+      - name: Validate rollback request
+        run: |
+          echo "🔄 Initiating rollback..."
+          echo "Target commit: ${{ inputs.commit_sha }}"
+          echo "Reason: ${{ inputs.reason }}"
+
+      - name: Checkout target commit
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.commit_sha }}
+          fetch-depth: 0
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          version: 9
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: 'pnpm'
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Build application
+        run: pnpm build
+        env:
+          NODE_ENV: production
+          NEXT_TELEMETRY_DISABLED: 1
+
+      - name: Deploy to Vercel Production
+        uses: amondnet/vercel-action@v25
+        with:
+          vercel-token: ${{ secrets.VERCEL_TOKEN }}
+          vercel-org-id: ${{ secrets.VERCEL_ORG_ID }}
+          vercel-project-id: ${{ secrets.VERCEL_PROJECT_ID }}
+          vercel-args: '--prod'
+          scope: ${{ secrets.VERCEL_ORG_ID }}
+          working-directory: ./
+
+      - name: Create rollback summary
+        run: |
+          cat >> $GITHUB_STEP_SUMMARY << EOF
+          # Rollback Completed
+
+          ## Rollback Details
+          - **Target Commit**: \`${{ inputs.commit_sha }}\`
+          - **Reason**: ${{ inputs.reason }}
+          - **Executed By**: @${{ github.actor }}
+          - **Timestamp**: $(date -u +"%Y-%m-%d %H:%M:%S UTC")
+
+          ## Next Steps
+          1. Verify the rollback on production
+          2. Investigate the issue that caused the rollback
+          3. Create a hotfix if needed
+          4. Update team on the situation
+
+          ---
+          [View Production](https://yourdomain.com) | [Vercel Dashboard](https://vercel.com/dashboard)
+          EOF
+
+      - name: Create rollback issue
+        uses: actions/github-script@v7
+        with:
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          script: |
+            await github.rest.issues.create({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              title: `Rollback performed on ${new Date().toISOString().split('T')[0]}`,
+              body: `## Rollback Details
+
+              - **Target Commit**: \`${{ inputs.commit_sha }}\`
+              - **Reason**: ${{ inputs.reason }}
+              - **Executed By**: @${{ github.actor }}
+              - **Workflow Run**: https://github.com/${context.repo.owner}/${context.repo.repo}/actions/runs/${context.runId}
+
+              ## Action Items
+              - [ ] Verify production is working correctly
+              - [ ] Investigate root cause
+              - [ ] Create fix/hotfix PR
+              - [ ] Document incident
+
+              cc: @team`,
+              labels: ['incident', 'rollback', 'urgent']
+            });
+
+      - name: Notify rollback completion
+        run: |
+          echo "✅ Rollback completed successfully!"
+          echo "Production has been rolled back to commit: ${{ inputs.commit_sha }}"
