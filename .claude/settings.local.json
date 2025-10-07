@@ -56,5 +56,5 @@
     "ask": []
   },
   "enableAllProjectMcpServers": true,
-  "enabledMcpjsonServers": ["memory"]
+  "enabledMcpjsonServers": ["memory", "task-master-ai"]
 }

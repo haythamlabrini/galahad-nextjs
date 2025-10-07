@@ -1,6 +1,27 @@
 {
-  "name": "nextjs-blog",
-  "version": "0.1.0",
+  "name": "next-launch",
+  "version": "1.0.0",
+  "description": "Modern Next.js 15 starter template with TypeScript, Tailwind CSS, and production-ready features",
+  "keywords": [
+    "nextjs",
+    "react",
+    "typescript",
+    "tailwindcss",
+    "starter-template",
+    "boilerplate",
+    "nextjs-15",
+    "react-19"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/next-launch"
+  },
+  "homepage": "https://github.com/yourusername/next-launch#readme",
+  "bugs": {
+    "url": "https://github.com/yourusername/next-launch/issues"
+  },
   "private": true,
   "type": "module",
   "scripts": {

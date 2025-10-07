@@ -1,18 +1,20 @@
-import ConnectLinks from "@/components/ConnectLinks";
-import Hero from "@/components/Hero";
+import FeaturesSection from "@/components/FeaturesSection";
 import HomeStructuredData from "@/components/HomeStructuredData";
-import RecentWriting from "@/components/RecentWriting";
-import SkillsSection from "@/components/SkillsSection";
+import QuickStartSection from "@/components/QuickStartSection";
+import ResourcesSection from "@/components/ResourcesSection";
+import TechStack from "@/components/TechStack";
+import TemplateHero from "@/components/TemplateHero";
 
 export default function Home() {
   return (
     <>
       <HomeStructuredData />
       <div className="mx-auto max-w-3xl">
-        <Hero />
-        <SkillsSection />
-        <RecentWriting />
-        <ConnectLinks />
+        <TemplateHero />
+        <FeaturesSection />
+        <TechStack />
+        <QuickStartSection />
+        <ResourcesSection />
       </div>
     </>
   );

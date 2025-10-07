@@ -1,8 +1,8 @@
-# Next.js Blog - Project Setup
+# Next Launch - Next.js Starter Template
 
 ## Overview
 
-A modern, minimalistic blog built with Next.js 15, React 19, TypeScript, and Markdown support. Features a professional black & white design with strategic red accents, full dark/light mode support, and mobile-first responsive design.
+A modern, production-ready Next.js 15 starter template with React 19, TypeScript, and Tailwind CSS. Features a professional black & white design with strategic red accents, full dark/light mode support, mobile-first responsive design, and a built-in blog system. Perfect for developers who want to skip the boilerplate and start building.
 
 ## Tech Stack
 
@@ -31,7 +31,7 @@ app/
    feed.xml/
       route.ts                 # RSS feed generation
    layout.tsx                  # Root layout with theme provider & header
-   page.tsx                    # Home page with Hero & Skills sections
+   page.tsx                    # Home page with template showcase
    globals.css                 # Global styles and syntax highlighting
    tailwind.css                # Custom animations
 components/
@@ -39,11 +39,14 @@ components/
    BlogSearch.tsx              # Search input component
    BlogStats.tsx               # Post count display
    EmptyState.tsx              # No results state
-   Hero.tsx                    # Home page hero section
+   FeaturesSection.tsx         # Template features showcase
    PostItem.tsx                # Blog post card component
-   SkillsSection.tsx           # Skills/experience section
+   QuickStartSection.tsx       # Getting started guide
+   ResourcesSection.tsx        # Resources and helpful links
    SortDropdown.tsx            # Sort options dropdown
    TagFilter.tsx               # Tag filter buttons
+   TechStack.tsx               # Technology stack display
+   TemplateHero.tsx            # Home page hero section
    ThemeProvider.tsx           # next-themes wrapper (client component)
    ThemeToggle.tsx             # Theme switch button (sun/moon icon)
 lib/
@@ -68,7 +71,78 @@ pnpm build
 
 # Start production server
 pnpm start
+
+# Run tests
+pnpm test
+
+# Run E2E tests
+pnpm test:e2e
+
+# Lint code
+pnpm lint
+
+# Format code
+pnpm format
 ```
+
+## Getting Started with the Template
+
+### First Steps
+
+1. **Clone and Install**
+   ```bash
+   git clone https://github.com/yourusername/next-launch.git my-project
+   cd my-project
+   pnpm install
+   ```
+
+2. **Update Site Metadata**
+   - Edit `config/site.ts` to update site name, title, description, and social links
+   - Update `package.json` with your project name and details
+
+3. **Customize Theme Colors**
+   - Edit `tailwind.config.js` to change brand colors
+   - Modify color variables in `app/globals.css` if needed
+
+4. **Replace Homepage Content**
+   - The current homepage showcases template features
+   - Update `app/page.tsx` to replace with your own content
+   - Or keep the template showcase and customize the copy
+
+5. **Add Your Content**
+   - Add blog posts in `posts/[tag]/[slug].md`
+   - Update navigation in `config/site.ts`
+   - Create new pages in `app/` directory
+
+6. **Configure Environment Variables**
+   - Copy `.env.example` to `.env.local`
+   - Set `NEXT_PUBLIC_BASE_URL` to your domain (required for production)
+
+### What to Customize
+
+#### Essential Customizations
+- `config/site.ts` - Site metadata, navigation, social links
+- `package.json` - Project name, description, repository
+- `.env.local` - Environment variables (copy from `.env.example`)
+
+#### Optional Customizations
+- `tailwind.config.js` - Theme colors and design tokens
+- `app/globals.css` - Global styles and CSS variables
+- `components/TemplateHero.tsx` - Hero section content
+- `components/FeaturesSection.tsx` - Features showcase
+- `app/layout.tsx` - Root layout and metadata
+
+### Homepage Components
+
+The template includes 5 homepage sections:
+
+1. **TemplateHero** - Main hero with CTAs
+2. **FeaturesSection** - Key features organized by category
+3. **TechStack** - Technology stack showcase
+4. **QuickStartSection** - Getting started guide
+5. **ResourcesSection** - Helpful links and resources
+
+You can use these as-is, customize them, or replace them with your own components.
 
 ## Design System
 

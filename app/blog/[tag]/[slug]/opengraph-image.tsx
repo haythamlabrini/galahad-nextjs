@@ -81,7 +81,7 @@ export default async function Image({
             fontWeight: "bold",
           }}
         >
-          Haytham
+          Next Launch
         </div>
 
         {/* Reading Time */}

@@ -38,18 +38,18 @@ export interface SiteConfig {
 const baseUrl = getBaseUrl();
 
 export const siteConfig: SiteConfig = {
-  name: "Haytham",
-  title: "Haytham | Bold presence. Clear mind.",
+  name: "Next Launch",
+  title: "Next Launch - Modern Next.js 15 Starter Template",
   description:
-    "Bold presence. Clear mind. Authentic impact. A personal blog on web development, JavaScript, and modern frameworks.",
-  tagline: "Bold presence. Clear mind.",
-  bio: "Full-stack engineer and engineering manager building scalable systems.",
+    "Production-ready Next.js 15 starter template with React 19, TypeScript, Tailwind CSS, dark mode, and more. Start building faster.",
+  tagline: "Build faster with Next Launch",
+  bio: "A modern, production-ready Next.js starter template for developers who want to skip the boilerplate and start building.",
   url: baseUrl,
   locale: "en_US",
 
   author: {
-    name: "Haytham",
-    jobTitle: "Full-stack Engineer & Engineering Manager",
+    name: "Your Name",
+    jobTitle: "Your Title",
   },
 
   links: {
@@ -81,19 +81,19 @@ export const siteConfig: SiteConfig = {
       },
     ],
 
-    // Social media links
+    // Social media links (update these with your own)
     social: [
       {
         name: "GitHub",
-        href: "https://github.com/haytham",
+        href: "https://github.com/yourusername/next-launch",
       },
       {
         name: "LinkedIn",
-        href: "https://linkedin.com/in/haytham",
+        href: "https://linkedin.com/in/yourusername",
       },
       {
         name: "Twitter",
-        href: "https://twitter.com/haytham",
+        href: "https://twitter.com/yourusername",
       },
     ],
   },
