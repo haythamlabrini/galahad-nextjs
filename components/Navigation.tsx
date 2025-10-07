@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import ThemeToggle from "./ThemeToggle";
+import { siteConfig } from "@/config/site";
 
 export default function Navigation() {
   const pathname = usePathname();
@@ -20,7 +21,7 @@ export default function Navigation() {
         href="/"
         className="font-heading text-xl font-extrabold tracking-tight text-brand-light-text transition-colors hover:text-brand-purple dark:text-brand-white sm:text-2xl"
       >
-        Haytham
+        {siteConfig.name}
       </Link>
       <div className="flex items-center gap-4 sm:gap-6">
         <Link

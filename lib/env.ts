@@ -14,7 +14,7 @@ const envSchema = {
   // Public environment variables (available in browser)
   NEXT_PUBLIC_BASE_URL: {
     required: false,
-    default: "https://haytham.com",
+    default: "https://galahad-template.vercel.app",
     description: "Base URL for the site (used for SEO, OG images, RSS feed)",
   },
 
@@ -136,7 +136,9 @@ validateRequiredEnvVars();
  * Get the base URL for the site with proper fallback
  */
 export function getBaseUrl(): string {
-  return getEnvVar("NEXT_PUBLIC_BASE_URL") ?? "https://haytham.com";
+  return (
+    getEnvVar("NEXT_PUBLIC_BASE_URL") ?? "https://galahad-template.vercel.app"
+  );
 }
 
 /**

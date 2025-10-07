@@ -70,13 +70,9 @@ export function generateAuthorSchema(
   return {
     "@context": "https://schema.org",
     "@type": "Person",
-    name: "Haytham",
+    name: "Galahad Nextjs",
     url: baseUrl,
-    sameAs: [
-      "https://github.com/haytham",
-      "https://linkedin.com/in/haytham",
-      "https://twitter.com/haytham",
-    ],
+    sameAs: [],
   };
 }
 
@@ -90,9 +86,9 @@ export function generateWebSiteSchema(
   return {
     "@context": "https://schema.org",
     "@type": "WebSite",
-    name: "Haytham",
+    name: "Galahad Nextjs",
     url: baseUrl,
-    description: "Bold presence. Clear mind. Authentic impact.",
+    description: "Galahad Next.js starter template.",
     potentialAction: {
       "@type": "SearchAction",
       target: {
@@ -116,23 +112,11 @@ export function generateOrganizationSchema(
     "@type": "ProfilePage",
     mainEntity: {
       "@type": "Person",
-      name: "Haytham",
+      name: "Galahad Nextjs",
       url: baseUrl,
-      jobTitle: "Full-stack Engineer & Engineering Manager",
-      description: "Bold presence. Clear mind. Authentic impact.",
-      sameAs: [
-        "https://github.com/haytham",
-        "https://linkedin.com/in/haytham",
-        "https://twitter.com/haytham",
-      ],
-      knowsAbout: [
-        "Next.js",
-        "React",
-        "TypeScript",
-        "PostgreSQL",
-        "Engineering Management",
-        "Full-stack Development",
-      ],
+      description: "Galahad Next.js starter template.",
+      sameAs: [],
+      knowsAbout: ["Next.js", "React", "TypeScript"],
     },
   };
 }

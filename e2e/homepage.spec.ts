@@ -7,7 +7,7 @@ test.describe("Homepage", () => {
   });
 
   test("should load successfully", async ({ page }) => {
-    await expect(page).toHaveTitle(/Haytham/);
+    await expect(page).toHaveTitle(/Galahad Nextjs/);
   });
 
   test("should display hero section", async ({ page }) => {

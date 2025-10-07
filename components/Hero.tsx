@@ -3,7 +3,7 @@ export default function Hero() {
     <section className="mb-10 animate-fade-in sm:mb-12">
       {/* Main heading with brand typography */}
       <h1 className="mb-5 font-heading text-3xl font-bold leading-tight tracking-tight text-brand-light-text dark:text-brand-white sm:mb-6 sm:text-4xl md:text-5xl lg:text-6xl xl:text-7xl">
-        👋 Hi, I&apos;m Haytham
+        👋 Welcome to Galahad Nextjs
       </h1>
 
       {/* Tagline with accent font */}

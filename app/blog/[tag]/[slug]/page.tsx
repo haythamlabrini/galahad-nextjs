@@ -33,7 +33,7 @@ export async function generateMetadata({
   const baseUrl = getBaseUrl();
 
   return {
-    title: `${postData.title} | Haytham`,
+    title: `${postData.title} | Galahad Nextjs`,
     description: postData.excerpt,
     alternates: {
       canonical: `${baseUrl}/blog/${tag}/${slug}`,
@@ -43,7 +43,7 @@ export async function generateMetadata({
       description: postData.excerpt,
       type: "article",
       publishedTime: postData.date,
-      authors: ["Haytham"],
+      authors: ["Galahad Nextjs"],
       tags: [postData.tag],
       url: `${baseUrl}/blog/${tag}/${slug}`,
     },

@@ -256,7 +256,7 @@ Create `.env.example`:
 ```bash
 # Site Configuration
 NEXT_PUBLIC_BASE_URL=http://localhost:3000
-NEXT_PUBLIC_SITE_NAME=Haytham
+NEXT_PUBLIC_SITE_NAME="Galahad Template"
 
 # Node Environment
 NODE_ENV=development

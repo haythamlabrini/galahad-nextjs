@@ -32,7 +32,9 @@ export default function QuickStartSection() {
       {/* Step 1: Clone & Install */}
       <div className="mb-8 sm:mb-10">
         <h3 className="mb-3 font-heading text-xl font-semibold text-brand-light-text dark:text-white sm:mb-4 sm:text-2xl">
-          <span className="text-brand-purple dark:text-brand-purple-dark">1.</span>{" "}
+          <span className="text-brand-purple dark:text-brand-purple-dark">
+            1.
+          </span>{" "}
           Clone & Install
         </h3>
         <p className="mb-4 font-body text-base text-brand-light-text-secondary dark:text-brand-dark-gray sm:text-lg">
@@ -59,7 +61,9 @@ export default function QuickStartSection() {
       {/* Step 2: Run Development Server */}
       <div className="mb-8 sm:mb-10">
         <h3 className="mb-3 font-heading text-xl font-semibold text-brand-light-text dark:text-white sm:mb-4 sm:text-2xl">
-          <span className="text-brand-purple dark:text-brand-purple-dark">2.</span>{" "}
+          <span className="text-brand-purple dark:text-brand-purple-dark">
+            2.
+          </span>{" "}
           Run Development Server
         </h3>
         <p className="mb-4 font-body text-base text-brand-light-text-secondary dark:text-brand-dark-gray sm:text-lg">
@@ -82,7 +86,9 @@ export default function QuickStartSection() {
       {/* Step 3: Customize */}
       <div className="mb-8 sm:mb-10">
         <h3 className="mb-3 font-heading text-xl font-semibold text-brand-light-text dark:text-white sm:mb-4 sm:text-2xl">
-          <span className="text-brand-purple dark:text-brand-purple-dark">3.</span>{" "}
+          <span className="text-brand-purple dark:text-brand-purple-dark">
+            3.
+          </span>{" "}
           Customize
         </h3>
         <p className="mb-4 font-body text-base text-brand-light-text-secondary dark:text-brand-dark-gray sm:text-lg">

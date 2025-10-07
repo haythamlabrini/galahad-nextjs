@@ -4,14 +4,14 @@ import { getBaseUrl } from "@/lib/env";
 const baseUrl = getBaseUrl();
 
 export const metadata: Metadata = {
-  title: "Blog | Haytham",
+  title: "Blog | Galahad Nextjs",
   description:
     "Insights and articles on web development, JavaScript, React, TypeScript, and modern frameworks.",
   alternates: {
     canonical: `${baseUrl}/blog`,
   },
   openGraph: {
-    title: "Blog | Haytham",
+    title: "Blog | Galahad Nextjs",
     description:
       "Insights and articles on web development, JavaScript, React, TypeScript, and modern frameworks.",
     type: "website",
@@ -19,7 +19,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Blog | Haytham",
+    title: "Blog | Galahad Nextjs",
     description:
       "Insights and articles on web development, JavaScript, React, TypeScript, and modern frameworks.",
   },

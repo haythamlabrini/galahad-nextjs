@@ -52,14 +52,13 @@
       "Bash(pnpm playwright test:*)",
       "Bash(pkill:*)",
       "Bash(find:*)",
-      "Bash(do)"
+      "Bash(do)",
+      "Bash(pnpm list:*)",
+      "Bash(echo $NODE_ENV)"
     ],
     "deny": [],
     "ask": []
   },
   "enableAllProjectMcpServers": true,
-  "enabledMcpjsonServers": [
-    "memory",
-    "task-master-ai"
-  ]
+  "enabledMcpjsonServers": ["memory", "task-master-ai"]
 }

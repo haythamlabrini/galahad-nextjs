@@ -9,6 +9,9 @@ const withBundleAnalyzer = bundleAnalyzer({
 const nextConfig = {
   reactStrictMode: true,
 
+  // Output file tracing root (silences monorepo lockfile warnings)
+  outputFileTracingRoot: process.cwd(),
+
   // TypeScript configuration
   typescript: {
     ignoreBuildErrors: false,

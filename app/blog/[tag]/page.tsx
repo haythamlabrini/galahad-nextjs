@@ -27,7 +27,7 @@ export async function generateMetadata({
   const baseUrl = getBaseUrl();
 
   return {
-    title: `${capitalizedTag} Articles | Haytham`,
+    title: `${capitalizedTag} Articles | Galahad Nextjs`,
     description: `Expert insights and tutorials on ${tag}. Browse all ${capitalizedTag} articles.`,
     alternates: {
       canonical: `${baseUrl}/blog/${tag}`,
@@ -89,7 +89,10 @@ export default async function TagArchive({
         <nav className="text-brand-gray mb-6 text-sm" aria-label="Breadcrumb">
           <ol className="flex items-center gap-2">
             <li>
-              <Link href="/" className="transition-colors hover:text-brand-purple">
+              <Link
+                href="/"
+                className="transition-colors hover:text-brand-purple"
+              >
                 Home
               </Link>
             </li>

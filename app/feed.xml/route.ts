@@ -8,7 +8,7 @@ export async function GET() {
   const rss = `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Haytham | Blog</title>
+    <title>Galahad Nextjs | Blog</title>
     <link>${baseUrl}/blog</link>
     <description>Bold presence. Clear mind. Authentic impact. A personal blog on web development, JavaScript, and modern frameworks.</description>
     <language>en</language>
