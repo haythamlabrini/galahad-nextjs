@@ -26,6 +26,7 @@ export default function Navigation() {
       <div className="flex items-center gap-4 sm:gap-6">
         <Link
           href="/"
+          aria-current={isActive("/") ? "page" : undefined}
           className={`relative text-sm font-medium transition-colors sm:text-base ${
             isActive("/")
               ? "text-brand-purple dark:text-brand-purple"
@@ -34,11 +35,15 @@ export default function Navigation() {
         >
           Home
           {isActive("/") && (
-            <span className="absolute -bottom-1 left-0 right-0 h-0.5 rounded-full bg-brand-purple" />
+            <span
+              className="absolute -bottom-1 left-0 right-0 h-0.5 rounded-full bg-brand-purple"
+              aria-hidden="true"
+            />
           )}
         </Link>
         <Link
           href="/blog"
+          aria-current={isActive("/blog") ? "page" : undefined}
           className={`relative text-sm font-medium transition-colors sm:text-base ${
             isActive("/blog")
               ? "text-brand-purple dark:text-brand-purple"
@@ -47,7 +52,10 @@ export default function Navigation() {
         >
           Blog
           {isActive("/blog") && (
-            <span className="absolute -bottom-1 left-0 right-0 h-0.5 rounded-full bg-brand-purple" />
+            <span
+              className="absolute -bottom-1 left-0 right-0 h-0.5 rounded-full bg-brand-purple"
+              aria-hidden="true"
+            />
           )}
         </Link>
         <ThemeToggle />

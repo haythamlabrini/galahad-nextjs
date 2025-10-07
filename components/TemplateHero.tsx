@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { siteConfig } from "@/config/site";
 
 /**
  * TemplateHero Component
@@ -23,7 +24,7 @@ export default function TemplateHero() {
       {/* Main Heading */}
       <h1
         id="hero-heading"
-        className="mb-4 font-heading text-3xl font-extrabold text-brand-light-text dark:text-white sm:mb-6 sm:text-4xl md:text-5xl lg:text-6xl"
+        className="mb-4 font-heading text-2xl font-extrabold text-brand-light-text dark:text-white sm:mb-6 sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl"
       >
         Build Faster with{" "}
         <span className="text-brand-purple dark:text-brand-purple-dark">
@@ -53,34 +54,34 @@ export default function TemplateHero() {
       </p>
 
       {/* CTA Buttons */}
-      <div className="flex flex-col gap-4 sm:flex-row sm:gap-6">
-        {/* Primary CTA - Get Started */}
+      <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:gap-6">
+        {/* Primary CTA - Get Started (Enhanced) */}
         <Link
           href="#quick-start"
-          className="inline-flex min-h-[44px] items-center justify-center rounded-lg bg-brand-purple px-6 py-3 font-body text-base font-semibold text-white transition-all hover:bg-brand-purple-dark focus:outline-none focus:ring-2 focus:ring-brand-purple focus:ring-offset-2 focus:ring-offset-white dark:bg-brand-purple-dark dark:hover:bg-brand-purple dark:focus:ring-offset-brand-black sm:text-lg"
+          className="inline-flex min-h-[52px] items-center justify-center rounded-lg bg-brand-purple px-8 py-4 font-body text-lg font-semibold text-white shadow-xl transition-all hover:scale-105 hover:bg-brand-purple-dark hover:shadow-2xl focus:outline-none focus:ring-2 focus:ring-brand-purple focus:ring-offset-2 focus:ring-offset-white dark:bg-brand-purple-dark dark:hover:bg-brand-purple dark:focus:ring-offset-brand-black"
           aria-label="Scroll to quick start guide"
         >
           Get Started
         </Link>
 
-        {/* Secondary CTA - View Demo */}
+        {/* Secondary CTA - View Demo (Reduced prominence) */}
         <Link
           href="/blog"
-          className="inline-flex min-h-[44px] items-center justify-center rounded-lg border-2 border-brand-light-border bg-transparent px-6 py-3 font-body text-base font-semibold text-brand-light-text transition-all hover:border-brand-purple hover:text-brand-purple focus:outline-none focus:ring-2 focus:ring-brand-purple focus:ring-offset-2 focus:ring-offset-white dark:border-white/10 dark:text-white dark:hover:border-brand-purple-dark dark:hover:text-brand-purple-dark dark:focus:ring-offset-brand-black sm:text-lg"
+          className="inline-flex min-h-[44px] items-center justify-center rounded-lg border-2 border-brand-light-border bg-transparent px-6 py-3 font-body text-base font-medium text-brand-light-text transition-all hover:border-brand-purple hover:text-brand-purple focus:outline-none focus:ring-2 focus:ring-brand-purple focus:ring-offset-2 focus:ring-offset-white dark:border-white/10 dark:text-white dark:hover:border-brand-purple-dark dark:hover:text-brand-purple-dark dark:focus:ring-offset-brand-black"
           aria-label="View blog system demo"
         >
           View Demo
         </Link>
 
-        {/* Tertiary CTA - GitHub */}
+        {/* Tertiary CTA - GitHub (Text link style) */}
         <a
-          href="https://github.com/yourusername/galahad"
+          href={siteConfig.github.url}
           target="_blank"
           rel="noopener noreferrer"
-          className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-lg border-2 border-brand-light-border bg-transparent px-6 py-3 font-body text-base font-semibold text-brand-light-text transition-all hover:border-brand-purple hover:text-brand-purple focus:outline-none focus:ring-2 focus:ring-brand-purple focus:ring-offset-2 focus:ring-offset-white dark:border-white/10 dark:text-white dark:hover:border-brand-purple-dark dark:hover:text-brand-purple-dark dark:focus:ring-offset-brand-black sm:text-lg"
+          className="inline-flex items-center gap-2 font-body text-base font-medium text-brand-purple transition-colors hover:text-brand-purple-dark dark:text-brand-purple-dark dark:hover:text-brand-purple"
           aria-label="View source code on GitHub (opens in new tab)"
         >
-          GitHub
+          View on GitHub
           <svg
             className="h-5 w-5"
             fill="none"

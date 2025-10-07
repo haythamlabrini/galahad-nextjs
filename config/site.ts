@@ -24,6 +24,11 @@ export interface SiteConfig {
   bio: string;
   url: string;
   locale: string;
+  github: {
+    url: string;
+    repo: string;
+    owner: string;
+  };
   links: {
     navigation: NavLink[];
     footer: NavLink[];
@@ -46,6 +51,13 @@ export const siteConfig: SiteConfig = {
   bio: "A modern, production-ready Next.js starter template for developers who want to skip the boilerplate and start building.",
   url: baseUrl,
   locale: "en_US",
+
+  // GitHub repository configuration (update with your repository details)
+  github: {
+    url: "https://github.com/yourusername/galahad-nextjs",
+    repo: "galahad-nextjs",
+    owner: "yourusername",
+  },
 
   author: {
     name: "Your Name",
@@ -85,7 +97,7 @@ export const siteConfig: SiteConfig = {
     social: [
       {
         name: "GitHub",
-        href: "https://github.com/yourusername/galahad",
+        href: "https://github.com/yourusername/galahad-nextjs",
       },
       {
         name: "LinkedIn",

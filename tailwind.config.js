@@ -40,7 +40,7 @@ module.exports = {
       },
       boxShadow: {
         subtle: "0 4px 14px rgba(0,0,0,0.1)",
-        "button-hover": "0 4px 20px rgba(230, 57, 70, 0.3)",
+        "button-hover": "0 4px 20px rgba(124, 58, 237, 0.3)",
       },
       animation: {
         "fade-in": "fadeIn 0.5s ease-in-out",

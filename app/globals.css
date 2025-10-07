@@ -20,7 +20,7 @@
   padding: 1rem;
   padding-top: 2.5rem; /* Make room for language indicator and copy button */
   border-radius: 0.5rem;
-  border-left: 4px solid #e63946;
+  border-left: 4px solid #7c3aed;
   overflow-x: auto;
   position: relative;
 }
@@ -114,21 +114,21 @@
 /* Skip to content link (hidden unless focused) */
 .skip-to-content {
   position: absolute;
-  top: -100%;
-  left: 50%;
-  transform: translateX(-50%);
+  left: -9999px;
   z-index: 100;
   padding: 1rem 2rem;
-  background-color: #e63946;
+  background-color: #7c3aed;
   color: white;
   font-weight: 600;
   border-radius: 0.5rem;
   text-decoration: none;
-  transition: top 0.3s;
+  transition: all 0.3s;
 }
 
 .skip-to-content:focus {
+  left: 50%;
   top: 1rem;
+  transform: translateX(-50%);
 }
 
 /* Smooth scroll behavior for browsers that support it */
@@ -140,13 +140,13 @@
 
 /* Enhanced focus visible for better accessibility */
 :focus-visible {
-  outline: 2px solid #e63946;
+  outline: 2px solid #7c3aed;
   outline-offset: 2px;
 }
 
 /* Dark mode focus adjustments */
 .dark :focus-visible {
-  outline-color: #d32f3c;
+  outline-color: #9333ea;
 }
 
 .hljs-emphasis {
@@ -155,4 +155,30 @@
 
 .hljs-strong {
   font-weight: bold;
+}
+
+/* Custom scrollbar for code blocks */
+pre::-webkit-scrollbar {
+  height: 8px;
+}
+
+pre::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+pre::-webkit-scrollbar-thumb {
+  background: #7c3aed;
+  border-radius: 4px;
+}
+
+pre::-webkit-scrollbar-thumb:hover {
+  background: #6d28d9;
+}
+
+.dark pre::-webkit-scrollbar-thumb {
+  background: #9333ea;
+}
+
+.dark pre::-webkit-scrollbar-thumb:hover {
+  background: #a855f7;
 }

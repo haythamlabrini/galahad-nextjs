@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { siteConfig } from "@/config/site";
 
 /**
  * QuickStartSection Component
@@ -41,13 +42,19 @@ export default function QuickStartSection() {
           Clone the repository and install dependencies with your preferred
           package manager
         </p>
-        <pre className="overflow-x-auto rounded-lg border-l-4 border-brand-purple bg-brand-light-gray p-4 dark:border-brand-purple-dark dark:bg-brand-charcoal">
-          <code className="font-mono text-sm text-brand-light-text dark:text-white">
+        <pre
+          className="overflow-x-auto rounded-lg border-l-4 border-brand-purple bg-brand-light-gray p-4 dark:border-brand-purple-dark dark:bg-brand-charcoal"
+          aria-label="Bash commands for cloning and installing"
+        >
+          <code
+            className="font-mono text-xs text-brand-light-text dark:text-white sm:text-sm"
+            lang="bash"
+          >
             <span className="text-brand-light-text-secondary dark:text-brand-dark-gray">
               # Clone the repository
             </span>
-            {"\n"}git clone https://github.com/yourusername/galahad.git
-            {"\n"}cd galahad
+            {"\n"}git clone {siteConfig.github.url}
+            {"\n"}cd {siteConfig.github.repo}
             {"\n"}
             {"\n"}
             <span className="text-brand-light-text-secondary dark:text-brand-dark-gray">
@@ -69,8 +76,14 @@ export default function QuickStartSection() {
         <p className="mb-4 font-body text-base text-brand-light-text-secondary dark:text-brand-dark-gray sm:text-lg">
           Start the development server and see your site live
         </p>
-        <pre className="overflow-x-auto rounded-lg border-l-4 border-brand-purple bg-brand-light-gray p-4 dark:border-brand-purple-dark dark:bg-brand-charcoal">
-          <code className="font-mono text-sm text-brand-light-text dark:text-white">
+        <pre
+          className="overflow-x-auto rounded-lg border-l-4 border-brand-purple bg-brand-light-gray p-4 dark:border-brand-purple-dark dark:bg-brand-charcoal"
+          aria-label="Bash command to start dev server"
+        >
+          <code
+            className="font-mono text-xs text-brand-light-text dark:text-white sm:text-sm"
+            lang="bash"
+          >
             pnpm dev
           </code>
         </pre>

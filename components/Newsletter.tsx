@@ -65,13 +65,17 @@ export default function Newsletter() {
               placeholder="your@email.com"
               required
               disabled={status === "loading"}
+              aria-describedby={
+                status === "error" ? "newsletter-error" : undefined
+              }
+              aria-invalid={status === "error"}
               className="flex-1 rounded-lg border border-brand-light-border bg-white px-4 py-3 text-base text-brand-light-text placeholder-brand-light-text-secondary/60 focus:border-transparent focus:outline-none focus:ring-2 focus:ring-brand-purple disabled:cursor-not-allowed disabled:opacity-50 dark:border-white/10 dark:bg-brand-charcoal/50 dark:text-brand-white dark:placeholder-brand-dark-gray/60"
               aria-label="Email address"
             />
             <button
               type="submit"
               disabled={status === "loading"}
-              className="min-h-[44px] whitespace-nowrap rounded-lg bg-brand-purple px-6 py-3 font-semibold text-white shadow-lg transition-all hover:scale-105 hover:bg-red-600 hover:shadow-xl focus:outline-none focus:ring-2 focus:ring-brand-purple focus:ring-offset-2 focus:ring-offset-white disabled:cursor-not-allowed disabled:opacity-50 disabled:hover:scale-100 dark:hover:bg-red-700 dark:focus:ring-offset-brand-charcoal/20"
+              className="min-h-[44px] whitespace-nowrap rounded-lg bg-brand-purple px-6 py-3 font-semibold text-white shadow-lg transition-all hover:scale-105 hover:bg-brand-purple-dark hover:shadow-xl focus:outline-none focus:ring-2 focus:ring-brand-purple focus:ring-offset-2 focus:ring-offset-white disabled:cursor-not-allowed disabled:opacity-50 disabled:hover:scale-100 dark:bg-brand-purple-dark dark:hover:bg-brand-purple dark:focus:ring-offset-brand-charcoal/20"
             >
               {status === "loading" ? (
                 <span className="inline-flex items-center gap-2">
@@ -104,12 +108,18 @@ export default function Newsletter() {
         )}
 
         {status === "error" && (
-          <div className="mt-3 flex items-center justify-center gap-2 text-sm text-red-600 dark:text-red-400">
+          <div
+            id="newsletter-error"
+            role="alert"
+            aria-live="polite"
+            className="mt-3 flex items-center justify-center gap-2 text-sm text-red-600 dark:text-red-400"
+          >
             <svg
               className="h-4 w-4"
               fill="none"
               stroke="currentColor"
               viewBox="0 0 24 24"
+              aria-hidden="true"
             >
               <path
                 strokeLinecap="round"

@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { siteConfig } from "@/config/site";
 
 /**
  * ResourcesSection Component
@@ -91,7 +92,7 @@ export default function ResourcesSection() {
             <ul className="space-y-3">
               <li>
                 <a
-                  href="https://github.com/yourusername/next-launch"
+                  href={siteConfig.github.url}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="group flex min-h-[44px] items-center gap-2 font-body text-base text-brand-light-text-secondary transition-colors hover:text-brand-purple dark:text-brand-dark-gray dark:hover:text-brand-purple-dark sm:text-lg"
@@ -108,7 +109,7 @@ export default function ResourcesSection() {
               </li>
               <li>
                 <a
-                  href="https://github.com/yourusername/next-launch/issues"
+                  href={`${siteConfig.github.url}/issues`}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="group flex min-h-[44px] items-center gap-2 font-body text-base text-brand-light-text-secondary transition-colors hover:text-brand-purple dark:text-brand-dark-gray dark:hover:text-brand-purple-dark sm:text-lg"
@@ -205,7 +206,7 @@ export default function ResourcesSection() {
             <ul className="space-y-3">
               <li>
                 <a
-                  href="https://vercel.com/new/clone?repository-url=https://github.com/yourusername/next-launch"
+                  href={`https://vercel.com/new/clone?repository-url=${siteConfig.github.url}`}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="group flex min-h-[44px] items-center gap-2 font-body text-base text-brand-light-text-secondary transition-colors hover:text-brand-purple dark:text-brand-dark-gray dark:hover:text-brand-purple-dark sm:text-lg"
