@@ -10,9 +10,9 @@ module.exports = {
     extend: {
       colors: {
         brand: {
-          red: {
-            DEFAULT: "#D62936", // WCAG AA compliant (4.54:1 contrast with white)
-            dark: "#C62828", // Darker for dark mode
+          purple: {
+            DEFAULT: "#7C3AED", // WCAG AA compliant (4.5:1 contrast with white)
+            dark: "#9333EA", // Optimized for dark mode
           },
           // Dark mode colors
           black: "#111111",

@@ -40,7 +40,7 @@ This document outlines the best practices for blog list pages based on 2025 UX r
 
 - Tag filter chips via `TagFilter` component
 - Each tag shows post count in parentheses
-- Active tag highlighted with brand-red background
+- Active tag highlighted with brand-purple background
 - "All" button to view all posts
 - Tags sorted alphabetically for easy scanning
 

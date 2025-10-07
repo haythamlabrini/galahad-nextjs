@@ -40,7 +40,7 @@ export default class ErrorBoundary extends Component<
           <div className="max-w-md text-center">
             <div className="mb-6">
               <svg
-                className="mx-auto h-16 w-16 text-brand-red/50"
+                className="mx-auto h-16 w-16 text-brand-purple/50"
                 fill="none"
                 stroke="currentColor"
                 viewBox="0 0 24 24"
@@ -63,7 +63,7 @@ export default class ErrorBoundary extends Component<
             </p>
             <button
               onClick={() => window.location.reload()}
-              className="inline-flex min-h-[44px] items-center gap-2 rounded-lg bg-brand-red px-6 py-3 font-semibold text-white shadow-lg transition-all hover:scale-105 hover:bg-red-600 hover:shadow-xl focus:outline-none focus:ring-2 focus:ring-brand-red focus:ring-offset-2 focus:ring-offset-white dark:hover:bg-red-700 dark:focus:ring-offset-brand-black"
+              className="inline-flex min-h-[44px] items-center gap-2 rounded-lg bg-brand-purple px-6 py-3 font-semibold text-white shadow-lg transition-all hover:scale-105 hover:bg-red-600 hover:shadow-xl focus:outline-none focus:ring-2 focus:ring-brand-purple focus:ring-offset-2 focus:ring-offset-white dark:hover:bg-red-700 dark:focus:ring-offset-brand-black"
             >
               <svg
                 className="h-5 w-5"

@@ -1,7 +1,7 @@
 {
-  "name": "next-launch",
+  "name": "galahad",
   "version": "1.0.0",
-  "description": "Modern Next.js 15 starter template with TypeScript, Tailwind CSS, and production-ready features",
+  "description": "Galahad - Modern Next.js 15 starter template with TypeScript, Tailwind CSS, and production-ready features",
   "keywords": [
     "nextjs",
     "react",
@@ -16,11 +16,11 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/yourusername/next-launch"
+    "url": "https://github.com/yourusername/galahad"
   },
-  "homepage": "https://github.com/yourusername/next-launch#readme",
+  "homepage": "https://github.com/yourusername/galahad#readme",
   "bugs": {
-    "url": "https://github.com/yourusername/next-launch/issues"
+    "url": "https://github.com/yourusername/galahad/issues"
   },
   "private": true,
   "type": "module",

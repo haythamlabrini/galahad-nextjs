@@ -38,11 +38,11 @@ export default function EmptyState({
         {searchQuery && selectedTag ? (
           <>
             No posts match your search{" "}
-            <span className="font-medium text-brand-red">
+            <span className="font-medium text-brand-purple">
               &quot;{searchQuery}&quot;
             </span>{" "}
             in the{" "}
-            <span className="font-medium uppercase text-brand-red">
+            <span className="font-medium uppercase text-brand-purple">
               {selectedTag}
             </span>{" "}
             category.
@@ -50,7 +50,7 @@ export default function EmptyState({
         ) : searchQuery ? (
           <>
             No posts match your search{" "}
-            <span className="font-medium text-brand-red">
+            <span className="font-medium text-brand-purple">
               &quot;{searchQuery}&quot;
             </span>
             .
@@ -58,7 +58,7 @@ export default function EmptyState({
         ) : selectedTag ? (
           <>
             No posts found in the{" "}
-            <span className="font-medium uppercase text-brand-red">
+            <span className="font-medium uppercase text-brand-purple">
               {selectedTag}
             </span>{" "}
             category.
@@ -69,7 +69,7 @@ export default function EmptyState({
       </p>
       <button
         onClick={onClear}
-        className="inline-flex min-h-[44px] items-center gap-2 rounded-lg bg-brand-red px-5 py-3 font-semibold text-white shadow-lg transition-all hover:scale-105 hover:bg-red-600 hover:shadow-xl focus:outline-none focus:ring-2 focus:ring-brand-red focus:ring-offset-2 focus:ring-offset-white dark:hover:bg-red-700 dark:focus:ring-offset-brand-black sm:px-6"
+        className="inline-flex min-h-[44px] items-center gap-2 rounded-lg bg-brand-purple px-5 py-3 font-semibold text-white shadow-lg transition-all hover:scale-105 hover:bg-red-600 hover:shadow-xl focus:outline-none focus:ring-2 focus:ring-brand-purple focus:ring-offset-2 focus:ring-offset-white dark:hover:bg-red-700 dark:focus:ring-offset-brand-black sm:px-6"
       >
         <svg
           className="h-5 w-5"
@@ -99,7 +99,7 @@ export default function EmptyState({
               <button
                 key={term}
                 onClick={onClear}
-                className="min-h-[44px] rounded-full bg-brand-light-gray px-4 py-2 text-sm font-medium text-brand-light-text transition-all hover:bg-gray-200 hover:text-brand-red focus:outline-none focus:ring-2 focus:ring-brand-red focus:ring-offset-2 focus:ring-offset-white dark:bg-brand-charcoal/30 dark:text-brand-white dark:hover:bg-brand-charcoal/50 dark:focus:ring-offset-brand-black"
+                className="min-h-[44px] rounded-full bg-brand-light-gray px-4 py-2 text-sm font-medium text-brand-light-text transition-all hover:bg-gray-200 hover:text-brand-purple focus:outline-none focus:ring-2 focus:ring-brand-purple focus:ring-offset-2 focus:ring-offset-white dark:bg-brand-charcoal/30 dark:text-brand-white dark:hover:bg-brand-charcoal/50 dark:focus:ring-offset-brand-black"
               >
                 {term}
               </button>

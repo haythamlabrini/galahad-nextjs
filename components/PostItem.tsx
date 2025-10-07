@@ -23,7 +23,7 @@ export default function PostItem({
       <h2 className="mb-3 font-heading text-xl font-bold sm:text-2xl">
         <Link
           href={`/blog/${tag}/${slug}`}
-          className="rounded text-brand-light-text no-underline transition-colors duration-200 hover:text-brand-red hover:underline focus:outline-none focus:ring-2 focus:ring-brand-red focus:ring-offset-2 focus:ring-offset-white dark:text-brand-white dark:hover:text-brand-red dark:focus:ring-offset-brand-black"
+          className="rounded text-brand-light-text no-underline transition-colors duration-200 hover:text-brand-purple hover:underline focus:outline-none focus:ring-2 focus:ring-brand-purple focus:ring-offset-2 focus:ring-offset-white dark:text-brand-white dark:hover:text-brand-purple dark:focus:ring-offset-brand-black"
         >
           {title}
         </Link>
@@ -49,7 +49,7 @@ export default function PostItem({
         </span>
         <Link
           href={`/blog/${tag}`}
-          className="rounded bg-brand-light-gray px-2 py-0.5 text-xs font-semibold uppercase tracking-wide text-brand-red no-underline transition-colors hover:bg-gray-200 focus:outline-none focus:ring-2 focus:ring-brand-red focus:ring-offset-2 focus:ring-offset-white dark:bg-brand-charcoal/50 dark:hover:bg-brand-charcoal dark:focus:ring-offset-brand-black"
+          className="rounded bg-brand-light-gray px-2 py-0.5 text-xs font-semibold uppercase tracking-wide text-brand-purple no-underline transition-colors hover:bg-gray-200 focus:outline-none focus:ring-2 focus:ring-brand-purple focus:ring-offset-2 focus:ring-offset-white dark:bg-brand-charcoal/50 dark:hover:bg-brand-charcoal dark:focus:ring-offset-brand-black"
         >
           {tag}
         </Link>
@@ -63,7 +63,7 @@ export default function PostItem({
       {/* Read more link with brand styling */}
       <Link
         href={`/blog/${tag}/${slug}`}
-        className="group inline-flex items-center rounded text-sm font-semibold text-brand-red no-underline transition-all duration-200 hover:text-red-600 hover:underline focus:outline-none focus:ring-2 focus:ring-brand-red focus:ring-offset-2 focus:ring-offset-white dark:hover:text-red-400 dark:focus:ring-offset-brand-black sm:text-base"
+        className="group inline-flex items-center rounded text-sm font-semibold text-brand-purple no-underline transition-all duration-200 hover:text-red-600 hover:underline focus:outline-none focus:ring-2 focus:ring-brand-purple focus:ring-offset-2 focus:ring-offset-white dark:hover:text-red-400 dark:focus:ring-offset-brand-black sm:text-base"
       >
         Read more →
       </Link>

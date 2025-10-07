@@ -25,7 +25,7 @@ export default function BackToTop() {
   return (
     <button
       onClick={scrollToTop}
-      className={`fixed bottom-6 right-6 z-40 h-12 w-12 rounded-full bg-brand-red text-white shadow-lg transition-all duration-300 hover:scale-110 hover:shadow-xl focus:outline-none focus:ring-2 focus:ring-brand-red focus:ring-offset-2 focus:ring-offset-white dark:bg-brand-red-dark dark:focus:ring-offset-brand-black ${
+      className={`fixed bottom-6 right-6 z-40 h-12 w-12 rounded-full bg-brand-purple text-white shadow-lg transition-all duration-300 hover:scale-110 hover:shadow-xl focus:outline-none focus:ring-2 focus:ring-brand-purple focus:ring-offset-2 focus:ring-offset-white dark:bg-brand-purple-dark dark:focus:ring-offset-brand-black ${
         isVisible
           ? "translate-y-0 opacity-100"
           : "pointer-events-none translate-y-10 opacity-0"

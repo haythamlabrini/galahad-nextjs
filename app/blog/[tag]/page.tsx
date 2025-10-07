@@ -89,7 +89,7 @@ export default async function TagArchive({
         <nav className="text-brand-gray mb-6 text-sm" aria-label="Breadcrumb">
           <ol className="flex items-center gap-2">
             <li>
-              <Link href="/" className="transition-colors hover:text-brand-red">
+              <Link href="/" className="transition-colors hover:text-brand-purple">
                 Home
               </Link>
             </li>
@@ -97,7 +97,7 @@ export default async function TagArchive({
             <li>
               <Link
                 href="/blog"
-                className="transition-colors hover:text-brand-red"
+                className="transition-colors hover:text-brand-purple"
               >
                 Blog
               </Link>
@@ -139,7 +139,7 @@ export default async function TagArchive({
         <div className="border-brand-gray/30 mt-12 border-t pt-8">
           <Link
             href="/blog"
-            className="inline-flex items-center gap-2 font-semibold text-brand-red no-underline transition-colors hover:text-red-600 hover:underline"
+            className="inline-flex items-center gap-2 font-semibold text-brand-purple no-underline transition-colors hover:text-red-600 hover:underline"
           >
             ← View all posts
           </Link>

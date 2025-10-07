@@ -30,7 +30,7 @@ export default function ReadingProgress() {
       aria-label="Reading progress"
     >
       <div
-        className="h-full bg-brand-red transition-all duration-150 ease-out dark:bg-brand-red-dark"
+        className="h-full bg-brand-purple transition-all duration-150 ease-out dark:bg-brand-purple-dark"
         style={{ width: `${progress}%` }}
       />
     </div>

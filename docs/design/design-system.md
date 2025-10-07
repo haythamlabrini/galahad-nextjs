@@ -511,12 +511,12 @@ const isActive = pathname === href;
   href={href}
   className={`
     relative pb-1
-    ${isActive ? "text-brand-red dark:text-brand-red-dark" : ""}
+    ${isActive ? "text-brand-purple dark:text-brand-purple-dark" : ""}
   `}
 >
   {label}
   {isActive && (
-    <span className="absolute bottom-0 left-0 right-0 h-0.5 bg-brand-red dark:bg-brand-red-dark" />
+    <span className="absolute bottom-0 left-0 right-0 h-0.5 bg-brand-purple dark:bg-brand-purple-dark" />
   )}
 </Link>;
 ```
@@ -979,7 +979,7 @@ className = "grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3";
 
 ```tsx
 className =
-  "focus:outline-none focus:ring-2 focus:ring-brand-red focus:ring-offset-2";
+  "focus:outline-none focus:ring-2 focus:ring-brand-purple focus:ring-offset-2";
 ```
 
 **ARIA Patterns:**
@@ -1281,7 +1281,7 @@ seriesPart: 2
 seriesTotal: 5
 
 // Component
-<div className="mb-8 p-4 border-l-4 border-brand-red">
+<div className="mb-8 p-4 border-l-4 border-brand-purple">
   <p>Part {seriesPart} of {seriesTotal} in {series}</p>
   <div className="flex gap-4 mt-2">
     {prevPost && <Link>← Previous</Link>}

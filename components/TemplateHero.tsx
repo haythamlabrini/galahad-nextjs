@@ -3,7 +3,7 @@ import Link from "next/link";
 /**
  * TemplateHero Component
  *
- * Main hero section for the Next Launch starter template homepage.
+ * Main hero section for the Galahad starter template homepage.
  * Introduces the template's value proposition and provides CTAs for getting started.
  *
  * Features:
@@ -26,27 +26,27 @@ export default function TemplateHero() {
         className="mb-4 font-heading text-3xl font-extrabold text-brand-light-text dark:text-white sm:mb-6 sm:text-4xl md:text-5xl lg:text-6xl"
       >
         Build Faster with{" "}
-        <span className="text-brand-red dark:text-brand-red-dark">
-          Next Launch
+        <span className="text-brand-purple dark:text-brand-purple-dark">
+          Galahad
         </span>
       </h1>
 
       {/* Subheading */}
       <p className="mb-6 font-body text-lg text-brand-light-text-secondary dark:text-brand-dark-gray sm:mb-8 sm:text-xl">
         A production-ready{" "}
-        <span className="font-semibold text-brand-red dark:text-brand-red-dark">
+        <span className="font-semibold text-brand-purple dark:text-brand-purple-dark">
           Next.js 15
         </span>{" "}
         starter template with{" "}
-        <span className="font-semibold text-brand-red dark:text-brand-red-dark">
+        <span className="font-semibold text-brand-purple dark:text-brand-purple-dark">
           React 19
         </span>
         ,{" "}
-        <span className="font-semibold text-brand-red dark:text-brand-red-dark">
+        <span className="font-semibold text-brand-purple dark:text-brand-purple-dark">
           TypeScript
         </span>
         , and{" "}
-        <span className="font-semibold text-brand-red dark:text-brand-red-dark">
+        <span className="font-semibold text-brand-purple dark:text-brand-purple-dark">
           Tailwind CSS
         </span>
         . Skip the boilerplate and start building your next project today.
@@ -57,7 +57,7 @@ export default function TemplateHero() {
         {/* Primary CTA - Get Started */}
         <Link
           href="#quick-start"
-          className="inline-flex min-h-[44px] items-center justify-center rounded-lg bg-brand-red px-6 py-3 font-body text-base font-semibold text-white transition-all hover:bg-brand-red-dark focus:outline-none focus:ring-2 focus:ring-brand-red focus:ring-offset-2 focus:ring-offset-white dark:bg-brand-red-dark dark:hover:bg-brand-red dark:focus:ring-offset-brand-black sm:text-lg"
+          className="inline-flex min-h-[44px] items-center justify-center rounded-lg bg-brand-purple px-6 py-3 font-body text-base font-semibold text-white transition-all hover:bg-brand-purple-dark focus:outline-none focus:ring-2 focus:ring-brand-purple focus:ring-offset-2 focus:ring-offset-white dark:bg-brand-purple-dark dark:hover:bg-brand-purple dark:focus:ring-offset-brand-black sm:text-lg"
           aria-label="Scroll to quick start guide"
         >
           Get Started
@@ -66,7 +66,7 @@ export default function TemplateHero() {
         {/* Secondary CTA - View Demo */}
         <Link
           href="/blog"
-          className="inline-flex min-h-[44px] items-center justify-center rounded-lg border-2 border-brand-light-border bg-transparent px-6 py-3 font-body text-base font-semibold text-brand-light-text transition-all hover:border-brand-red hover:text-brand-red focus:outline-none focus:ring-2 focus:ring-brand-red focus:ring-offset-2 focus:ring-offset-white dark:border-white/10 dark:text-white dark:hover:border-brand-red-dark dark:hover:text-brand-red-dark dark:focus:ring-offset-brand-black sm:text-lg"
+          className="inline-flex min-h-[44px] items-center justify-center rounded-lg border-2 border-brand-light-border bg-transparent px-6 py-3 font-body text-base font-semibold text-brand-light-text transition-all hover:border-brand-purple hover:text-brand-purple focus:outline-none focus:ring-2 focus:ring-brand-purple focus:ring-offset-2 focus:ring-offset-white dark:border-white/10 dark:text-white dark:hover:border-brand-purple-dark dark:hover:text-brand-purple-dark dark:focus:ring-offset-brand-black sm:text-lg"
           aria-label="View blog system demo"
         >
           View Demo
@@ -74,10 +74,10 @@ export default function TemplateHero() {
 
         {/* Tertiary CTA - GitHub */}
         <a
-          href="https://github.com/yourusername/next-launch"
+          href="https://github.com/yourusername/galahad"
           target="_blank"
           rel="noopener noreferrer"
-          className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-lg border-2 border-brand-light-border bg-transparent px-6 py-3 font-body text-base font-semibold text-brand-light-text transition-all hover:border-brand-red hover:text-brand-red focus:outline-none focus:ring-2 focus:ring-brand-red focus:ring-offset-2 focus:ring-offset-white dark:border-white/10 dark:text-white dark:hover:border-brand-red-dark dark:hover:text-brand-red-dark dark:focus:ring-offset-brand-black sm:text-lg"
+          className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-lg border-2 border-brand-light-border bg-transparent px-6 py-3 font-body text-base font-semibold text-brand-light-text transition-all hover:border-brand-purple hover:text-brand-purple focus:outline-none focus:ring-2 focus:ring-brand-purple focus:ring-offset-2 focus:ring-offset-white dark:border-white/10 dark:text-white dark:hover:border-brand-purple-dark dark:hover:text-brand-purple-dark dark:focus:ring-offset-brand-black sm:text-lg"
           aria-label="View source code on GitHub (opens in new tab)"
         >
           GitHub

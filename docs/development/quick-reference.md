@@ -677,7 +677,7 @@ When creating new components:
 - [ ] Ensure keyboard navigation works
 - [ ] Test with screen reader
 - [ ] Check color contrast (WCAG AA minimum)
-- [ ] Add focus states (focus:ring-2 focus:ring-brand-red)
+- [ ] Add focus states (focus:ring-2 focus:ring-brand-purple)
 - [ ] Ensure touch targets are 44x44px minimum
 - [ ] Add reduced motion support if animated
 - [ ] Test with Tab key navigation

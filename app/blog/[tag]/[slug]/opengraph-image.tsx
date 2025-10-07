@@ -61,7 +61,7 @@ export default async function Image({
             top: 60,
             right: 80,
             fontSize: 28,
-            color: "#ef4444",
+            color: "#7C3AED",
             textTransform: "uppercase",
             fontWeight: "bold",
             letterSpacing: "0.1em",
@@ -81,7 +81,7 @@ export default async function Image({
             fontWeight: "bold",
           }}
         >
-          Next Launch
+          Galahad
         </div>
 
         {/* Reading Time */}

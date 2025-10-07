@@ -1,14 +1,14 @@
 ---
-title: "Getting Started with Next Launch"
+title: "Getting Started with Galahad"
 date: "2025-01-15"
 excerpt: "Learn how to customize this Next.js template and make it your own"
 tag: "guide"
 slug: "getting-started"
 ---
 
-# Getting Started with Next Launch
+# Getting Started with Galahad
 
-Welcome to Next Launch! This is an example blog post to demonstrate the Markdown-based content system included in this template.
+Welcome to Galahad! This is an example blog post to demonstrate the Markdown-based content system included in this template.
 
 ## What's Included
 
@@ -44,7 +44,7 @@ theme: {
   extend: {
     colors: {
       brand: {
-        red: '#YOUR_COLOR',
+        purple: '#YOUR_COLOR',
         // ... more colors
       },
     },

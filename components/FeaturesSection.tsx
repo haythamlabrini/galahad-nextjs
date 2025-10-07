@@ -1,7 +1,7 @@
 /**
  * FeaturesSection Component
  *
- * Showcases the key features of the Next Launch starter template.
+ * Showcases the key features of the Galahad starter template.
  * Organized into 4 categories: Core Framework, UI & Styling, Developer Experience, and Production Ready.
  *
  * Features:
@@ -28,16 +28,16 @@ export default function FeaturesSection() {
           🚀 Core Framework
         </h3>
         <ul className="space-y-2 font-body text-base text-brand-light-text-secondary dark:text-brand-dark-gray sm:space-y-3 sm:text-lg">
-          <li className="relative pl-5 before:absolute before:left-0 before:top-[0.6em] before:h-1.5 before:w-1.5 before:rounded-full before:bg-brand-red dark:before:bg-brand-red-dark sm:pl-6">
+          <li className="relative pl-5 before:absolute before:left-0 before:top-[0.6em] before:h-1.5 before:w-1.5 before:rounded-full before:bg-brand-purple dark:before:bg-brand-purple-dark sm:pl-6">
             Next.js 15 with App Router and React Server Components
           </li>
-          <li className="relative pl-5 before:absolute before:left-0 before:top-[0.6em] before:h-1.5 before:w-1.5 before:rounded-full before:bg-brand-red dark:before:bg-brand-red-dark sm:pl-6">
+          <li className="relative pl-5 before:absolute before:left-0 before:top-[0.6em] before:h-1.5 before:w-1.5 before:rounded-full before:bg-brand-purple dark:before:bg-brand-purple-dark sm:pl-6">
             React 19 with latest features and performance improvements
           </li>
-          <li className="relative pl-5 before:absolute before:left-0 before:top-[0.6em] before:h-1.5 before:w-1.5 before:rounded-full before:bg-brand-red dark:before:bg-brand-red-dark sm:pl-6">
+          <li className="relative pl-5 before:absolute before:left-0 before:top-[0.6em] before:h-1.5 before:w-1.5 before:rounded-full before:bg-brand-purple dark:before:bg-brand-purple-dark sm:pl-6">
             TypeScript 5.6 for full type safety and better DX
           </li>
-          <li className="relative pl-5 before:absolute before:left-0 before:top-[0.6em] before:h-1.5 before:w-1.5 before:rounded-full before:bg-brand-red dark:before:bg-brand-red-dark sm:pl-6">
+          <li className="relative pl-5 before:absolute before:left-0 before:top-[0.6em] before:h-1.5 before:w-1.5 before:rounded-full before:bg-brand-purple dark:before:bg-brand-purple-dark sm:pl-6">
             Server & Client Components with optimal data fetching
           </li>
         </ul>
@@ -49,16 +49,16 @@ export default function FeaturesSection() {
           🎨 UI & Styling
         </h3>
         <ul className="space-y-2 font-body text-base text-brand-light-text-secondary dark:text-brand-dark-gray sm:space-y-3 sm:text-lg">
-          <li className="relative pl-5 before:absolute before:left-0 before:top-[0.6em] before:h-1.5 before:w-1.5 before:rounded-full before:bg-brand-red dark:before:bg-brand-red-dark sm:pl-6">
+          <li className="relative pl-5 before:absolute before:left-0 before:top-[0.6em] before:h-1.5 before:w-1.5 before:rounded-full before:bg-brand-purple dark:before:bg-brand-purple-dark sm:pl-6">
             Tailwind CSS 3.4 with custom design system
           </li>
-          <li className="relative pl-5 before:absolute before:left-0 before:top-[0.6em] before:h-1.5 before:w-1.5 before:rounded-full before:bg-brand-red dark:before:bg-brand-red-dark sm:pl-6">
+          <li className="relative pl-5 before:absolute before:left-0 before:top-[0.6em] before:h-1.5 before:w-1.5 before:rounded-full before:bg-brand-purple dark:before:bg-brand-purple-dark sm:pl-6">
             Dark/Light mode with next-themes (system preference detection)
           </li>
-          <li className="relative pl-5 before:absolute before:left-0 before:top-[0.6em] before:h-1.5 before:w-1.5 before:rounded-full before:bg-brand-red dark:before:bg-brand-red-dark sm:pl-6">
+          <li className="relative pl-5 before:absolute before:left-0 before:top-[0.6em] before:h-1.5 before:w-1.5 before:rounded-full before:bg-brand-purple dark:before:bg-brand-purple-dark sm:pl-6">
             Responsive design with mobile-first approach
           </li>
-          <li className="relative pl-5 before:absolute before:left-0 before:top-[0.6em] before:h-1.5 before:w-1.5 before:rounded-full before:bg-brand-red dark:before:bg-brand-red-dark sm:pl-6">
+          <li className="relative pl-5 before:absolute before:left-0 before:top-[0.6em] before:h-1.5 before:w-1.5 before:rounded-full before:bg-brand-purple dark:before:bg-brand-purple-dark sm:pl-6">
             WCAG AA accessible components with proper focus states
           </li>
         </ul>
@@ -70,19 +70,19 @@ export default function FeaturesSection() {
           🛠️ Developer Experience
         </h3>
         <ul className="space-y-2 font-body text-base text-brand-light-text-secondary dark:text-brand-dark-gray sm:space-y-3 sm:text-lg">
-          <li className="relative pl-5 before:absolute before:left-0 before:top-[0.6em] before:h-1.5 before:w-1.5 before:rounded-full before:bg-brand-red dark:before:bg-brand-red-dark sm:pl-6">
+          <li className="relative pl-5 before:absolute before:left-0 before:top-[0.6em] before:h-1.5 before:w-1.5 before:rounded-full before:bg-brand-purple dark:before:bg-brand-purple-dark sm:pl-6">
             ESLint & Prettier pre-configured for code quality
           </li>
-          <li className="relative pl-5 before:absolute before:left-0 before:top-[0.6em] before:h-1.5 before:w-1.5 before:rounded-full before:bg-brand-red dark:before:bg-brand-red-dark sm:pl-6">
+          <li className="relative pl-5 before:absolute before:left-0 before:top-[0.6em] before:h-1.5 before:w-1.5 before:rounded-full before:bg-brand-purple dark:before:bg-brand-purple-dark sm:pl-6">
             Vitest for fast unit testing with React Testing Library
           </li>
-          <li className="relative pl-5 before:absolute before:left-0 before:top-[0.6em] before:h-1.5 before:w-1.5 before:rounded-full before:bg-brand-red dark:before:bg-brand-red-dark sm:pl-6">
+          <li className="relative pl-5 before:absolute before:left-0 before:top-[0.6em] before:h-1.5 before:w-1.5 before:rounded-full before:bg-brand-purple dark:before:bg-brand-purple-dark sm:pl-6">
             Playwright for reliable E2E testing
           </li>
-          <li className="relative pl-5 before:absolute before:left-0 before:top-[0.6em] before:h-1.5 before:w-1.5 before:rounded-full before:bg-brand-red dark:before:bg-brand-red-dark sm:pl-6">
+          <li className="relative pl-5 before:absolute before:left-0 before:top-[0.6em] before:h-1.5 before:w-1.5 before:rounded-full before:bg-brand-purple dark:before:bg-brand-purple-dark sm:pl-6">
             Husky + lint-staged for automatic code formatting
           </li>
-          <li className="relative pl-5 before:absolute before:left-0 before:top-[0.6em] before:h-1.5 before:w-1.5 before:rounded-full before:bg-brand-red dark:before:bg-brand-red-dark sm:pl-6">
+          <li className="relative pl-5 before:absolute before:left-0 before:top-[0.6em] before:h-1.5 before:w-1.5 before:rounded-full before:bg-brand-purple dark:before:bg-brand-purple-dark sm:pl-6">
             Commitlint for conventional commit messages
           </li>
         </ul>
@@ -94,19 +94,19 @@ export default function FeaturesSection() {
           ⚡ Production Ready
         </h3>
         <ul className="space-y-2 font-body text-base text-brand-light-text-secondary dark:text-brand-dark-gray sm:space-y-3 sm:text-lg">
-          <li className="relative pl-5 before:absolute before:left-0 before:top-[0.6em] before:h-1.5 before:w-1.5 before:rounded-full before:bg-brand-red dark:before:bg-brand-red-dark sm:pl-6">
+          <li className="relative pl-5 before:absolute before:left-0 before:top-[0.6em] before:h-1.5 before:w-1.5 before:rounded-full before:bg-brand-purple dark:before:bg-brand-purple-dark sm:pl-6">
             SEO optimized with dynamic meta tags and OG images
           </li>
-          <li className="relative pl-5 before:absolute before:left-0 before:top-[0.6em] before:h-1.5 before:w-1.5 before:rounded-full before:bg-brand-red dark:before:bg-brand-red-dark sm:pl-6">
+          <li className="relative pl-5 before:absolute before:left-0 before:top-[0.6em] before:h-1.5 before:w-1.5 before:rounded-full before:bg-brand-purple dark:before:bg-brand-purple-dark sm:pl-6">
             Performance optimized with automatic code splitting
           </li>
-          <li className="relative pl-5 before:absolute before:left-0 before:top-[0.6em] before:h-1.5 before:w-1.5 before:rounded-full before:bg-brand-red dark:before:bg-brand-red-dark sm:pl-6">
+          <li className="relative pl-5 before:absolute before:left-0 before:top-[0.6em] before:h-1.5 before:w-1.5 before:rounded-full before:bg-brand-purple dark:before:bg-brand-purple-dark sm:pl-6">
             Security best practices built-in
           </li>
-          <li className="relative pl-5 before:absolute before:left-0 before:top-[0.6em] before:h-1.5 before:w-1.5 before:rounded-full before:bg-brand-red dark:before:bg-brand-red-dark sm:pl-6">
+          <li className="relative pl-5 before:absolute before:left-0 before:top-[0.6em] before:h-1.5 before:w-1.5 before:rounded-full before:bg-brand-purple dark:before:bg-brand-purple-dark sm:pl-6">
             RSS feed generation for content sites
           </li>
-          <li className="relative pl-5 before:absolute before:left-0 before:top-[0.6em] before:h-1.5 before:w-1.5 before:rounded-full before:bg-brand-red dark:before:bg-brand-red-dark sm:pl-6">
+          <li className="relative pl-5 before:absolute before:left-0 before:top-[0.6em] before:h-1.5 before:w-1.5 before:rounded-full before:bg-brand-purple dark:before:bg-brand-purple-dark sm:pl-6">
             Vercel-ready deployment with zero configuration
           </li>
         </ul>

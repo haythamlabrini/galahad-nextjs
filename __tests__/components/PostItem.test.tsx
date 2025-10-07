@@ -160,7 +160,7 @@ describe("PostItem Component", () => {
       const titleLink = screen.getByRole("link", {
         name: "Test Post Title",
       });
-      expect(titleLink).toHaveClass("focus:ring-2", "focus:ring-brand-red");
+      expect(titleLink).toHaveClass("focus:ring-2", "focus:ring-brand-purple");
     });
   });
 

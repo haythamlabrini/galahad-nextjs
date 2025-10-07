@@ -33,7 +33,7 @@ export default function SortDropdown({
           id="sort-select"
           value={sortBy}
           onChange={(e) => onSortChange(e.target.value as SortOption)}
-          className="min-h-[44px] cursor-pointer rounded-lg border border-brand-light-border bg-brand-light-gray px-3 py-2 text-sm font-medium text-brand-light-text transition-all hover:bg-gray-200 focus:border-transparent focus:outline-none focus:ring-2 focus:ring-brand-red dark:border-white/10 dark:bg-brand-charcoal/30 dark:text-brand-white dark:hover:bg-brand-charcoal/50 sm:px-4"
+          className="min-h-[44px] cursor-pointer rounded-lg border border-brand-light-border bg-brand-light-gray px-3 py-2 text-sm font-medium text-brand-light-text transition-all hover:bg-gray-200 focus:border-transparent focus:outline-none focus:ring-2 focus:ring-brand-purple dark:border-white/10 dark:bg-brand-charcoal/30 dark:text-brand-white dark:hover:bg-brand-charcoal/50 sm:px-4"
         >
           {sortOptions.map((option) => (
             <option

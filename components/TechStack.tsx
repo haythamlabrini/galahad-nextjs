@@ -1,7 +1,7 @@
 /**
  * TechStack Component
  *
- * Displays all technologies included in the Next Launch starter template.
+ * Displays all technologies included in the Galahad starter template.
  * Organized into categories with version numbers for transparency.
  *
  * Features:
@@ -88,7 +88,7 @@ export default function TechStack() {
               {category.technologies.map((tech) => (
                 <span
                   key={tech}
-                  className="rounded-full border border-brand-light-border bg-brand-light-gray px-4 py-2 font-body text-sm font-medium text-brand-light-text transition-colors hover:border-brand-red dark:border-white/10 dark:bg-brand-charcoal dark:text-white dark:hover:border-brand-red-dark"
+                  className="rounded-full border border-brand-light-border bg-brand-light-gray px-4 py-2 font-body text-sm font-medium text-brand-light-text transition-colors hover:border-brand-purple dark:border-white/10 dark:bg-brand-charcoal dark:text-white dark:hover:border-brand-purple-dark"
                 >
                   {tech}
                 </span>

@@ -24,7 +24,7 @@ export default function ThemeToggle() {
   return (
     <button
       onClick={() => setTheme(theme === "dark" ? "light" : "dark")}
-      className="group flex h-11 w-11 items-center justify-center rounded-full bg-brand-charcoal/50 transition-all duration-200 hover:scale-110 hover:bg-brand-charcoal focus:outline-none focus:ring-2 focus:ring-brand-red focus:ring-offset-2 focus:ring-offset-white dark:bg-brand-white/10 dark:hover:bg-brand-white/20 dark:focus:ring-offset-brand-black"
+      className="group flex h-11 w-11 items-center justify-center rounded-full bg-brand-charcoal/50 transition-all duration-200 hover:scale-110 hover:bg-brand-charcoal focus:outline-none focus:ring-2 focus:ring-brand-purple focus:ring-offset-2 focus:ring-offset-white dark:bg-brand-white/10 dark:hover:bg-brand-white/20 dark:focus:ring-offset-brand-black"
       aria-label={`Switch to ${theme === "dark" ? "light" : "dark"} mode`}
     >
       {theme === "dark" ? (

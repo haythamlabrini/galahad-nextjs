@@ -152,7 +152,7 @@ Based on research from industry leaders (Baymard Institute, LogRocket, Algolia, 
 2. **`components/TagFilter.tsx`** (Client Component)
    - Tag filter chips with post counts
    - "All" button to clear filters
-   - Active state highlighting (brand-red background)
+   - Active state highlighting (brand-purple background)
    - Responsive wrapping for mobile
 
 3. **`components/SortDropdown.tsx`** (Client Component)
@@ -359,7 +359,7 @@ All components use the existing brand color system:
 
 - **Background**: `bg-brand-black`
 - **Text**: `text-brand-white` / `text-brand-gray`
-- **Accent**: `text-brand-red` / `bg-brand-red`
+- **Accent**: `text-brand-purple` / `bg-brand-purple`
 - **Neutral**: `bg-brand-charcoal`
 - **Borders**: `border-brand-gray`
 

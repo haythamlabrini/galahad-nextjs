@@ -18,9 +18,9 @@ export default function TagFilter({
       <div className="flex flex-wrap gap-2">
         <button
           onClick={() => onTagSelect(null)}
-          className={`min-h-[44px] rounded-full px-3 py-2 text-sm font-semibold transition-all focus:outline-none focus:ring-2 focus:ring-brand-red focus:ring-offset-2 focus:ring-offset-white dark:focus:ring-offset-brand-black sm:px-4 ${
+          className={`min-h-[44px] rounded-full px-3 py-2 text-sm font-semibold transition-all focus:outline-none focus:ring-2 focus:ring-brand-purple focus:ring-offset-2 focus:ring-offset-white dark:focus:ring-offset-brand-black sm:px-4 ${
             selectedTag === null
-              ? "bg-brand-red text-white"
+              ? "bg-brand-purple text-white"
               : "bg-brand-light-gray text-brand-light-text-secondary hover:bg-gray-200 hover:text-brand-light-text dark:bg-brand-charcoal/30 dark:text-brand-dark-gray dark:hover:bg-brand-charcoal/50 dark:hover:text-brand-white"
           }`}
           aria-label="Show all posts"
@@ -35,9 +35,9 @@ export default function TagFilter({
           <button
             key={tag}
             onClick={() => onTagSelect(tag)}
-            className={`min-h-[44px] rounded-full px-3 py-2 text-sm font-semibold uppercase tracking-wide transition-all focus:outline-none focus:ring-2 focus:ring-brand-red focus:ring-offset-2 focus:ring-offset-white dark:focus:ring-offset-brand-black sm:px-4 ${
+            className={`min-h-[44px] rounded-full px-3 py-2 text-sm font-semibold uppercase tracking-wide transition-all focus:outline-none focus:ring-2 focus:ring-brand-purple focus:ring-offset-2 focus:ring-offset-white dark:focus:ring-offset-brand-black sm:px-4 ${
               selectedTag === tag
-                ? "bg-brand-red text-white"
+                ? "bg-brand-purple text-white"
                 : "bg-brand-light-gray text-brand-light-text-secondary hover:bg-gray-200 hover:text-brand-light-text dark:bg-brand-charcoal/30 dark:text-brand-dark-gray dark:hover:bg-brand-charcoal/50 dark:hover:text-brand-white"
             }`}
             aria-label={`Filter by ${tag}`}

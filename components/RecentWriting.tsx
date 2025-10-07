@@ -24,7 +24,7 @@ export default function RecentWriting() {
           >
             <Link
               href={`/blog/${post.tag}/${post.slug}`}
-              className="rounded font-medium text-brand-red no-underline transition-colors hover:text-red-600 hover:underline focus:outline-none focus:ring-2 focus:ring-brand-red focus:ring-offset-2 focus:ring-offset-white dark:hover:text-red-400 dark:focus:ring-offset-brand-black"
+              className="rounded font-medium text-brand-purple no-underline transition-colors hover:text-red-600 hover:underline focus:outline-none focus:ring-2 focus:ring-brand-purple focus:ring-offset-2 focus:ring-offset-white dark:hover:text-red-400 dark:focus:ring-offset-brand-black"
             >
               {post.title}
             </Link>{" "}
@@ -35,7 +35,7 @@ export default function RecentWriting() {
       <p className="mt-4 text-base sm:text-lg">
         <Link
           href="/blog"
-          className="rounded font-medium text-brand-red no-underline transition-colors hover:text-red-600 hover:underline focus:outline-none focus:ring-2 focus:ring-brand-red focus:ring-offset-2 focus:ring-offset-white dark:hover:text-red-400 dark:focus:ring-offset-brand-black"
+          className="rounded font-medium text-brand-purple no-underline transition-colors hover:text-red-600 hover:underline focus:outline-none focus:ring-2 focus:ring-brand-purple focus:ring-offset-2 focus:ring-offset-white dark:hover:text-red-400 dark:focus:ring-offset-brand-black"
         >
           View all posts →
         </Link>

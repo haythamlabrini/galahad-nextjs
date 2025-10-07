@@ -1,8 +1,8 @@
-# Next Launch - Next.js Starter Template
+# Galahad - Next.js Starter Template
 
 ## Overview
 
-A modern, production-ready Next.js 15 starter template with React 19, TypeScript, and Tailwind CSS. Features a professional black & white design with strategic red accents, full dark/light mode support, mobile-first responsive design, and a built-in blog system. Perfect for developers who want to skip the boilerplate and start building.
+A modern, production-ready Next.js 15 starter template with React 19, TypeScript, and Tailwind CSS. Features a professional black & white design with strategic purple accents, full dark/light mode support, mobile-first responsive design, and a built-in blog system. Perfect for developers who want to skip the boilerplate and start building.
 
 ## Tech Stack
 
@@ -155,7 +155,7 @@ You can use these as-is, customize them, or replace them with your own component
 - Text Secondary: `#404040` (brand-light-text-secondary)
 - Border: `#E5E5E5` (brand-light-border)
 - Surface: `#F5F5F5` (brand-light-gray)
-- Accent: `#E63946` (brand-red)
+- Accent: `#7C3AED` (brand-purple)
 
 **Dark Mode:**
 
@@ -164,7 +164,7 @@ You can use these as-is, customize them, or replace them with your own component
 - Text Secondary: `#CCCCCC` (brand-dark-gray)
 - Border: `rgba(255,255,255,0.1)` (10% white)
 - Surface: `#1E1E1E` (brand-charcoal)
-- Accent: `#D32F3C` (brand-red-dark - desaturated for dark mode)
+- Accent: `#9333EA` (brand-purple-dark - optimized for dark mode)
 
 ### Typography
 
@@ -230,7 +230,7 @@ All interactive elements meet **44x44px minimum** for mobile accessibility:
 ### WCAG Compliance
 
 - **WCAG AA** contrast ratios maintained in both themes
-- **Focus indicators** - 2px red ring on all interactive elements
+- **Focus indicators** - 2px purple ring on all interactive elements
 - **ARIA labels** - Proper labels for screen readers
 - **Semantic HTML** - Correct heading hierarchy (h1→h2→h3)
 - **Keyboard navigation** - Full keyboard support
@@ -240,7 +240,7 @@ All interactive elements meet **44x44px minimum** for mobile accessibility:
 ```tsx
 // Standard focus ring pattern used throughout
 className =
-  "focus:outline-none focus:ring-2 focus:ring-brand-red focus:ring-offset-2 focus:ring-offset-white dark:focus:ring-offset-brand-black";
+  "focus:outline-none focus:ring-2 focus:ring-brand-purple focus:ring-offset-2 focus:ring-offset-white dark:focus:ring-offset-brand-black";
 ```
 
 ## Blog Features
@@ -345,7 +345,7 @@ Syntax highlighting powered by `rehype-highlight`:
 
 - Light mode: Light gray background (#F5F5F5)
 - Dark mode: Dark charcoal background (#1E1E1E)
-- Red left border accent on all code blocks
+- Purple left border accent on all code blocks
 - Automatic language detection
 
 ## Performance Optimizations
@@ -372,9 +372,9 @@ Update `tailwind.config.js`:
 ```js
 colors: {
   brand: {
-    red: {
-      DEFAULT: '#E63946',      // Your primary accent
-      dark: '#D32F3C',         // Desaturated for dark mode
+    purple: {
+      DEFAULT: '#7C3AED',      // Your primary accent
+      dark: '#9333EA',         // Optimized for dark mode
     },
     // ... other colors
   },

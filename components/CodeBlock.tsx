@@ -24,7 +24,7 @@ export default function CodeBlock({ code, language }: CodeBlockProps) {
     <div className="group relative">
       {/* Language indicator */}
       {language && (
-        <div className="absolute left-0 top-0 rounded-br-lg rounded-tl-lg bg-brand-red/90 px-3 py-1 text-xs font-semibold uppercase text-white">
+        <div className="absolute left-0 top-0 rounded-br-lg rounded-tl-lg bg-brand-purple/90 px-3 py-1 text-xs font-semibold uppercase text-white">
           {language}
         </div>
       )}
@@ -32,7 +32,7 @@ export default function CodeBlock({ code, language }: CodeBlockProps) {
       {/* Copy button */}
       <button
         onClick={handleCopy}
-        className="absolute right-2 top-2 rounded-lg border border-brand-light-border bg-brand-light-gray p-2 opacity-0 transition-opacity duration-200 hover:bg-gray-200 focus:opacity-100 focus:outline-none focus:ring-2 focus:ring-brand-red group-hover:opacity-100 dark:border-white/10 dark:bg-brand-charcoal dark:hover:bg-brand-charcoal/80"
+        className="absolute right-2 top-2 rounded-lg border border-brand-light-border bg-brand-light-gray p-2 opacity-0 transition-opacity duration-200 hover:bg-gray-200 focus:opacity-100 focus:outline-none focus:ring-2 focus:ring-brand-purple group-hover:opacity-100 dark:border-white/10 dark:bg-brand-charcoal dark:hover:bg-brand-charcoal/80"
         aria-label="Copy code to clipboard"
         title="Copy code"
       >

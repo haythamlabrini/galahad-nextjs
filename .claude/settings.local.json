@@ -50,11 +50,16 @@
       "Bash(pnpm test:*)",
       "Bash(lsof:*)",
       "Bash(pnpm playwright test:*)",
-      "Bash(pkill:*)"
+      "Bash(pkill:*)",
+      "Bash(find:*)",
+      "Bash(do)"
     ],
     "deny": [],
     "ask": []
   },
   "enableAllProjectMcpServers": true,
-  "enabledMcpjsonServers": ["memory", "task-master-ai"]
+  "enabledMcpjsonServers": [
+    "memory",
+    "task-master-ai"
+  ]
 }

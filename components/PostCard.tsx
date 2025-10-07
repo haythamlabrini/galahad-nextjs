@@ -9,12 +9,12 @@ interface PostCardProps {
 
 export default function PostCard({ id, title, date, excerpt }: PostCardProps) {
   return (
-    <article className="border-brand-gray group rounded-lg border bg-brand-white p-6 transition-all duration-300 hover:border-brand-red/30 hover:shadow-subtle">
+    <article className="border-brand-gray group rounded-lg border bg-brand-white p-6 transition-all duration-300 hover:border-brand-purple/30 hover:shadow-subtle">
       {/* Post title with brand typography */}
       <h3 className="mb-3">
         <Link
           href={`/blog/${id}`}
-          className="font-heading text-xl font-bold text-brand-black no-underline transition-colors duration-200 hover:text-brand-red group-hover:underline"
+          className="font-heading text-xl font-bold text-brand-black no-underline transition-colors duration-200 hover:text-brand-purple group-hover:underline"
         >
           {title}
         </Link>
@@ -33,7 +33,7 @@ export default function PostCard({ id, title, date, excerpt }: PostCardProps) {
       {/* Read more link with brand styling */}
       <Link
         href={`/blog/${id}`}
-        className="inline-flex items-center font-semibold text-brand-red no-underline transition-colors duration-200 hover:text-red-600 group-hover:underline"
+        className="inline-flex items-center font-semibold text-brand-purple no-underline transition-colors duration-200 hover:text-red-600 group-hover:underline"
       >
         Read more →
       </Link>

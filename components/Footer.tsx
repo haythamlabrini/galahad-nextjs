@@ -19,7 +19,7 @@ export default function Footer() {
           <div>
             <Link
               href="/"
-              className="mb-3 inline-block font-heading text-xl font-extrabold tracking-tight text-brand-light-text transition-colors hover:text-brand-red dark:text-brand-white"
+              className="mb-3 inline-block font-heading text-xl font-extrabold tracking-tight text-brand-light-text transition-colors hover:text-brand-purple dark:text-brand-white"
             >
               {siteConfig.name}
             </Link>
@@ -38,7 +38,7 @@ export default function Footer() {
                 <li key={link.href}>
                   <Link
                     href={link.href}
-                    className="text-brand-light-text-secondary transition-colors hover:text-brand-red hover:underline dark:text-brand-dark-gray"
+                    className="text-brand-light-text-secondary transition-colors hover:text-brand-purple hover:underline dark:text-brand-dark-gray"
                   >
                     {link.label}
                   </Link>
@@ -59,7 +59,7 @@ export default function Footer() {
                     href={link.href}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-1 text-brand-light-text-secondary transition-colors hover:text-brand-red hover:underline dark:text-brand-dark-gray"
+                    className="inline-flex items-center gap-1 text-brand-light-text-secondary transition-colors hover:text-brand-purple hover:underline dark:text-brand-dark-gray"
                   >
                     {link.name}
                     <ExternalLinkIcon />

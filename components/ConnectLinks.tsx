@@ -23,7 +23,7 @@ export default function ConnectLinks() {
               href={link.href}
               target="_blank"
               rel="noopener noreferrer"
-              className="rounded font-medium text-brand-red no-underline transition-colors hover:text-red-600 hover:underline focus:outline-none focus:ring-2 focus:ring-brand-red focus:ring-offset-2 focus:ring-offset-white dark:hover:text-red-400 dark:focus:ring-offset-brand-black"
+              className="rounded font-medium text-brand-purple no-underline transition-colors hover:text-red-600 hover:underline focus:outline-none focus:ring-2 focus:ring-brand-purple focus:ring-offset-2 focus:ring-offset-white dark:hover:text-red-400 dark:focus:ring-offset-brand-black"
             >
               {link.name}
             </a>

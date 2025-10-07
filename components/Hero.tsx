@@ -14,11 +14,11 @@ export default function Hero() {
       {/* Primary description with brand colors */}
       <p className="mb-5 font-body text-lg leading-relaxed text-brand-light-text-secondary dark:text-white/75 sm:mb-6 sm:text-xl">
         I&apos;m a{" "}
-        <span className="font-semibold text-brand-red">
+        <span className="font-semibold text-brand-purple">
           full-stack engineer
         </span>{" "}
         and{" "}
-        <span className="font-semibold text-brand-red">
+        <span className="font-semibold text-brand-purple">
           engineering manager
         </span>{" "}
         focused on building scalable systems and high-performing teams.
@@ -35,7 +35,7 @@ export default function Hero() {
       <div className="mt-6 sm:mt-8">
         <a
           href="#skills"
-          className="inline-block flex min-h-[44px] min-w-[44px] items-center justify-center rounded-full bg-brand-red px-6 py-3 font-semibold text-white shadow-lg transition-all duration-200 hover:scale-105 hover:bg-red-600 hover:shadow-xl focus:outline-none focus:ring-2 focus:ring-brand-red focus:ring-offset-2 focus:ring-offset-white dark:bg-brand-red-dark dark:hover:bg-red-700 dark:focus:ring-offset-brand-black sm:px-8"
+          className="inline-block flex min-h-[44px] min-w-[44px] items-center justify-center rounded-full bg-brand-purple px-6 py-3 font-semibold text-white shadow-lg transition-all duration-200 hover:scale-105 hover:bg-red-600 hover:shadow-xl focus:outline-none focus:ring-2 focus:ring-brand-purple focus:ring-offset-2 focus:ring-offset-white dark:bg-brand-purple-dark dark:hover:bg-red-700 dark:focus:ring-offset-brand-black sm:px-8"
         >
           Explore My Work
         </a>

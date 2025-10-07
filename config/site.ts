@@ -38,11 +38,11 @@ export interface SiteConfig {
 const baseUrl = getBaseUrl();
 
 export const siteConfig: SiteConfig = {
-  name: "Next Launch",
-  title: "Next Launch - Modern Next.js 15 Starter Template",
+  name: "Galahad",
+  title: "Galahad - Modern Next.js 15 Starter Template",
   description:
-    "Production-ready Next.js 15 starter template with React 19, TypeScript, Tailwind CSS, dark mode, and more. Start building faster.",
-  tagline: "Build faster with Next Launch",
+    "Production-ready Next.js 15 starter template with React 19, TypeScript, Tailwind CSS, dark mode, and more. Start building faster with Galahad.",
+  tagline: "Build faster with Galahad",
   bio: "A modern, production-ready Next.js starter template for developers who want to skip the boilerplate and start building.",
   url: baseUrl,
   locale: "en_US",
@@ -85,7 +85,7 @@ export const siteConfig: SiteConfig = {
     social: [
       {
         name: "GitHub",
-        href: "https://github.com/yourusername/next-launch",
+        href: "https://github.com/yourusername/galahad",
       },
       {
         name: "LinkedIn",

@@ -35,7 +35,7 @@ export default function BlogSearch({
           value={searchQuery}
           onChange={(e) => onSearchChange(e.target.value)}
           placeholder="Search posts..."
-          className="w-full rounded-lg border border-brand-light-border bg-brand-light-gray px-4 py-3 pl-11 pr-16 text-base text-brand-light-text placeholder-brand-light-text-secondary/60 transition-all focus:border-transparent focus:outline-none focus:ring-2 focus:ring-brand-red dark:border-white/10 dark:bg-brand-charcoal/30 dark:text-brand-white dark:placeholder-brand-dark-gray/60 sm:pl-12"
+          className="w-full rounded-lg border border-brand-light-border bg-brand-light-gray px-4 py-3 pl-11 pr-16 text-base text-brand-light-text placeholder-brand-light-text-secondary/60 transition-all focus:border-transparent focus:outline-none focus:ring-2 focus:ring-brand-purple dark:border-white/10 dark:bg-brand-charcoal/30 dark:text-brand-white dark:placeholder-brand-dark-gray/60 sm:pl-12"
           aria-label="Search blog posts"
         />
         <svg
@@ -63,7 +63,7 @@ export default function BlogSearch({
         {searchQuery && (
           <button
             onClick={() => onSearchChange("")}
-            className="absolute right-3 top-1/2 flex min-h-[44px] min-w-[44px] -translate-y-1/2 items-center justify-center rounded p-1 text-brand-light-text-secondary transition-colors hover:text-brand-red focus:outline-none focus:ring-2 focus:ring-brand-red dark:text-brand-dark-gray"
+            className="absolute right-3 top-1/2 flex min-h-[44px] min-w-[44px] -translate-y-1/2 items-center justify-center rounded p-1 text-brand-light-text-secondary transition-colors hover:text-brand-purple focus:outline-none focus:ring-2 focus:ring-brand-purple dark:text-brand-dark-gray"
             aria-label="Clear search"
           >
             <svg

@@ -22,7 +22,7 @@ export default function Breadcrumb({ items }: BreadcrumbProps) {
                 <>
                   <Link
                     href={item.href}
-                    className="rounded px-1 underline-offset-2 transition-colors hover:text-brand-red hover:underline focus:outline-none focus:ring-2 focus:ring-brand-red focus:ring-offset-2 focus:ring-offset-white dark:hover:text-brand-red dark:focus:ring-offset-brand-black"
+                    className="rounded px-1 underline-offset-2 transition-colors hover:text-brand-purple hover:underline focus:outline-none focus:ring-2 focus:ring-brand-purple focus:ring-offset-2 focus:ring-offset-white dark:hover:text-brand-purple dark:focus:ring-offset-brand-black"
                   >
                     {item.name}
                   </Link>
@@ -35,7 +35,7 @@ export default function Breadcrumb({ items }: BreadcrumbProps) {
                 </>
               ) : (
                 <span
-                  className={isLast ? "font-medium text-brand-red" : ""}
+                  className={isLast ? "font-medium text-brand-purple" : ""}
                   aria-current={isLast ? "page" : undefined}
                 >
                   {item.name}
