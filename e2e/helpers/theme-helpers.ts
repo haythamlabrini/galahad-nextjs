@@ -257,12 +257,14 @@ export async function expectThemeColors(
   if (expectedTheme === "light") {
     // White background: rgb(255, 255, 255)
     expect(bodyBg).toMatch(/rgb\(255,\s*255,\s*255\)/);
-    // Dark text: rgb(17, 17, 17) or close
-    expect(bodyColor).toMatch(/rgb\((1[0-9]|2[0-9]),/);
+    // Dark text: rgb(17, 17, 17) - #111111
+    expect(bodyColor).toMatch(/rgb\(17,\s*17,\s*17\)/);
   } else {
-    // Dark background: rgb(17, 17, 17)
-    expect(bodyBg).toMatch(/rgb\((1[0-9]|2[0-9]),/);
-    // Light text: rgba(255, 255, 255, 0.87) or close
-    expect(bodyColor).toMatch(/rgba?\(25[0-5],\s*25[0-5],\s*25[0-5]/);
+    // Dark background: rgb(17, 17, 17) - #111111
+    expect(bodyBg).toMatch(/rgb\(17,\s*17,\s*17\)/);
+    // Light text: white with 87% opacity (could be rgba or oklab color space)
+    // Tailwind v4 uses oklab color space: oklab(0.999994 ... / 0.87)
+    // We just check it contains opacity around 0.87
+    expect(bodyColor).toMatch(/0\.8[6-8]/);
   }
 }

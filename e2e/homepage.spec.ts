@@ -15,11 +15,11 @@ test.describe("Homepage", () => {
     await expect(heroHeading).toBeVisible();
   });
 
-  test("should display recent posts", async ({ page }) => {
-    const recentWritingHeading = page.getByRole("heading", {
-      name: /Recent Writing/i,
+  test("should display template features", async ({ page }) => {
+    const featuresHeading = page.getByRole("heading", {
+      name: /What's Included/i,
     });
-    await expect(recentWritingHeading).toBeVisible();
+    await expect(featuresHeading).toBeVisible();
   });
 
   test("should have working navigation to blog", async ({ page }) => {
@@ -29,22 +29,24 @@ test.describe("Homepage", () => {
   });
 
   test("should have working theme toggle", async ({ page }) => {
-    // Find and click the theme toggle button
-    const themeToggle = page.getByRole("button", {
-      name: /switch to (light|dark) mode/i,
-    });
-    await themeToggle.click();
+    // Click the dark mode button
+    const darkButton = page.getByRole("button", { name: "Dark mode" });
+    await darkButton.click();
 
     // Wait for theme transition
     await page.waitForTimeout(300);
 
-    // Theme should have changed (verify by checking class on html element)
+    // Verify dark theme is active
     const htmlElement = page.locator("html");
-    const hasClass = await htmlElement.evaluate((el) =>
-      el.classList.contains("dark")
-    );
-    // Either dark or light mode should be active
-    expect(typeof hasClass).toBe("boolean");
+    await expect(htmlElement).toHaveClass(/dark/);
+
+    // Click light mode button
+    const lightButton = page.getByRole("button", { name: "Light mode" });
+    await lightButton.click();
+    await page.waitForTimeout(300);
+
+    // Verify light theme is active (no dark class)
+    await expect(htmlElement).not.toHaveClass(/dark/);
   });
 
   test("should have accessible skip link", async ({ page }) => {

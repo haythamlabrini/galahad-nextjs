@@ -6,8 +6,6 @@ tag: "guide"
 slug: "getting-started"
 ---
 
-# Getting Started with Galahad Nextjs
-
 Welcome to Galahad Nextjs! This is an example blog post to demonstrate the Markdown-based content system included in this template.
 
 ## What's Included

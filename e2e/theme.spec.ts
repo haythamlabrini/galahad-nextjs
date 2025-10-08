@@ -219,16 +219,29 @@ test.describe("Theme Toggle - 3-State System", () => {
     });
 
     test("theme toggle is keyboard navigable", async ({ page }) => {
-      // Tab to light mode button
-      await page.keyboard.press("Tab");
-      await page.keyboard.press("Tab");
-      await page.keyboard.press("Tab");
+      // Focus on the light mode button directly
+      const lightButton = page.getByRole("button", { name: "Light mode" });
+      await lightButton.focus();
 
-      // Should reach theme toggle
-      const focused = await page.evaluate(() =>
+      // Verify it's focused
+      const lightFocused = await page.evaluate(() =>
         document.activeElement?.getAttribute("aria-label")
       );
-      expect(focused).toMatch(/mode/i);
+      expect(lightFocused).toBe("Light mode");
+
+      // Tab to next button (system mode)
+      await page.keyboard.press("Tab");
+      const systemFocused = await page.evaluate(() =>
+        document.activeElement?.getAttribute("aria-label")
+      );
+      expect(systemFocused).toMatch(/System mode/i);
+
+      // Tab to dark mode button
+      await page.keyboard.press("Tab");
+      const darkFocused = await page.evaluate(() =>
+        document.activeElement?.getAttribute("aria-label")
+      );
+      expect(darkFocused).toBe("Dark mode");
     });
 
     test("reduced motion disables animations", async ({ page }) => {

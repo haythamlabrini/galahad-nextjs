@@ -27,7 +27,13 @@ export default function TagFilter({
           aria-pressed={selectedTag === null}
         >
           All
-          <span className="ml-1.5 opacity-60 sm:ml-2">
+          <span
+            className={`ml-1.5 sm:ml-2 ${
+              selectedTag === null
+                ? "text-white/90"
+                : "text-brand-light-text-secondary dark:text-brand-dark-gray"
+            }`}
+          >
             ({Object.values(postCountByTag).reduce((a, b) => a + b, 0)})
           </span>
         </button>
@@ -44,7 +50,13 @@ export default function TagFilter({
             aria-pressed={selectedTag === tag}
           >
             {tag}
-            <span className="ml-1.5 opacity-60 sm:ml-2">
+            <span
+              className={`ml-1.5 sm:ml-2 ${
+                selectedTag === tag
+                  ? "text-white/90"
+                  : "text-brand-light-text-secondary dark:text-brand-dark-gray"
+              }`}
+            >
               ({postCountByTag[tag] || 0})
             </span>
           </button>

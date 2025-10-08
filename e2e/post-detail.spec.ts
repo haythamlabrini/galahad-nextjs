@@ -21,11 +21,13 @@ test.describe("Post Detail Page", () => {
   test("should display post content", async ({ page }) => {
     // Check if we're on a post detail page
     if ((await page.url()).match(/\/blog\/.+\/.+/)) {
-      const heading = page.getByRole("heading", { level: 1 });
-      await expect(heading).toBeVisible();
-
       const article = page.locator("article");
       await expect(article).toBeVisible();
+
+      // Should have exactly one H1 (the page title)
+      const heading = article.getByRole("heading", { level: 1 });
+      await expect(heading).toBeVisible();
+      await expect(heading).toHaveCount(1);
     }
   });
 
@@ -140,6 +142,12 @@ test.describe("Post Detail Page", () => {
 
   test("should pass accessibility checks", async ({ page }) => {
     if ((await page.url()).match(/\/blog\/.+\/.+/)) {
+      // Wait for the page to be fully loaded
+      await page.waitForLoadState("networkidle");
+
+      // Wait for the article content to be visible
+      await page.locator("article").waitFor({ state: "visible" });
+
       const accessibilityScanResults = await new AxeBuilder({ page })
         .withTags(["wcag2a", "wcag2aa", "wcag21a", "wcag21aa"])
         .analyze();

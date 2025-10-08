@@ -8,6 +8,9 @@
 @source "../app/**/*.{js,jsx,ts,tsx}";
 @source "../pages/**/*.{js,jsx,ts,tsx}";
 
+/* Enable dark mode variant based on class strategy */
+@variant dark (&:where(.dark, .dark *));
+
 /* Theme configuration using CSS custom properties */
 @theme {
   /* Brand Colors */

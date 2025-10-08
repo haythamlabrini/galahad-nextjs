@@ -13,6 +13,13 @@ import {
 vi.mock("fs");
 vi.mock("path");
 
+// Helper to create mock Dirent objects
+const createMockDirent = (name: string, isDirectory = false) => ({
+  name,
+  isDirectory: () => isDirectory,
+  isFile: () => !isDirectory,
+});
+
 describe("lib/posts", () => {
   const mockPostsDirectory = "/mock/posts";
   const mockPostContent = `---
@@ -45,6 +52,13 @@ This is the content of the second post.`;
     // Mock path.join to return predictable paths
     vi.mocked(path.join).mockImplementation((...args) => args.join("/"));
 
+    // Mock path.relative to return filename
+    vi.mocked(path.relative).mockImplementation((from, to) => {
+      const result = to.replace(from + "/", "");
+      // Handle edge case where the result starts with /
+      return result.startsWith("/") ? result.substring(1) : result;
+    });
+
     // Mock process.cwd
     vi.spyOn(process, "cwd").mockReturnValue("/mock");
   });
@@ -57,8 +71,8 @@ This is the content of the second post.`;
     it("should return sorted posts data", () => {
       // Mock fs.readdirSync to return test files
       vi.mocked(fs.readdirSync).mockReturnValue([
-        "test-post.md",
-        "second-post.md",
+        createMockDirent("test-post.md"),
+        createMockDirent("second-post.md"),
       ] as any);
 
       // Mock fs.readFileSync to return test content
@@ -87,7 +101,9 @@ slug: "long-post"
 
 ${"word ".repeat(600)}`; // 600 words = 3 min reading time
 
-      vi.mocked(fs.readdirSync).mockReturnValue(["long-post.md"] as any);
+      vi.mocked(fs.readdirSync).mockReturnValue([
+        createMockDirent("long-post.md"),
+      ] as any);
       vi.mocked(fs.readFileSync).mockReturnValue(longContent);
 
       const posts = getSortedPostsData();
@@ -101,7 +117,9 @@ title: Invalid Post
 ---
 Content without required fields`;
 
-      vi.mocked(fs.readdirSync).mockReturnValue(["invalid.md"] as any);
+      vi.mocked(fs.readdirSync).mockReturnValue([
+        createMockDirent("invalid.md"),
+      ] as any);
       vi.mocked(fs.readFileSync).mockReturnValue(invalidContent);
 
       expect(() => getSortedPostsData()).toThrow("Invalid frontmatter");
@@ -119,8 +137,8 @@ Content without required fields`;
   describe("getAllPostIds", () => {
     it("should return all post IDs with tag and slug", () => {
       vi.mocked(fs.readdirSync).mockReturnValue([
-        "test-post.md",
-        "second-post.md",
+        createMockDirent("test-post.md"),
+        createMockDirent("second-post.md"),
       ] as any);
 
       vi.mocked(fs.readFileSync)
@@ -146,7 +164,9 @@ title: Invalid
 ---
 Content`;
 
-      vi.mocked(fs.readdirSync).mockReturnValue(["invalid.md"] as any);
+      vi.mocked(fs.readdirSync).mockReturnValue([
+        createMockDirent("invalid.md"),
+      ] as any);
       vi.mocked(fs.readFileSync).mockReturnValue(invalidContent);
 
       expect(() => getAllPostIds()).toThrow("Invalid frontmatter");
@@ -204,8 +224,8 @@ Content`;
   describe("getPostByTagAndSlug", () => {
     it("should find and return post by tag and slug", async () => {
       vi.mocked(fs.readdirSync).mockReturnValue([
-        "test-post.md",
-        "second-post.md",
+        createMockDirent("test-post.md"),
+        createMockDirent("second-post.md"),
       ] as any);
 
       vi.mocked(fs.readFileSync)
@@ -227,8 +247,8 @@ title: Invalid
 Content`;
 
       vi.mocked(fs.readdirSync).mockReturnValue([
-        "invalid.md",
-        "valid.md",
+        createMockDirent("invalid.md"),
+        createMockDirent("valid.md"),
       ] as any);
 
       vi.mocked(fs.readFileSync)
@@ -241,7 +261,9 @@ Content`;
     });
 
     it("should throw error when post not found", async () => {
-      vi.mocked(fs.readdirSync).mockReturnValue(["test-post.md"] as any);
+      vi.mocked(fs.readdirSync).mockReturnValue([
+        createMockDirent("test-post.md"),
+      ] as any);
       vi.mocked(fs.readFileSync).mockReturnValue(mockPostContent);
 
       await expect(
@@ -250,7 +272,9 @@ Content`;
     });
 
     it("should return correct reading time and HTML content", async () => {
-      vi.mocked(fs.readdirSync).mockReturnValue(["test-post.md"] as any);
+      vi.mocked(fs.readdirSync).mockReturnValue([
+        createMockDirent("test-post.md"),
+      ] as any);
       vi.mocked(fs.readFileSync).mockReturnValue(mockPostContent);
 
       const post = await getPostByTagAndSlug("testing", "test-post");
@@ -273,7 +297,9 @@ slug: "min"
 
 Short.`;
 
-      vi.mocked(fs.readdirSync).mockReturnValue(["min.md"] as any);
+      vi.mocked(fs.readdirSync).mockReturnValue([
+        createMockDirent("min.md"),
+      ] as any);
       vi.mocked(fs.readFileSync).mockReturnValue(minimalContent);
 
       const posts = getSortedPostsData();

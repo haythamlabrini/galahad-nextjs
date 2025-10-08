@@ -45,10 +45,7 @@ export default function QuickStartSection() {
           className="border-brand-purple bg-brand-light-gray dark:border-brand-purple-dark dark:bg-brand-charcoal overflow-x-auto rounded-lg border-l-4 p-4"
           aria-label="Bash commands for cloning and installing"
         >
-          <code
-            className="text-brand-light-text font-mono text-xs sm:text-sm dark:text-white"
-            lang="bash"
-          >
+          <code className="text-brand-light-text font-mono text-xs sm:text-sm dark:text-white">
             <span className="text-brand-light-text-secondary dark:text-brand-dark-gray">
               # Clone the repository
             </span>
@@ -79,10 +76,7 @@ export default function QuickStartSection() {
           className="border-brand-purple bg-brand-light-gray dark:border-brand-purple-dark dark:bg-brand-charcoal overflow-x-auto rounded-lg border-l-4 p-4"
           aria-label="Bash command to start dev server"
         >
-          <code
-            className="text-brand-light-text font-mono text-xs sm:text-sm dark:text-white"
-            lang="bash"
-          >
+          <code className="text-brand-light-text font-mono text-xs sm:text-sm dark:text-white">
             pnpm dev
           </code>
         </pre>

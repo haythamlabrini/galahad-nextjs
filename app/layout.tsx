@@ -35,7 +35,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en" suppressHydrationWarning>
+    <html lang="en-US" suppressHydrationWarning>
       <body className="font-body text-brand-light-text dark:bg-brand-black bg-white leading-relaxed transition-colors duration-200 dark:text-white/87">
         <ThemeProvider
           attribute="class"

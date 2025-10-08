@@ -62,7 +62,18 @@
       "mcp__playwright__browser_evaluate",
       "mcp__playwright__browser_take_screenshot",
       "mcp__playwright__browser_click",
-      "mcp__playwright__browser_close"
+      "mcp__playwright__browser_close",
+      "Bash(pnpm playwright:*)",
+      "Bash(npx playwright test:*)",
+      "Bash(pnpm test:e2e:*)",
+      "Bash(xargs cat:*)",
+      "Bash(NODE_ENV=development pnpm exec next build)",
+      "Bash(pgrep:*)",
+      "Bash(timeout 120 npx playwright test:*)",
+      "Bash(ls:*)",
+      "Bash(timeout 120 pnpm playwright test:*)",
+      "Bash(pnpm start:*)",
+      "Bash(xargs ps:*)"
     ],
     "deny": [],
     "ask": []

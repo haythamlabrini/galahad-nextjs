@@ -54,9 +54,8 @@ test.describe("Blog Page", () => {
     const count = await articles.count();
 
     if (count > 0) {
-      const firstPostLink = articles
-        .first()
-        .getByRole("link", { name: /read more/i });
+      // Find "Read more" link - matches both "Read more" and "Read more →"
+      const firstPostLink = articles.first().locator('a:has-text("Read more")');
       await firstPostLink.click();
 
       // Should navigate to post detail page
