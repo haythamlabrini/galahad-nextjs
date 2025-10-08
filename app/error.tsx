@@ -17,25 +17,25 @@ export default function Error({
 
   return (
     <div className="mx-auto flex min-h-[60vh] max-w-2xl flex-col items-center justify-center text-center">
-      <h1 className="mb-4 font-heading text-6xl font-bold text-brand-purple dark:text-brand-purple-dark">
+      <h1 className="font-heading text-brand-purple dark:text-brand-purple-dark mb-4 text-6xl font-bold">
         Error
       </h1>
-      <h2 className="mb-4 font-heading text-3xl font-bold text-brand-light-text dark:text-white">
+      <h2 className="font-heading text-brand-light-text mb-4 text-3xl font-bold dark:text-white">
         Something went wrong
       </h2>
-      <p className="mb-8 font-body text-lg text-brand-light-text-secondary dark:text-brand-dark-gray">
+      <p className="font-body text-brand-light-text-secondary dark:text-brand-dark-gray mb-8 text-lg">
         An unexpected error occurred. Please try again.
       </p>
       <div className="flex gap-4">
         <button
           onClick={reset}
-          className="rounded-lg bg-brand-purple px-6 py-3 font-body font-semibold text-white transition-colors hover:bg-brand-purple-dark dark:bg-brand-purple-dark dark:hover:bg-brand-purple"
+          className="bg-brand-purple font-body hover:bg-brand-purple-dark dark:bg-brand-purple-dark dark:hover:bg-brand-purple rounded-lg px-6 py-3 font-semibold text-white transition-colors"
         >
           Try Again
         </button>
         <Link
           href="/"
-          className="rounded-lg border-2 border-brand-light-border px-6 py-3 font-body font-semibold text-brand-light-text transition-colors hover:border-brand-purple hover:text-brand-purple dark:border-white/10 dark:text-white dark:hover:border-brand-purple-dark dark:hover:text-brand-purple-dark"
+          className="border-brand-light-border font-body text-brand-light-text hover:border-brand-purple hover:text-brand-purple dark:hover:border-brand-purple-dark dark:hover:text-brand-purple-dark rounded-lg border-2 px-6 py-3 font-semibold transition-colors dark:border-white/10 dark:text-white"
         >
           Go Home
         </Link>

@@ -29,8 +29,8 @@ export default function ShareButtons({ url, title }: ShareButtonsProps) {
   };
 
   return (
-    <div className="mt-8 flex items-center gap-3 border-t border-brand-light-border pt-8 dark:border-white/10">
-      <span className="text-sm font-medium text-brand-light-text-secondary dark:text-brand-dark-gray">
+    <div className="border-brand-light-border mt-8 flex items-center gap-3 border-t pt-8 dark:border-white/10">
+      <span className="text-brand-light-text-secondary dark:text-brand-dark-gray text-sm font-medium">
         Share:
       </span>
       <div className="flex items-center gap-2">
@@ -39,7 +39,7 @@ export default function ShareButtons({ url, title }: ShareButtonsProps) {
           href={shareLinks.twitter}
           target="_blank"
           rel="noopener noreferrer"
-          className="inline-flex h-10 w-10 items-center justify-center rounded-full bg-brand-light-gray text-brand-light-text transition-all hover:scale-110 hover:bg-brand-purple hover:text-white focus:outline-none focus:ring-2 focus:ring-brand-purple focus:ring-offset-2 focus:ring-offset-white dark:bg-brand-charcoal/30 dark:text-brand-white dark:focus:ring-offset-brand-black"
+          className="bg-brand-light-gray text-brand-light-text hover:bg-brand-purple focus:ring-brand-purple dark:bg-brand-charcoal/30 dark:text-brand-white dark:focus:ring-offset-brand-black inline-flex h-10 w-10 items-center justify-center rounded-full transition-all hover:scale-110 hover:text-white focus:ring-2 focus:ring-offset-2 focus:ring-offset-white focus:outline-none"
           aria-label="Share on Twitter"
         >
           <svg
@@ -57,7 +57,7 @@ export default function ShareButtons({ url, title }: ShareButtonsProps) {
           href={shareLinks.linkedin}
           target="_blank"
           rel="noopener noreferrer"
-          className="inline-flex h-10 w-10 items-center justify-center rounded-full bg-brand-light-gray text-brand-light-text transition-all hover:scale-110 hover:bg-brand-purple hover:text-white focus:outline-none focus:ring-2 focus:ring-brand-purple focus:ring-offset-2 focus:ring-offset-white dark:bg-brand-charcoal/30 dark:text-brand-white dark:focus:ring-offset-brand-black"
+          className="bg-brand-light-gray text-brand-light-text hover:bg-brand-purple focus:ring-brand-purple dark:bg-brand-charcoal/30 dark:text-brand-white dark:focus:ring-offset-brand-black inline-flex h-10 w-10 items-center justify-center rounded-full transition-all hover:scale-110 hover:text-white focus:ring-2 focus:ring-offset-2 focus:ring-offset-white focus:outline-none"
           aria-label="Share on LinkedIn"
         >
           <svg
@@ -73,7 +73,7 @@ export default function ShareButtons({ url, title }: ShareButtonsProps) {
         {/* Copy Link */}
         <button
           onClick={handleCopyLink}
-          className="relative inline-flex h-10 w-10 items-center justify-center rounded-full bg-brand-light-gray text-brand-light-text transition-all hover:scale-110 hover:bg-brand-purple hover:text-white focus:outline-none focus:ring-2 focus:ring-brand-purple focus:ring-offset-2 focus:ring-offset-white dark:bg-brand-charcoal/30 dark:text-brand-white dark:focus:ring-offset-brand-black"
+          className="bg-brand-light-gray text-brand-light-text hover:bg-brand-purple focus:ring-brand-purple dark:bg-brand-charcoal/30 dark:text-brand-white dark:focus:ring-offset-brand-black relative inline-flex h-10 w-10 items-center justify-center rounded-full transition-all hover:scale-110 hover:text-white focus:ring-2 focus:ring-offset-2 focus:ring-offset-white focus:outline-none"
           aria-label="Copy link"
         >
           {copied ? (

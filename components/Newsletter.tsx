@@ -27,12 +27,12 @@ export default function Newsletter() {
   };
 
   return (
-    <div className="rounded-lg border border-brand-light-border bg-brand-light-gray/50 p-6 dark:border-white/10 dark:bg-brand-charcoal/20 sm:p-8">
+    <div className="border-brand-light-border bg-brand-light-gray/50 dark:bg-brand-charcoal/20 rounded-lg border p-6 sm:p-8 dark:border-white/10">
       <div className="mx-auto max-w-md text-center">
-        <h3 className="mb-3 font-heading text-xl font-bold text-brand-light-text dark:text-brand-white sm:text-2xl">
+        <h3 className="font-heading text-brand-light-text dark:text-brand-white mb-3 text-xl font-bold sm:text-2xl">
           Subscribe to my newsletter
         </h3>
-        <p className="mb-6 text-sm text-brand-light-text-secondary dark:text-brand-dark-gray sm:text-base">
+        <p className="text-brand-light-text-secondary dark:text-brand-dark-gray mb-6 text-sm sm:text-base">
           Get notified when I publish new posts. No spam, unsubscribe anytime.
         </p>
 
@@ -69,13 +69,13 @@ export default function Newsletter() {
                 status === "error" ? "newsletter-error" : undefined
               }
               aria-invalid={status === "error"}
-              className="flex-1 rounded-lg border border-brand-light-border bg-white px-4 py-3 text-base text-brand-light-text placeholder-brand-light-text-secondary/60 focus:border-transparent focus:outline-none focus:ring-2 focus:ring-brand-purple disabled:cursor-not-allowed disabled:opacity-50 dark:border-white/10 dark:bg-brand-charcoal/50 dark:text-brand-white dark:placeholder-brand-dark-gray/60"
+              className="border-brand-light-border text-brand-light-text placeholder-brand-light-text-secondary/60 focus:ring-brand-purple dark:bg-brand-charcoal/50 dark:text-brand-white dark:placeholder-brand-dark-gray/60 flex-1 rounded-lg border bg-white px-4 py-3 text-base focus:border-transparent focus:ring-2 focus:outline-none disabled:cursor-not-allowed disabled:opacity-50 dark:border-white/10"
               aria-label="Email address"
             />
             <button
               type="submit"
               disabled={status === "loading"}
-              className="min-h-[44px] whitespace-nowrap rounded-lg bg-brand-purple px-6 py-3 font-semibold text-white shadow-lg transition-all hover:scale-105 hover:bg-brand-purple-dark hover:shadow-xl focus:outline-none focus:ring-2 focus:ring-brand-purple focus:ring-offset-2 focus:ring-offset-white disabled:cursor-not-allowed disabled:opacity-50 disabled:hover:scale-100 dark:bg-brand-purple-dark dark:hover:bg-brand-purple dark:focus:ring-offset-brand-charcoal/20"
+              className="bg-brand-purple hover:bg-brand-purple-dark focus:ring-brand-purple dark:bg-brand-purple-dark dark:hover:bg-brand-purple dark:focus:ring-offset-brand-charcoal/20 min-h-[44px] rounded-lg px-6 py-3 font-semibold whitespace-nowrap text-white shadow-lg transition-all hover:scale-105 hover:shadow-xl focus:ring-2 focus:ring-offset-2 focus:ring-offset-white focus:outline-none disabled:cursor-not-allowed disabled:opacity-50 disabled:hover:scale-100"
             >
               {status === "loading" ? (
                 <span className="inline-flex items-center gap-2">

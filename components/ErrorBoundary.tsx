@@ -40,7 +40,7 @@ export default class ErrorBoundary extends Component<
           <div className="max-w-md text-center">
             <div className="mb-6">
               <svg
-                className="mx-auto h-16 w-16 text-brand-purple/50"
+                className="text-brand-purple/50 mx-auto h-16 w-16"
                 fill="none"
                 stroke="currentColor"
                 viewBox="0 0 24 24"
@@ -54,16 +54,16 @@ export default class ErrorBoundary extends Component<
                 />
               </svg>
             </div>
-            <h2 className="mb-3 font-heading text-2xl font-bold text-brand-light-text dark:text-brand-white">
+            <h2 className="font-heading text-brand-light-text dark:text-brand-white mb-3 text-2xl font-bold">
               Something went wrong
             </h2>
-            <p className="mb-6 text-brand-light-text-secondary dark:text-white/75">
+            <p className="text-brand-light-text-secondary mb-6 dark:text-white/75">
               We encountered an unexpected error. Please try refreshing the
               page.
             </p>
             <button
               onClick={() => window.location.reload()}
-              className="inline-flex min-h-[44px] items-center gap-2 rounded-lg bg-brand-purple px-6 py-3 font-semibold text-white shadow-lg transition-all hover:scale-105 hover:bg-red-600 hover:shadow-xl focus:outline-none focus:ring-2 focus:ring-brand-purple focus:ring-offset-2 focus:ring-offset-white dark:hover:bg-red-700 dark:focus:ring-offset-brand-black"
+              className="bg-brand-purple focus:ring-brand-purple dark:focus:ring-offset-brand-black inline-flex min-h-[44px] items-center gap-2 rounded-lg px-6 py-3 font-semibold text-white shadow-lg transition-all hover:scale-105 hover:bg-red-600 hover:shadow-xl focus:ring-2 focus:ring-offset-2 focus:ring-offset-white focus:outline-none dark:hover:bg-red-700"
             >
               <svg
                 className="h-5 w-5"

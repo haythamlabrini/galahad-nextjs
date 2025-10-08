@@ -18,13 +18,13 @@ import { siteConfig } from "@/config/site";
 export default function TemplateHero() {
   return (
     <section
-      className="mb-16 animate-fade-in sm:mb-20"
+      className="animate-fade-in mb-16 sm:mb-20"
       aria-labelledby="hero-heading"
     >
       {/* Main Heading */}
       <h1
         id="hero-heading"
-        className="mb-4 font-heading text-2xl font-extrabold text-brand-light-text dark:text-white sm:mb-6 sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl"
+        className="font-heading text-brand-light-text mb-4 text-2xl font-extrabold sm:mb-6 sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl dark:text-white"
       >
         Build Faster with{" "}
         <span className="text-brand-purple dark:text-brand-purple-dark">
@@ -33,21 +33,21 @@ export default function TemplateHero() {
       </h1>
 
       {/* Subheading */}
-      <p className="mb-6 font-body text-lg text-brand-light-text-secondary dark:text-brand-dark-gray sm:mb-8 sm:text-xl">
+      <p className="font-body text-brand-light-text-secondary dark:text-brand-dark-gray mb-6 text-lg sm:mb-8 sm:text-xl">
         A production-ready{" "}
-        <span className="font-semibold text-brand-purple dark:text-brand-purple-dark">
+        <span className="text-brand-purple dark:text-brand-purple-dark font-semibold">
           Next.js 15
         </span>{" "}
         starter template with{" "}
-        <span className="font-semibold text-brand-purple dark:text-brand-purple-dark">
+        <span className="text-brand-purple dark:text-brand-purple-dark font-semibold">
           React 19
         </span>
         ,{" "}
-        <span className="font-semibold text-brand-purple dark:text-brand-purple-dark">
+        <span className="text-brand-purple dark:text-brand-purple-dark font-semibold">
           TypeScript
         </span>
         , and{" "}
-        <span className="font-semibold text-brand-purple dark:text-brand-purple-dark">
+        <span className="text-brand-purple dark:text-brand-purple-dark font-semibold">
           Tailwind CSS
         </span>
         . Skip the boilerplate and start building your next project today.
@@ -58,7 +58,7 @@ export default function TemplateHero() {
         {/* Primary CTA - Get Started (Enhanced) */}
         <Link
           href="#quick-start"
-          className="inline-flex min-h-[52px] items-center justify-center rounded-lg bg-brand-purple px-8 py-4 font-body text-lg font-semibold text-white shadow-xl transition-all hover:scale-105 hover:bg-brand-purple-dark hover:shadow-2xl focus:outline-none focus:ring-2 focus:ring-brand-purple focus:ring-offset-2 focus:ring-offset-white dark:bg-brand-purple-dark dark:hover:bg-brand-purple dark:focus:ring-offset-brand-black"
+          className="bg-brand-purple font-body hover:bg-brand-purple-dark focus:ring-brand-purple dark:bg-brand-purple-dark dark:hover:bg-brand-purple dark:focus:ring-offset-brand-black inline-flex min-h-[52px] items-center justify-center rounded-lg px-8 py-4 text-lg font-semibold text-white shadow-xl transition-all hover:scale-105 hover:shadow-2xl focus:ring-2 focus:ring-offset-2 focus:ring-offset-white focus:outline-none"
           aria-label="Scroll to quick start guide"
         >
           Get Started
@@ -67,7 +67,7 @@ export default function TemplateHero() {
         {/* Secondary CTA - View Demo (Reduced prominence) */}
         <Link
           href="/blog"
-          className="inline-flex min-h-[44px] items-center justify-center rounded-lg border-2 border-brand-light-border bg-transparent px-6 py-3 font-body text-base font-medium text-brand-light-text transition-all hover:border-brand-purple hover:text-brand-purple focus:outline-none focus:ring-2 focus:ring-brand-purple focus:ring-offset-2 focus:ring-offset-white dark:border-white/10 dark:text-white dark:hover:border-brand-purple-dark dark:hover:text-brand-purple-dark dark:focus:ring-offset-brand-black"
+          className="border-brand-light-border font-body text-brand-light-text hover:border-brand-purple hover:text-brand-purple focus:ring-brand-purple dark:hover:border-brand-purple-dark dark:hover:text-brand-purple-dark dark:focus:ring-offset-brand-black inline-flex min-h-[44px] items-center justify-center rounded-lg border-2 bg-transparent px-6 py-3 text-base font-medium transition-all focus:ring-2 focus:ring-offset-2 focus:ring-offset-white focus:outline-none dark:border-white/10 dark:text-white"
           aria-label="View blog system demo"
         >
           View Demo
@@ -78,7 +78,7 @@ export default function TemplateHero() {
           href={siteConfig.github.url}
           target="_blank"
           rel="noopener noreferrer"
-          className="inline-flex items-center gap-2 font-body text-base font-medium text-brand-purple transition-colors hover:text-brand-purple-dark dark:text-brand-purple-dark dark:hover:text-brand-purple"
+          className="font-body text-brand-purple hover:text-brand-purple-dark dark:text-brand-purple-dark dark:hover:text-brand-purple inline-flex items-center gap-2 text-base font-medium transition-colors"
           aria-label="View source code on GitHub (opens in new tab)"
         >
           View on GitHub

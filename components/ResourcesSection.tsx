@@ -21,7 +21,7 @@ export default function ResourcesSection() {
       {/* Section Heading */}
       <h2
         id="resources-heading"
-        className="mb-8 font-heading text-2xl font-bold text-brand-light-text dark:text-white sm:text-3xl"
+        className="font-heading text-brand-light-text mb-8 text-2xl font-bold sm:text-3xl dark:text-white"
       >
         Resources & Links
       </h2>
@@ -29,8 +29,8 @@ export default function ResourcesSection() {
       {/* Resources Grid */}
       <div className="grid grid-cols-1 gap-6 sm:grid-cols-2">
         {/* Documentation Card */}
-        <div className="rounded-lg border border-brand-light-border bg-white p-6 shadow-sm transition-all hover:border-brand-purple hover:shadow-lg dark:border-white/10 dark:bg-brand-charcoal dark:hover:border-brand-purple-dark">
-          <h3 className="mb-4 flex items-center gap-2 font-heading text-xl font-semibold text-brand-light-text dark:text-white">
+        <div className="border-brand-light-border hover:border-brand-purple dark:bg-brand-charcoal dark:hover:border-brand-purple-dark rounded-lg border bg-white p-6 shadow-xs transition-all hover:shadow-lg dark:border-white/10">
+          <h3 className="font-heading text-brand-light-text mb-4 flex items-center gap-2 text-xl font-semibold dark:text-white">
             <span aria-hidden="true">📚</span>
             Documentation
           </h3>
@@ -39,7 +39,7 @@ export default function ResourcesSection() {
               <li>
                 <Link
                   href="/blog"
-                  className="group flex min-h-[44px] items-center gap-2 font-body text-base text-brand-light-text-secondary transition-colors hover:text-brand-purple dark:text-brand-dark-gray dark:hover:text-brand-purple-dark sm:text-lg"
+                  className="group font-body text-brand-light-text-secondary hover:text-brand-purple dark:text-brand-dark-gray dark:hover:text-brand-purple-dark flex min-h-[44px] items-center gap-2 text-base transition-colors sm:text-lg"
                 >
                   <span
                     className="transition-transform group-hover:translate-x-1"
@@ -53,7 +53,7 @@ export default function ResourcesSection() {
               <li>
                 <Link
                   href="/blog"
-                  className="group flex min-h-[44px] items-center gap-2 font-body text-base text-brand-light-text-secondary transition-colors hover:text-brand-purple dark:text-brand-dark-gray dark:hover:text-brand-purple-dark sm:text-lg"
+                  className="group font-body text-brand-light-text-secondary hover:text-brand-purple dark:text-brand-dark-gray dark:hover:text-brand-purple-dark flex min-h-[44px] items-center gap-2 text-base transition-colors sm:text-lg"
                 >
                   <span
                     className="transition-transform group-hover:translate-x-1"
@@ -67,7 +67,7 @@ export default function ResourcesSection() {
               <li>
                 <Link
                   href="/blog"
-                  className="group flex min-h-[44px] items-center gap-2 font-body text-base text-brand-light-text-secondary transition-colors hover:text-brand-purple dark:text-brand-dark-gray dark:hover:text-brand-purple-dark sm:text-lg"
+                  className="group font-body text-brand-light-text-secondary hover:text-brand-purple dark:text-brand-dark-gray dark:hover:text-brand-purple-dark flex min-h-[44px] items-center gap-2 text-base transition-colors sm:text-lg"
                 >
                   <span
                     className="transition-transform group-hover:translate-x-1"
@@ -83,8 +83,8 @@ export default function ResourcesSection() {
         </div>
 
         {/* Development Card */}
-        <div className="rounded-lg border border-brand-light-border bg-white p-6 shadow-sm transition-all hover:border-brand-purple hover:shadow-lg dark:border-white/10 dark:bg-brand-charcoal dark:hover:border-brand-purple-dark">
-          <h3 className="mb-4 flex items-center gap-2 font-heading text-xl font-semibold text-brand-light-text dark:text-white">
+        <div className="border-brand-light-border hover:border-brand-purple dark:bg-brand-charcoal dark:hover:border-brand-purple-dark rounded-lg border bg-white p-6 shadow-xs transition-all hover:shadow-lg dark:border-white/10">
+          <h3 className="font-heading text-brand-light-text mb-4 flex items-center gap-2 text-xl font-semibold dark:text-white">
             <span aria-hidden="true">💻</span>
             Development
           </h3>
@@ -95,7 +95,7 @@ export default function ResourcesSection() {
                   href={siteConfig.github.url}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="group flex min-h-[44px] items-center gap-2 font-body text-base text-brand-light-text-secondary transition-colors hover:text-brand-purple dark:text-brand-dark-gray dark:hover:text-brand-purple-dark sm:text-lg"
+                  className="group font-body text-brand-light-text-secondary hover:text-brand-purple dark:text-brand-dark-gray dark:hover:text-brand-purple-dark flex min-h-[44px] items-center gap-2 text-base transition-colors sm:text-lg"
                 >
                   <span
                     className="transition-transform group-hover:translate-x-1"
@@ -112,7 +112,7 @@ export default function ResourcesSection() {
                   href={`${siteConfig.github.url}/issues`}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="group flex min-h-[44px] items-center gap-2 font-body text-base text-brand-light-text-secondary transition-colors hover:text-brand-purple dark:text-brand-dark-gray dark:hover:text-brand-purple-dark sm:text-lg"
+                  className="group font-body text-brand-light-text-secondary hover:text-brand-purple dark:text-brand-dark-gray dark:hover:text-brand-purple-dark flex min-h-[44px] items-center gap-2 text-base transition-colors sm:text-lg"
                 >
                   <span
                     className="transition-transform group-hover:translate-x-1"
@@ -127,7 +127,7 @@ export default function ResourcesSection() {
               <li>
                 <Link
                   href="/blog"
-                  className="group flex min-h-[44px] items-center gap-2 font-body text-base text-brand-light-text-secondary transition-colors hover:text-brand-purple dark:text-brand-dark-gray dark:hover:text-brand-purple-dark sm:text-lg"
+                  className="group font-body text-brand-light-text-secondary hover:text-brand-purple dark:text-brand-dark-gray dark:hover:text-brand-purple-dark flex min-h-[44px] items-center gap-2 text-base transition-colors sm:text-lg"
                 >
                   <span
                     className="transition-transform group-hover:translate-x-1"
@@ -143,8 +143,8 @@ export default function ResourcesSection() {
         </div>
 
         {/* Examples Card */}
-        <div className="rounded-lg border border-brand-light-border bg-white p-6 shadow-sm transition-all hover:border-brand-purple hover:shadow-lg dark:border-white/10 dark:bg-brand-charcoal dark:hover:border-brand-purple-dark">
-          <h3 className="mb-4 flex items-center gap-2 font-heading text-xl font-semibold text-brand-light-text dark:text-white">
+        <div className="border-brand-light-border hover:border-brand-purple dark:bg-brand-charcoal dark:hover:border-brand-purple-dark rounded-lg border bg-white p-6 shadow-xs transition-all hover:shadow-lg dark:border-white/10">
+          <h3 className="font-heading text-brand-light-text mb-4 flex items-center gap-2 text-xl font-semibold dark:text-white">
             <span aria-hidden="true">🎨</span>
             Examples
           </h3>
@@ -153,7 +153,7 @@ export default function ResourcesSection() {
               <li>
                 <Link
                   href="/blog"
-                  className="group flex min-h-[44px] items-center gap-2 font-body text-base text-brand-light-text-secondary transition-colors hover:text-brand-purple dark:text-brand-dark-gray dark:hover:text-brand-purple-dark sm:text-lg"
+                  className="group font-body text-brand-light-text-secondary hover:text-brand-purple dark:text-brand-dark-gray dark:hover:text-brand-purple-dark flex min-h-[44px] items-center gap-2 text-base transition-colors sm:text-lg"
                 >
                   <span
                     className="transition-transform group-hover:translate-x-1"
@@ -167,7 +167,7 @@ export default function ResourcesSection() {
               <li>
                 <Link
                   href="/"
-                  className="group flex min-h-[44px] items-center gap-2 font-body text-base text-brand-light-text-secondary transition-colors hover:text-brand-purple dark:text-brand-dark-gray dark:hover:text-brand-purple-dark sm:text-lg"
+                  className="group font-body text-brand-light-text-secondary hover:text-brand-purple dark:text-brand-dark-gray dark:hover:text-brand-purple-dark flex min-h-[44px] items-center gap-2 text-base transition-colors sm:text-lg"
                 >
                   <span
                     className="transition-transform group-hover:translate-x-1"
@@ -181,7 +181,7 @@ export default function ResourcesSection() {
               <li>
                 <Link
                   href="/"
-                  className="group flex min-h-[44px] items-center gap-2 font-body text-base text-brand-light-text-secondary transition-colors hover:text-brand-purple dark:text-brand-dark-gray dark:hover:text-brand-purple-dark sm:text-lg"
+                  className="group font-body text-brand-light-text-secondary hover:text-brand-purple dark:text-brand-dark-gray dark:hover:text-brand-purple-dark flex min-h-[44px] items-center gap-2 text-base transition-colors sm:text-lg"
                 >
                   <span
                     className="transition-transform group-hover:translate-x-1"
@@ -197,8 +197,8 @@ export default function ResourcesSection() {
         </div>
 
         {/* Deploy Card */}
-        <div className="rounded-lg border border-brand-light-border bg-white p-6 shadow-sm transition-all hover:border-brand-purple hover:shadow-lg dark:border-white/10 dark:bg-brand-charcoal dark:hover:border-brand-purple-dark">
-          <h3 className="mb-4 flex items-center gap-2 font-heading text-xl font-semibold text-brand-light-text dark:text-white">
+        <div className="border-brand-light-border hover:border-brand-purple dark:bg-brand-charcoal dark:hover:border-brand-purple-dark rounded-lg border bg-white p-6 shadow-xs transition-all hover:shadow-lg dark:border-white/10">
+          <h3 className="font-heading text-brand-light-text mb-4 flex items-center gap-2 text-xl font-semibold dark:text-white">
             <span aria-hidden="true">🚀</span>
             Deploy
           </h3>
@@ -209,7 +209,7 @@ export default function ResourcesSection() {
                   href={`https://vercel.com/new/clone?repository-url=${siteConfig.github.url}`}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="group flex min-h-[44px] items-center gap-2 font-body text-base text-brand-light-text-secondary transition-colors hover:text-brand-purple dark:text-brand-dark-gray dark:hover:text-brand-purple-dark sm:text-lg"
+                  className="group font-body text-brand-light-text-secondary hover:text-brand-purple dark:text-brand-dark-gray dark:hover:text-brand-purple-dark flex min-h-[44px] items-center gap-2 text-base transition-colors sm:text-lg"
                 >
                   <span
                     className="transition-transform group-hover:translate-x-1"
@@ -224,7 +224,7 @@ export default function ResourcesSection() {
               <li>
                 <Link
                   href="/blog"
-                  className="group flex min-h-[44px] items-center gap-2 font-body text-base text-brand-light-text-secondary transition-colors hover:text-brand-purple dark:text-brand-dark-gray dark:hover:text-brand-purple-dark sm:text-lg"
+                  className="group font-body text-brand-light-text-secondary hover:text-brand-purple dark:text-brand-dark-gray dark:hover:text-brand-purple-dark flex min-h-[44px] items-center gap-2 text-base transition-colors sm:text-lg"
                 >
                   <span
                     className="transition-transform group-hover:translate-x-1"
@@ -238,7 +238,7 @@ export default function ResourcesSection() {
               <li>
                 <Link
                   href="/blog"
-                  className="group flex min-h-[44px] items-center gap-2 font-body text-base text-brand-light-text-secondary transition-colors hover:text-brand-purple dark:text-brand-dark-gray dark:hover:text-brand-purple-dark sm:text-lg"
+                  className="group font-body text-brand-light-text-secondary hover:text-brand-purple dark:text-brand-dark-gray dark:hover:text-brand-purple-dark flex min-h-[44px] items-center gap-2 text-base transition-colors sm:text-lg"
                 >
                   <span
                     className="transition-transform group-hover:translate-x-1"

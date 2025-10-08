@@ -22,7 +22,7 @@ export default function ReadingProgress() {
 
   return (
     <div
-      className="fixed left-0 right-0 top-0 z-50 h-1 bg-brand-light-border/20 dark:bg-white/5"
+      className="bg-brand-light-border/20 fixed top-0 right-0 left-0 z-50 h-1 dark:bg-white/5"
       role="progressbar"
       aria-valuenow={Math.round(progress)}
       aria-valuemin={0}
@@ -30,7 +30,7 @@ export default function ReadingProgress() {
       aria-label="Reading progress"
     >
       <div
-        className="h-full bg-brand-purple transition-all duration-150 ease-out dark:bg-brand-purple-dark"
+        className="bg-brand-purple dark:bg-brand-purple-dark h-full transition-all duration-150 ease-out"
         style={{ width: `${progress}%` }}
       />
     </div>

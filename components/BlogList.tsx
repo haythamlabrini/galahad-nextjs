@@ -81,7 +81,7 @@ export default function BlogList({ allPosts }: BlogListProps) {
 
   return (
     <div className="mx-auto max-w-7xl">
-      <h1 className="mb-6 text-3xl font-extrabold text-brand-light-text dark:text-brand-white sm:mb-8 sm:text-4xl lg:mb-10 lg:text-5xl">
+      <h1 className="text-brand-light-text dark:text-brand-white mb-6 text-3xl font-extrabold sm:mb-8 sm:text-4xl lg:mb-10 lg:text-5xl">
         All Posts
       </h1>
 

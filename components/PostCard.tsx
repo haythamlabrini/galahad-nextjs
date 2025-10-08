@@ -9,31 +9,31 @@ interface PostCardProps {
 
 export default function PostCard({ id, title, date, excerpt }: PostCardProps) {
   return (
-    <article className="border-brand-gray group rounded-lg border bg-brand-white p-6 transition-all duration-300 hover:border-brand-purple/30 hover:shadow-subtle">
+    <article className="group border-brand-light-border hover:border-brand-purple/30 hover:shadow-subtle dark:bg-brand-charcoal rounded-lg border bg-white p-6 transition-all duration-300 dark:border-white/10">
       {/* Post title with brand typography */}
       <h3 className="mb-3">
         <Link
           href={`/blog/${id}`}
-          className="font-heading text-xl font-bold text-brand-black no-underline transition-colors duration-200 hover:text-brand-purple group-hover:underline"
+          className="font-heading text-brand-light-text hover:text-brand-purple dark:hover:text-brand-purple-dark text-xl font-bold no-underline transition-colors duration-200 group-hover:underline dark:text-white"
         >
           {title}
         </Link>
       </h3>
 
       {/* Post date with brand styling */}
-      <time className="text-brand-gray mb-4 block text-sm font-medium">
+      <time className="text-brand-light-text-secondary dark:text-brand-dark-gray mb-4 block text-sm font-medium">
         {date}
       </time>
 
       {/* Post excerpt */}
-      <p className="mb-4 font-body leading-relaxed text-brand-charcoal">
+      <p className="font-body text-brand-light-text-secondary dark:text-brand-dark-gray mb-4 leading-relaxed">
         {excerpt}
       </p>
 
       {/* Read more link with brand styling */}
       <Link
         href={`/blog/${id}`}
-        className="inline-flex items-center font-semibold text-brand-purple no-underline transition-colors duration-200 hover:text-red-600 group-hover:underline"
+        className="text-brand-purple hover:text-brand-purple-dark dark:text-brand-purple-dark dark:hover:text-brand-purple inline-flex items-center font-semibold no-underline transition-colors duration-200 group-hover:underline"
       >
         Read more →
       </Link>

@@ -36,7 +36,7 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en" suppressHydrationWarning>
-      <body className="dark:text-white/87 bg-white font-body leading-relaxed text-brand-light-text transition-colors duration-200 dark:bg-brand-black">
+      <body className="font-body text-brand-light-text dark:bg-brand-black bg-white leading-relaxed transition-colors duration-200 dark:text-white/87">
         <ThemeProvider
           attribute="class"
           defaultTheme="system"

@@ -19,7 +19,7 @@ export default function Navigation() {
     <nav className="mx-auto flex max-w-7xl items-center justify-between">
       <Link
         href="/"
-        className="font-heading text-xl font-extrabold tracking-tight text-brand-light-text transition-colors hover:text-brand-purple dark:text-brand-white sm:text-2xl"
+        className="font-heading text-brand-light-text hover:text-brand-purple dark:text-brand-white text-xl font-extrabold tracking-tight transition-colors sm:text-2xl"
       >
         {siteConfig.name}
       </Link>
@@ -36,7 +36,7 @@ export default function Navigation() {
           Home
           {isActive("/") && (
             <span
-              className="absolute -bottom-1 left-0 right-0 h-0.5 rounded-full bg-brand-purple"
+              className="bg-brand-purple absolute right-0 -bottom-1 left-0 h-0.5 rounded-full"
               aria-hidden="true"
             />
           )}
@@ -53,7 +53,7 @@ export default function Navigation() {
           Blog
           {isActive("/blog") && (
             <span
-              className="absolute -bottom-1 left-0 right-0 h-0.5 rounded-full bg-brand-purple"
+              className="bg-brand-purple absolute right-0 -bottom-1 left-0 h-0.5 rounded-full"
               aria-hidden="true"
             />
           )}

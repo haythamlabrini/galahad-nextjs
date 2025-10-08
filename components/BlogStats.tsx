@@ -12,10 +12,10 @@ export default function BlogStats({
   showFiltered = false,
 }: BlogStatsProps) {
   return (
-    <div className="mb-6 flex flex-wrap items-center gap-1.5 text-sm text-brand-light-text-secondary dark:text-brand-dark-gray sm:gap-2">
+    <div className="text-brand-light-text-secondary dark:text-brand-dark-gray mb-6 flex flex-wrap items-center gap-1.5 text-sm sm:gap-2">
       {showFiltered ? (
         <>
-          <span className="font-medium text-brand-light-text dark:text-brand-white">
+          <span className="text-brand-light-text dark:text-brand-white font-medium">
             {filteredPosts}
           </span>
           <span>{filteredPosts === 1 ? "post" : "posts"} found</span>
@@ -24,7 +24,7 @@ export default function BlogStats({
         </>
       ) : (
         <>
-          <span className="font-medium text-brand-light-text dark:text-brand-white">
+          <span className="text-brand-light-text dark:text-brand-white font-medium">
             {totalPosts}
           </span>
           <span>{totalPosts === 1 ? "post" : "posts"}</span>

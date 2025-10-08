@@ -54,7 +54,15 @@
       "Bash(find:*)",
       "Bash(do)",
       "Bash(pnpm list:*)",
-      "Bash(echo $NODE_ENV)"
+      "Bash(echo $NODE_ENV)",
+      "Bash(pnpm view:*)",
+      "Bash(xargs kill:*)",
+      "mcp__playwright__browser_navigate",
+      "Bash(kill:*)",
+      "mcp__playwright__browser_evaluate",
+      "mcp__playwright__browser_take_screenshot",
+      "mcp__playwright__browser_click",
+      "mcp__playwright__browser_close"
     ],
     "deny": [],
     "ask": []

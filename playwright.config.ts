@@ -5,13 +5,24 @@ import { defineConfig, devices } from "@playwright/test";
  */
 export default defineConfig({
   testDir: "./e2e",
-  // Maximum time one test can run for
-  timeout: 30 * 1000,
+  // Maximum time one test can run for (45s for visual regression tests)
+  timeout: 45 * 1000,
   expect: {
     /**
      * Maximum time expect() should wait for the condition to be met.
      */
     timeout: 5000,
+    /**
+     * Visual regression snapshot configuration
+     */
+    toHaveScreenshot: {
+      // Maximum pixel difference for visual regression tests
+      maxDiffPixels: 100,
+      // Threshold for pixel difference (0.2% = good balance)
+      threshold: 0.2,
+      // Allow animations to complete before screenshot
+      animations: "disabled",
+    },
   },
   // Run tests in files in parallel
   fullyParallel: true,

@@ -7,7 +7,7 @@ export default function Footer() {
   const currentYear = new Date().getFullYear();
 
   return (
-    <footer className="border-t border-brand-light-border bg-brand-light-gray/30 px-4 py-8 dark:border-brand-charcoal/20 dark:bg-brand-charcoal/10 sm:px-6 sm:py-12 md:px-8 lg:px-12 xl:px-16">
+    <footer className="border-brand-light-border bg-brand-light-gray/30 dark:border-brand-charcoal/20 dark:bg-brand-charcoal/10 border-t px-4 py-8 sm:px-6 sm:py-12 md:px-8 lg:px-12 xl:px-16">
       <div className="mx-auto max-w-7xl">
         {/* Newsletter Signup */}
         <div className="mb-12">
@@ -19,18 +19,18 @@ export default function Footer() {
           <div>
             <Link
               href="/"
-              className="mb-3 inline-block font-heading text-xl font-extrabold tracking-tight text-brand-light-text transition-colors hover:text-brand-purple dark:text-brand-white"
+              className="font-heading text-brand-light-text hover:text-brand-purple dark:text-brand-white mb-3 inline-block text-xl font-extrabold tracking-tight transition-colors"
             >
               {siteConfig.name}
             </Link>
-            <p className="text-sm leading-relaxed text-brand-light-text-secondary dark:text-brand-dark-gray">
+            <p className="text-brand-light-text-secondary dark:text-brand-dark-gray text-sm leading-relaxed">
               {siteConfig.bio}
             </p>
           </div>
 
           {/* Quick Links Column */}
           <div>
-            <h3 className="mb-3 font-heading text-sm font-semibold uppercase tracking-wide text-brand-light-text dark:text-brand-white">
+            <h3 className="font-heading text-brand-light-text dark:text-brand-white mb-3 text-sm font-semibold tracking-wide uppercase">
               Quick Links
             </h3>
             <ul className="space-y-2 text-sm">
@@ -38,7 +38,7 @@ export default function Footer() {
                 <li key={link.href}>
                   <Link
                     href={link.href}
-                    className="text-brand-light-text-secondary transition-colors hover:text-brand-purple hover:underline dark:text-brand-dark-gray"
+                    className="text-brand-light-text-secondary hover:text-brand-purple dark:text-brand-dark-gray transition-colors hover:underline"
                   >
                     {link.label}
                   </Link>
@@ -49,7 +49,7 @@ export default function Footer() {
 
           {/* Connect Column */}
           <div>
-            <h3 className="mb-3 font-heading text-sm font-semibold uppercase tracking-wide text-brand-light-text dark:text-brand-white">
+            <h3 className="font-heading text-brand-light-text dark:text-brand-white mb-3 text-sm font-semibold tracking-wide uppercase">
               Connect
             </h3>
             <ul className="space-y-2 text-sm">
@@ -59,7 +59,7 @@ export default function Footer() {
                     href={link.href}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-1 text-brand-light-text-secondary transition-colors hover:text-brand-purple hover:underline dark:text-brand-dark-gray"
+                    className="text-brand-light-text-secondary hover:text-brand-purple dark:text-brand-dark-gray inline-flex items-center gap-1 transition-colors hover:underline"
                   >
                     {link.name}
                     <ExternalLinkIcon />
@@ -71,8 +71,8 @@ export default function Footer() {
         </div>
 
         {/* Copyright */}
-        <div className="border-t border-brand-light-border pt-6 text-center dark:border-white/10">
-          <p className="text-sm text-brand-light-text-secondary dark:text-brand-dark-gray">
+        <div className="border-brand-light-border border-t pt-6 text-center dark:border-white/10">
+          <p className="text-brand-light-text-secondary dark:text-brand-dark-gray text-sm">
             &copy; {currentYear} {siteConfig.name}. All rights reserved.
           </p>
         </div>

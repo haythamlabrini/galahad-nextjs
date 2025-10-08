@@ -35,11 +35,11 @@ export default function BlogSearch({
           value={searchQuery}
           onChange={(e) => onSearchChange(e.target.value)}
           placeholder="Search posts..."
-          className="w-full rounded-lg border border-brand-light-border bg-brand-light-gray px-4 py-3 pl-11 pr-16 text-base text-brand-light-text placeholder-brand-light-text-secondary/60 transition-all focus:border-transparent focus:outline-none focus:ring-2 focus:ring-brand-purple dark:border-white/10 dark:bg-brand-charcoal/30 dark:text-brand-white dark:placeholder-brand-dark-gray/60 sm:pl-12"
+          className="border-brand-light-border bg-brand-light-gray text-brand-light-text placeholder-brand-light-text-secondary/60 focus:ring-brand-purple dark:bg-brand-charcoal/30 dark:text-brand-white dark:placeholder-brand-dark-gray/60 w-full rounded-lg border px-4 py-3 pr-16 pl-11 text-base transition-all focus:border-transparent focus:ring-2 focus:outline-none sm:pl-12 dark:border-white/10"
           aria-label="Search blog posts"
         />
         <svg
-          className="absolute left-3 top-1/2 h-5 w-5 -translate-y-1/2 text-brand-light-text-secondary/60 dark:text-brand-dark-gray/60 sm:left-4"
+          className="text-brand-light-text-secondary/60 dark:text-brand-dark-gray/60 absolute top-1/2 left-3 h-5 w-5 -translate-y-1/2 sm:left-4"
           fill="none"
           stroke="currentColor"
           viewBox="0 0 24 24"
@@ -55,7 +55,7 @@ export default function BlogSearch({
         </svg>
         {/* Keyboard shortcut hint */}
         {!searchQuery && (
-          <kbd className="absolute right-3 top-1/2 hidden -translate-y-1/2 items-center gap-1 rounded border border-brand-light-border bg-white px-2 py-1 text-xs font-medium text-brand-light-text-secondary/60 dark:border-white/10 dark:bg-brand-charcoal dark:text-brand-dark-gray/60 sm:inline-flex">
+          <kbd className="border-brand-light-border text-brand-light-text-secondary/60 dark:bg-brand-charcoal dark:text-brand-dark-gray/60 absolute top-1/2 right-3 hidden -translate-y-1/2 items-center gap-1 rounded border bg-white px-2 py-1 text-xs font-medium sm:inline-flex dark:border-white/10">
             <span className="text-xs">⌘</span>K
           </kbd>
         )}
@@ -63,7 +63,7 @@ export default function BlogSearch({
         {searchQuery && (
           <button
             onClick={() => onSearchChange("")}
-            className="absolute right-3 top-1/2 flex min-h-[44px] min-w-[44px] -translate-y-1/2 items-center justify-center rounded p-1 text-brand-light-text-secondary transition-colors hover:text-brand-purple focus:outline-none focus:ring-2 focus:ring-brand-purple dark:text-brand-dark-gray"
+            className="text-brand-light-text-secondary hover:text-brand-purple focus:ring-brand-purple dark:text-brand-dark-gray absolute top-1/2 right-3 flex min-h-[44px] min-w-[44px] -translate-y-1/2 items-center justify-center rounded p-1 transition-colors focus:ring-2 focus:outline-none"
             aria-label="Clear search"
           >
             <svg

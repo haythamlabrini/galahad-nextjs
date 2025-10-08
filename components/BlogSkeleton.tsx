@@ -12,29 +12,29 @@ export default function BlogSkeleton({ count = 6 }: BlogSkeletonProps) {
       {Array.from({ length: count }).map((_, i) => (
         <article
           key={i}
-          className="border-b border-brand-light-border pb-6 last:border-b-0 dark:border-white/10 sm:pb-8"
+          className="border-brand-light-border border-b pb-6 last:border-b-0 sm:pb-8 dark:border-white/10"
         >
           {/* Title skeleton */}
           <div className="mb-3">
-            <div className="h-7 w-3/4 animate-shimmer rounded bg-gradient-to-r from-brand-light-gray via-gray-200 to-brand-light-gray bg-[length:1000px_100%] dark:from-brand-charcoal/30 dark:via-brand-charcoal/50 dark:to-brand-charcoal/30 sm:h-8" />
+            <div className="animate-shimmer from-brand-light-gray to-brand-light-gray dark:from-brand-charcoal/30 dark:via-brand-charcoal/50 dark:to-brand-charcoal/30 h-7 w-3/4 rounded bg-gradient-to-r via-gray-200 bg-[length:1000px_100%] sm:h-8" />
           </div>
 
           {/* Metadata skeleton */}
           <div className="mb-4 flex items-center gap-3">
-            <div className="h-4 w-20 animate-shimmer rounded bg-gradient-to-r from-brand-light-gray via-gray-200 to-brand-light-gray bg-[length:1000px_100%] dark:from-brand-charcoal/30 dark:via-brand-charcoal/50 dark:to-brand-charcoal/30" />
-            <div className="h-4 w-16 animate-shimmer rounded bg-gradient-to-r from-brand-light-gray via-gray-200 to-brand-light-gray bg-[length:1000px_100%] dark:from-brand-charcoal/30 dark:via-brand-charcoal/50 dark:to-brand-charcoal/30" />
-            <div className="h-4 w-16 animate-shimmer rounded bg-gradient-to-r from-brand-light-gray via-gray-200 to-brand-light-gray bg-[length:1000px_100%] dark:from-brand-charcoal/30 dark:via-brand-charcoal/50 dark:to-brand-charcoal/30" />
+            <div className="animate-shimmer from-brand-light-gray to-brand-light-gray dark:from-brand-charcoal/30 dark:via-brand-charcoal/50 dark:to-brand-charcoal/30 h-4 w-20 rounded bg-gradient-to-r via-gray-200 bg-[length:1000px_100%]" />
+            <div className="animate-shimmer from-brand-light-gray to-brand-light-gray dark:from-brand-charcoal/30 dark:via-brand-charcoal/50 dark:to-brand-charcoal/30 h-4 w-16 rounded bg-gradient-to-r via-gray-200 bg-[length:1000px_100%]" />
+            <div className="animate-shimmer from-brand-light-gray to-brand-light-gray dark:from-brand-charcoal/30 dark:via-brand-charcoal/50 dark:to-brand-charcoal/30 h-4 w-16 rounded bg-gradient-to-r via-gray-200 bg-[length:1000px_100%]" />
           </div>
 
           {/* Excerpt skeleton */}
           <div className="mb-4 space-y-2">
-            <div className="h-4 w-full animate-shimmer rounded bg-gradient-to-r from-brand-light-gray via-gray-200 to-brand-light-gray bg-[length:1000px_100%] dark:from-brand-charcoal/30 dark:via-brand-charcoal/50 dark:to-brand-charcoal/30" />
-            <div className="h-4 w-full animate-shimmer rounded bg-gradient-to-r from-brand-light-gray via-gray-200 to-brand-light-gray bg-[length:1000px_100%] dark:from-brand-charcoal/30 dark:via-brand-charcoal/50 dark:to-brand-charcoal/30" />
-            <div className="h-4 w-2/3 animate-shimmer rounded bg-gradient-to-r from-brand-light-gray via-gray-200 to-brand-light-gray bg-[length:1000px_100%] dark:from-brand-charcoal/30 dark:via-brand-charcoal/50 dark:to-brand-charcoal/30" />
+            <div className="animate-shimmer from-brand-light-gray to-brand-light-gray dark:from-brand-charcoal/30 dark:via-brand-charcoal/50 dark:to-brand-charcoal/30 h-4 w-full rounded bg-gradient-to-r via-gray-200 bg-[length:1000px_100%]" />
+            <div className="animate-shimmer from-brand-light-gray to-brand-light-gray dark:from-brand-charcoal/30 dark:via-brand-charcoal/50 dark:to-brand-charcoal/30 h-4 w-full rounded bg-gradient-to-r via-gray-200 bg-[length:1000px_100%]" />
+            <div className="animate-shimmer from-brand-light-gray to-brand-light-gray dark:from-brand-charcoal/30 dark:via-brand-charcoal/50 dark:to-brand-charcoal/30 h-4 w-2/3 rounded bg-gradient-to-r via-gray-200 bg-[length:1000px_100%]" />
           </div>
 
           {/* Read more skeleton */}
-          <div className="h-4 w-24 animate-shimmer rounded bg-gradient-to-r from-brand-light-gray via-gray-200 to-brand-light-gray bg-[length:1000px_100%] dark:from-brand-charcoal/30 dark:via-brand-charcoal/50 dark:to-brand-charcoal/30" />
+          <div className="animate-shimmer from-brand-light-gray to-brand-light-gray dark:from-brand-charcoal/30 dark:via-brand-charcoal/50 dark:to-brand-charcoal/30 h-4 w-24 rounded bg-gradient-to-r via-gray-200 bg-[length:1000px_100%]" />
         </article>
       ))}
       <span className="sr-only">Loading posts...</span>

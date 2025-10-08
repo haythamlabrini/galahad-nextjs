@@ -91,7 +91,7 @@ export default async function TagArchive({
             <li>
               <Link
                 href="/"
-                className="transition-colors hover:text-brand-purple"
+                className="hover:text-brand-purple transition-colors"
               >
                 Home
               </Link>
@@ -100,13 +100,13 @@ export default async function TagArchive({
             <li>
               <Link
                 href="/blog"
-                className="transition-colors hover:text-brand-purple"
+                className="hover:text-brand-purple transition-colors"
               >
                 Blog
               </Link>
             </li>
             <li>/</li>
-            <li aria-current="page" className="font-medium text-brand-white">
+            <li aria-current="page" className="text-brand-white font-medium">
               {capitalizedTag}
             </li>
           </ol>
@@ -114,7 +114,7 @@ export default async function TagArchive({
 
         {/* Page Header */}
         <div className="mb-8">
-          <h1 className="mb-3 text-4xl font-extrabold text-brand-white">
+          <h1 className="text-brand-white mb-3 text-4xl font-extrabold">
             {capitalizedTag} Articles
           </h1>
           <p className="text-brand-gray text-lg">
@@ -142,7 +142,7 @@ export default async function TagArchive({
         <div className="border-brand-gray/30 mt-12 border-t pt-8">
           <Link
             href="/blog"
-            className="inline-flex items-center gap-2 font-semibold text-brand-purple no-underline transition-colors hover:text-red-600 hover:underline"
+            className="text-brand-purple inline-flex items-center gap-2 font-semibold no-underline transition-colors hover:text-red-600 hover:underline"
           >
             ← View all posts
           </Link>

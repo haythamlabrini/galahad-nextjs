@@ -26,20 +26,20 @@ export default function SortDropdown({
         Sort posts by
       </label>
       <div className="flex flex-wrap items-center gap-2 sm:gap-3">
-        <span className="text-sm font-medium text-brand-light-text-secondary dark:text-brand-dark-gray">
+        <span className="text-brand-light-text-secondary dark:text-brand-dark-gray text-sm font-medium">
           Sort by:
         </span>
         <select
           id="sort-select"
           value={sortBy}
           onChange={(e) => onSortChange(e.target.value as SortOption)}
-          className="min-h-[44px] cursor-pointer rounded-lg border border-brand-light-border bg-brand-light-gray px-3 py-2 text-sm font-medium text-brand-light-text transition-all hover:bg-gray-200 focus:border-transparent focus:outline-none focus:ring-2 focus:ring-brand-purple dark:border-white/10 dark:bg-brand-charcoal/30 dark:text-brand-white dark:hover:bg-brand-charcoal/50 sm:px-4"
+          className="border-brand-light-border bg-brand-light-gray text-brand-light-text focus:ring-brand-purple dark:bg-brand-charcoal/30 dark:text-brand-white dark:hover:bg-brand-charcoal/50 min-h-[44px] cursor-pointer rounded-lg border px-3 py-2 text-sm font-medium transition-all hover:bg-gray-200 focus:border-transparent focus:ring-2 focus:outline-none sm:px-4 dark:border-white/10"
         >
           {sortOptions.map((option) => (
             <option
               key={option.value}
               value={option.value}
-              className="bg-white text-brand-light-text dark:bg-brand-charcoal dark:text-brand-white"
+              className="text-brand-light-text dark:bg-brand-charcoal dark:text-brand-white bg-white"
             >
               {option.label}
             </option>
